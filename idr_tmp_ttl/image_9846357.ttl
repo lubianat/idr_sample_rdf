@@ -1,0 +1,40 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/25153199> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/9846357> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/29689443> .
+
+<https://idr.openmicroscopy.org/Pixels/9846357> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/9846357> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 2.273709e-01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 2.273606e-01 ] ;
+    :SignificantBits 8 ;
+    :SizeC 3 ;
+    :SizeT 1 ;
+    :SizeX 20480 ;
+    :SizeY 20480 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/5> ;
+    omero:sha1 "Pending..." .
+
+<https://idr.openmicroscopy.org/Image/9846357> a :Image ;
+    rdfs:label "S11_HandE.ndpi [0]" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/25153199>,
+        <https://idr.openmicroscopy.org/Pixels/9846357> ;
+    :AcquisitionDate 1456253599000 ;
+    omero:series 0 ;
+    schema:description "530002" .
+
+

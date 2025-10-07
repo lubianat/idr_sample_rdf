@@ -1,0 +1,36 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38317748> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38317749> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Dataset/18331> a :Dataset ;
+    rdfs:label "TimEmbryos-102219-after_stripped_before_start" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2951> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38317748>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38317749> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/38314703> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2951> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/64234723> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/2951> a :Project ;
+    rdfs:label "idr0138-lohoff-seqfish/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/18331>,
+        <https://idr.openmicroscopy.org/FileAnnotation/38314703> ;
+    schema:description """Publication Title
+Integration of spatial and single-cell transcriptomic data elucidates mouse organogenesis
+
+Experiment Description
+seqFISH study of sagittal sections of mouse embryos at 8-10 somite stage. An additional round of hybridisation to capture cell membrane is performed to accurately segment cell boundaries.""" .
+
+

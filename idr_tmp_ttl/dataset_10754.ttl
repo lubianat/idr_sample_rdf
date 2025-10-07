@@ -1,0 +1,41 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25153004> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Channels Comment" ;
+            :Value "Two channels: channel 1 CMDiI staining of white matter tracts. Channel 2 cell nuclei staining ex vivo using HCS CellMask" ],
+        [ :Key "Organism Part" ;
+            :Value "Brain" ],
+        [ :Key "Wavelength" ;
+            :Value "excitation filters-555/25, 645/30nm, emission filters-605/52, 705/72nm, fluorophore-CMDiI, HCS CellMask" ],
+        [ :Key "Channels" ;
+            :Value "Ch1: CMDiI staining, Ch2: cell nuclei staining" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534603> a :TagAnnotation ;
+    :Value "Study Example Image" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/10754> a :Dataset ;
+    rdfs:label "Brain" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/9846157> ;
+    ns1:Organism "Mus musculus" ;
+    schema:description "" .
+
+<https://idr.openmicroscopy.org/Image/9846157> a :Image ;
+    rdfs:label "Brain_two_channel_CMDiI_HCSCellMask_pxl_xy_4.47_pxl_z_2.58.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/10754> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/25153004>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35534603>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598299> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

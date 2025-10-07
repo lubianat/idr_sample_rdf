@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/25152372> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1152> ;
+    :Map [ :Key "Publication Authors" ;
+            :Value "Miron E, Oldenkamp R, Brown JM, Pinto DMS, Xu CS, Faria AR, Shaban HA, Rhodes JDP, Innocent C, de Ornellas S, Hess HF, Buckle V, Schermelleh L" ],
+        [ :Key "PubMed ID" ;
+            :Value "32967822 https://www.ncbi.nlm.nih.gov/pubmed/32967822" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC7531892 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7531892" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000141 https://doi.org/10.17867/10000141" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1126/sciadv.aba8811 https://doi.org/10.1126/sciadv.aba8811" ],
+        [ :Key "Release Date" ;
+            :Value "2020-07-22" ],
+        [ :Key "Copyright" ;
+            :Value "Lothar Schermelleh and Ezequiel Miron" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Publication Title" ;
+            :Value "Chromatin arranges in chains of mesoscale domains with nanoscale functional topography independent of cohesin" ] .
+
+<https://idr.openmicroscopy.org/Project/1152> a :Project ;
+    rdfs:label "idr0086-miron-micrographs" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/25152372> ;
+    schema:description """Publication Title
+Chromatin arranges in chains of mesoscale domains with nanoscale functional topography independent of cohesin
+
+Study Description
+Three-dimensional (3D) chromatin organization plays a key role in regulating mammalian genome function, however many of its physical features at the single-cell level remain underexplored. Here we use 3D super-resolution and scanning electron microscopy to analyze structural and functional nuclear organization in somatic cells. We identify linked chromatin domains (CDs) composed of irregular ~200-300-nm-wide aggregates of nucleosomes that can overlap with individual topologically associating domains and are distinct from a surrounding RNA-populated interchromatin region. High-content mapping uncovers confinement of cohesin and active histone modifications to surfaces and enrichment of repressive modifications towards the core of CDs in both hetero- and euchromatic regions. This nanoscale functional topography is temporarily relaxed in postreplicative chromatin, but remarkably persists after ablation of cohesin. Our findings establish CDs as physical and functional modules of mesoscale genome organization.""" .
+
+

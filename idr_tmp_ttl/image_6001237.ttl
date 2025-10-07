@@ -1,0 +1,70 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/6001237> .
+
+<https://idr.openmicroscopy.org/Image/6001237> a :Image ;
+    rdfs:label "E14tg2a_d2.tif" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/6598299>,
+        <https://idr.openmicroscopy.org/Pixels/6001237> ;
+    omero:series 0 ;
+    ns1:Organism "Mus musculus" ;
+    schema:description "" .
+
+<https://idr.openmicroscopy.org/Mask/1657351> a :Mask ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/ROI/1380351> ;
+    :FillColor -2139062144 ;
+    :Height 2.3e+01 ;
+    :TheZ 25 ;
+    :Width 3.5e+01 ;
+    :X 6.8e+01 ;
+    :Y 4.94e+02 .
+
+<https://idr.openmicroscopy.org/Pixels/6001237> a :Pixels ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/ROI/1380351> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/6001237> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 2.384986e-01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 2.384986e-01 ] ;
+    :PhysicalSizeZ [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 5.002026e-01 ] ;
+    :SignificantBits 16 ;
+    :SizeC 4 ;
+    :SizeT 1 ;
+    :SizeX 1024 ;
+    :SizeY 1024 ;
+    :SizeZ 39 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "Pending..." .
+
+<https://idr.openmicroscopy.org/ROI/1380351> a :ROI ;
+    rdfs:label "1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Mask/1657351> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Pixels/6001237> ;
+    :shapes <https://idr.openmicroscopy.org/Mask/1657351>,
+        <https://idr.openmicroscopy.org/Mask/1657352>,
+        <https://idr.openmicroscopy.org/Mask/1657353>,
+        <https://idr.openmicroscopy.org/Mask/1657354>,
+        <https://idr.openmicroscopy.org/Mask/1657355>,
+        <https://idr.openmicroscopy.org/Mask/1657356>,
+        <https://idr.openmicroscopy.org/Mask/1657357>,
+        <https://idr.openmicroscopy.org/Mask/1657358>,
+        <https://idr.openmicroscopy.org/Mask/1657359>,
+        <https://idr.openmicroscopy.org/Mask/1657360>,
+        <https://idr.openmicroscopy.org/Mask/1657361> .
+
+

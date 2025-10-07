@@ -1,0 +1,41 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35677135> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    :Map [ :Key "Alternative Organism Name" ;
+            :Value "Diplophyllum albicans (L.) Dumort." ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35677200> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "GBIF Taxonomy" ;
+            :Value "GBIF:5286350" ],
+        [ :Key "Specimen Description" ;
+            :Value "voucher specimen" ],
+        [ :Key "Open Tree Taxonomy" ;
+            :Value "OTT:1055640" ],
+        [ :Key "Basis of Record" ;
+            :Value "Preserved Specimen" ],
+        [ :Key "Image Description" ;
+            :Value "NCBI specimen voucher" ],
+        [ :Key "Voucher Specimen" ;
+            :Value "Urmi-8371" ] .
+
+<https://idr.openmicroscopy.org/Dataset/16701> a :Dataset ;
+    rdfs:label "Diplophyllum albicans" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/14239606> ;
+    ns1:Organism "Diplophyllum albicans" .
+
+<https://idr.openmicroscopy.org/Image/14239606> a :Image ;
+    rdfs:label "IMG_0004 Diplophyllum albicans voucher specimen.ome.tiff" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/16701> ;
+    :AcquisitionDate 1616429823000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/35677135>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35677200> ;
+    omero:series 0 .
+
+

@@ -1,0 +1,40 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/14239639> .
+
+<https://idr.openmicroscopy.org/Pixels/14239639> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/14239639> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "nm" ;
+            :Unit "NANOMETER" ;
+            :Value 2.5e+00 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "nm" ;
+            :Unit "NANOMETER" ;
+            :Value 2.5e+00 ] ;
+    :SignificantBits 8 ;
+    :SizeC 1 ;
+    :SizeT 1 ;
+    :SizeX 28160 ;
+    :SizeY 32768 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/5> ;
+    omero:sha1 "Pending..." .
+
+<https://idr.openmicroscopy.org/Image/14239639> a :Image ;
+    rdfs:label "Sokol_08" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/4594824>,
+        <https://idr.openmicroscopy.org/Pixels/14239639> ;
+    omero:series 0 ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description "" .
+
+

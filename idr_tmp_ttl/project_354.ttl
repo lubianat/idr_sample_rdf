@@ -1,0 +1,41 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/20516215> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/354> ;
+    :Map [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Publication Authors" ;
+            :Value "Held M, Santeramo I, Wilm B, Murray P, Lévy R" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC6062017 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6062017" ],
+        [ :Key "Copyright" ;
+            :Value "Held et al" ],
+        [ :Key "Release Date" ;
+            :Value "2017-12-04" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1371/journal.pone.0199918 https://doi.org/10.1371/journal.pone.0199918" ],
+        [ :Key "Publication Title" ;
+            :Value "Ex vivo live cell tracking in kidney organoids using light sheet fluorescence microscopy." ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000110 https://doi.org/10.17867/10000110" ],
+        [ :Key "PubMed ID" ;
+            :Value "30048451 https://www.ncbi.nlm.nih.gov/pubmed/30048451" ],
+        [ :Key "Study Title" ;
+            :Value "Ex vivo live cell tracking in kidney organoids using light sheet fluorescence microscopy" ] .
+
+<https://idr.openmicroscopy.org/Project/354> a :Project ;
+    rdfs:label "idr0038-held-kidneylightsheet" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/20516215> ;
+    schema:description """Publication Title
+Ex vivo live cell tracking in kidney organoids using light sheet fluorescence microscopy.
+
+Study Description
+We have adapted the mouse kidney rudiment assay to generate renal organoids. We have immunostained endpoint fixed organoids and E13.5 embryonic kidneys and imaged them with a light sheet fluorescent microscope. The data generated for this manuscript is made accessible here and includes immunofluorescence staining after end point fixation revealing that organotypic structures develop within the organoids. Furthermore, we have performed an assay to ascertain tubular functionality. Following, we have imaged organoids containing Wt1-GFP knock-in cells live on the light sheet microscope to evaluate the ability to follow cells long-term and generate previously unavailable quantitative tracking data.\\n\\nidr0038 consists of a set of 3 experiments: experimentA (immunofluorescence staining after end point fixation), experimentB (assays to ascertain tubular functionality) and experimentC (Wt1-GFP knock-in cells followed long term).""" .
+
+

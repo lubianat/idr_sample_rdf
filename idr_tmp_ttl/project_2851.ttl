@@ -1,0 +1,63 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/18151> a :Dataset ;
+    rdfs:label "Human_HE" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2851> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/38300300> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2851> ;
+    :Map [ :Key "External URL" ;
+            :Value "https://hdbratlas.org/heart-st.html" ],
+        [ :Key "Study Type" ;
+            :Value "RNAscope" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1371/journal.pgen.1010777 https://doi.org/10.1371/journal.pgen.1010777" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Imaging Method" ;
+            :Value "bright-field microscopy" ],
+        [ :Key "Release Date" ;
+            :Value "2024-03-05" ],
+        [ :Key "Study Type" ;
+            :Value "histology" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Publication Title" ;
+            :Value "Spatial transcriptomics reveals novel genes during the remodelling of the embryonic human arterial valves" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC10703419 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10703419" ],
+        [ :Key "Sample Type" ;
+            :Value "tissue" ],
+        [ :Key "Publication Authors" ;
+            :Value "Queen R, Crosier M, Eley L, Kerwin J, Turner JE, Yu J, Alqahtani A, Dhanaseelan T, Overman L, Soetjoadi H, Baldock R, Coxhead J, Boczonadi V, Laude A, Cockell SJ, Kane MA, Lisgo S, Henderson DJ" ],
+        [ :Key "Study Title" ;
+            :Value "Novel genes in human embryonic arterial valves" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0154-experimentA-annotation.csv https://github.com/IDR/idr0154-queen-hdbr/blob/HEAD/experimentA/idr0154-experimentA-annotation.csv" ],
+        [ :Key "PubMed ID" ;
+            :Value "38011284 https://www.ncbi.nlm.nih.gov/pubmed/38011284" ],
+        [ :Key "Imaging Method" ;
+            :Value "fluorescence microscopy" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000196 https://doi.org/10.17867/10000196" ],
+        [ :Key "Copyright" ;
+            :Value "Queen et al" ] .
+
+<https://idr.openmicroscopy.org/Project/2851> a :Project ;
+    rdfs:label "idr0154-queen-hdbr/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/18151>,
+        <https://idr.openmicroscopy.org/MapAnnotation/38300300> ;
+    ns1:Organism "Homo sapiens",
+        "Mus musculus" ;
+    schema:description """Publication Title
+Spatial transcriptomics reveals novel genes during the remodelling of the embryonic human arterial valves
+
+Experiment Description
+RNAscope and immunofluorescence data for novel genes identified by spatial transcriptomic analysis of human embryonic arterial valves at CS16 and CS19. H&E sections from mouse wild-type and RBP1 knockout.""" .
+
+

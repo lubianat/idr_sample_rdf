@@ -1,0 +1,38 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/31392558> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Image File Comments" ;
+            :Value "Selected objects: 102 (67 okay)" ],
+        [ :Key "Strain" ;
+            :Value "SK1" ],
+        [ :Key "Assay Quality Control" ;
+            :Value "Slow anaphase progression" ],
+        [ :Key "Time Point" ;
+            :Value "t0" ],
+        [ :Key "Image Quality Control" ;
+            :Value "pass" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6625787> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/13801> a :Dataset ;
+    rdfs:label "Het wild type" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/12922202> ;
+    ns1:Organism "Saccharomyces cerevisiae" .
+
+<https://idr.openmicroscopy.org/Image/12922202> a :Image ;
+    rdfs:label "HET5WT1_t0.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/13801> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/31392558>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6625787> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

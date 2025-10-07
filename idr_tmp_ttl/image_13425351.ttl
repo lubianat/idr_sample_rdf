@@ -1,0 +1,41 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13425351> .
+
+<https://idr.openmicroscopy.org/Pixels/13425351> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13425351> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "nm" ;
+            :Unit "NANOMETER" ;
+            :Value 1.17e+02 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "nm" ;
+            :Unit "NANOMETER" ;
+            :Value 1.27e+02 ] ;
+    :SignificantBits 16 ;
+    :SizeC 1 ;
+    :SizeT 150000 ;
+    :SizeX 318 ;
+    :SizeY 512 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "88e542cdcdcb45dd688ca4abdff869e533ed2bdd" .
+
+<https://idr.openmicroscopy.org/Image/13425351> a :Image ;
+    rdfs:label "01_638i100_UVi50_Boosti150mW_x20_2C-A647-CF680_1_MMStack_Pos0.ome.tif" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/4594824>,
+        <https://idr.openmicroscopy.org/Pixels/13425351> ;
+    :AcquisitionDate 1532682691000 ;
+    omero:series 0 ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description "" .
+
+

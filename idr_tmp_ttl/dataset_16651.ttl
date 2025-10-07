@@ -1,0 +1,104 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35618434> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene/supplementary" ;
+    :Map [ :Key "Gene Annotation Comments" ;
+            :Value "Ensembl GRCh38.p13" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35618435> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Cell Type" ;
+            :Value "Foreskin melanocyte" ],
+        [ :Key "Cell Type Comments" ;
+            :Value "Foreskin Neonatal Melanocytes, Genome Edited" ],
+        [ :Key "Material Type" ;
+            :Value "Xenografts of cells from Homo sapiens into Mus musculus" ],
+        [ :Key "Batch" ;
+            :Value "L40" ],
+        [ :Key "Organism Part" ;
+            :Value "Skin of body" ],
+        [ :Key "ID" ;
+            :Value "EH 283 XLR" ],
+        [ :Key "Genotype" ;
+            :Value "CBTPA" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4564107> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "PTEN" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000171862" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000171862" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4577028> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000164362" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000164362" ],
+        [ :Key "Gene Symbol" ;
+            :Value "TERT" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4581621> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000157764" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000157764" ],
+        [ :Key "Gene Symbol" ;
+            :Value "BRAF" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4596178> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "CDKN2A" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000147889" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000147889" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4599192> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000134982" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000134982" ],
+        [ :Key "Gene Symbol" ;
+            :Value "APC" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/16651> a :Dataset ;
+    rdfs:label "2020-09-12" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/14000745> ;
+    ns1:Organism "Homo sapiens",
+        "Mus musculus" .
+
+<https://idr.openmicroscopy.org/Image/14000745> a :Image ;
+    rdfs:label "EH-15740-001.svs [0]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/16651> ;
+    :AcquisitionDate 1599859271000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/35618434>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35618435>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4564107>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4577028>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4581621>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4596178>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4599192>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598299> ;
+    omero:series 0 ;
+    schema:description "Aperio Image Library v12.0.15" .
+
+

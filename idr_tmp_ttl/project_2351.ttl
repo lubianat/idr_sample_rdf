@@ -1,0 +1,55 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/16651> a :Dataset ;
+    rdfs:label "2020-09-12" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2351> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/35617840> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2351> ;
+    :Map [ :Key "Publication Authors" ;
+            :Value "Hodis E, Torlai Triglia E, Kwon JYH, Biancalani T, Zakka LR, Parkar S, Htter JC, Buffoni L, Delorey TM, Phillips D, Dionne D, Nguyen LT, Schapiro D, Maliga Z, Jacobson CA, Hendel A, Rozenblatt-Rosen O, Mihm Jr MC, Garraway LA, Regev A" ],
+        [ :Key "Publication Title" ;
+            :Value "Stepwise-edited, human melanoma models reveal mutations' effect on tumor and microenvironment" ],
+        [ :Key "Study Title" ;
+            :Value "Stepwise-edited, human melanoma models reveal mutations effect on tumor and microenvironment" ],
+        [ :Key "Imaging Method" ;
+            :Value "bright-field microscopy" ],
+        [ :Key "Study Type" ;
+            :Value "histology" ],
+        [ :Key "PubMed ID" ;
+            :Value "35482859 https://www.ncbi.nlm.nih.gov/pubmed/35482859" ],
+        [ :Key "External URL" ;
+            :Value "https://codeocean.com/capsule/9921736/tree" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1126/science.abi8175 https://doi.org/10.1126/science.abi8175" ],
+        [ :Key "Copyright" ;
+            :Value "Hodis, Torlai Triglia et al" ],
+        [ :Key "Sample Type" ;
+            :Value "tissue" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000178 https://doi.org/10.17867/10000178" ],
+        [ :Key "Release Date" ;
+            :Value "2022-05-05" ] .
+
+<https://idr.openmicroscopy.org/Project/2351> a :Project ;
+    rdfs:label "idr0135-hodis-melanocytes/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/16651>,
+        <https://idr.openmicroscopy.org/MapAnnotation/35617840> ;
+    ns1:Organism "Homo sapiens",
+        "Mus musculus" ;
+    schema:description """Publication Title
+Stepwise-edited, human melanoma models reveal mutations' effect on tumor and microenvironment
+
+Experiment Description
+After euthanizing the mice, solid tumors were collected and fixed with 10% formalin (Patterson Veterinary) for 24 hours. Samples were subsequently transferred into 70% ethanol and submitted to the Histology Core at the Koch Institute for paraffin embedding, in 3 batches, the paraffin blocks were subjected to tissue sectioning, Hematoxylin & Eosin (H&E) staining and digital whole slide scanning.""" .
+
+

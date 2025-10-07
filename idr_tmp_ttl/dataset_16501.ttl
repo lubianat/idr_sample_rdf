@@ -1,0 +1,79 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35533658> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35533662> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35533666> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35533670> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35533674> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35533678> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35533682> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534122> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534849> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Strain" ;
+            :Value "Mixed 129/SvJ x CD1" ],
+        [ :Key "Assay Name" ;
+            :Value "Specimen E10" ],
+        [ :Key "Developmental Stage" ;
+            :Value "E7.6" ],
+        [ :Key "Organism Part" ;
+            :Value "Heart tube" ],
+        [ :Key "Embryo Collection" ;
+            :Value "Group 2" ],
+        [ :Key "Genotype" ;
+            :Value "Wild type (+/+)" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/FileAnnotation/35534188> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/16501> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/43411346> .
+
+<https://idr.openmicroscopy.org/Image/13965772> a :Image ;
+    rdfs:label "E10.lif [Region 3] - 1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/16501> ;
+    :AcquisitionDate 1549737310000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/35533658>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35533662>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35533666>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35533670>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35533674>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35533678>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35533682>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35534122>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35534849>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598299> ;
+    omero:series 1 ;
+    schema:description "CUBIC I" .
+
+<https://idr.openmicroscopy.org/Dataset/16501> a :Dataset ;
+    rdfs:label "Atlas Specimens" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/35534188>,
+        <https://idr.openmicroscopy.org/Image/13965772> ;
+    ns1:Organism "Mus musculus" .
+
+

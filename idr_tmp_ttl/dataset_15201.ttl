@@ -1,0 +1,78 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33502995> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene/supplementary" ;
+    :Map [ :Key "Gene Annotation Comments" ;
+            :Value "BDGP Release 6+ISO1 MT/dm6" ],
+        [ :Key "Gene Name" ;
+            :Value "brachyenteron" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33502996> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Strain" ;
+            :Value "Oregon R" ],
+        [ :Key "Developmental Stage" ;
+            :Value "early embryo - nuclear cycle 11 to gastrulation" ],
+        [ :Key "Genetic Cross Comments" ;
+            :Value "The embryos from this cross have maternally supplied His-GFP and MCP-mCherry and one copy of byn-ms2 (zygotically expressed)." ],
+        [ :Key "Genotype" ;
+            :Value "(+;+;byn-ms2/His-GFP) or (+;+;byn-ms2/MCP-mCherry)" ],
+        [ :Key "Genetic Cross" ;
+            :Value "+;+;His-GFP/MCP-mCherry (virgin female) x (male) +;+;byn-ms2/byn-ms2" ],
+        [ :Key "Genotype Comments" ;
+            :Value "His-GFP and MCP-mCherry are maternally expressed, so zygotic genotype of these does not matter." ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33503027> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33503028> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33503067> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33503068> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33503069> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33510700> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "byn" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://flybase.org/reports/FBgn0011723" ],
+        [ :Key "Gene Identifier" ;
+            :Value "FBgn0011723" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6674618> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/15201> a :Dataset ;
+    rdfs:label "byn" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/13461591> ;
+    ns1:Organism "Drosophila melanogaster" .
+
+<https://idr.openmicroscopy.org/Image/13461591> a :Image ;
+    rdfs:label "byn_sample1_Raw_Images.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/15201> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/33502995>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/33502996>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/33503027>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/33503028>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/33503067>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/33503068>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/33503069>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/33510700>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6674618> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

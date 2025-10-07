@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/10251> a :Dataset ;
+    rdfs:label "01 Flower by LSFM" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1101> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/25122611> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1101> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/29666956> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/1101> a :Project ;
+    rdfs:label "idr0077-valuchova-flowerlightsheet/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/10251>,
+        <https://idr.openmicroscopy.org/FileAnnotation/25122611> ;
+    schema:description """Publication Title
+Imaging plant germline differentiation within Arabidopsis flowers by light sheet microscopy
+
+Experiment Description
+Using the light sheet microscope we acquired 16 different datasets of Arabidopsis flower development.""" .
+
+

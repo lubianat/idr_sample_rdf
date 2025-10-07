@@ -1,0 +1,76 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4587103> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000136861" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000136861" ],
+        [ :Key "Gene Symbol" ;
+            :Value "CDK5RAP2" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7313398> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/phenotype" ;
+    :Map [ :Key "Phenotype" ;
+            :Value "protein localized to centrosome" ],
+        [ :Key "Phenotype Term Accession" ;
+            :Value "CMPO_0000425" ],
+        [ :Key "Phenotype Term Name" ;
+            :Value "protein localized in centrosome phenotype" ],
+        [ :Key "Phenotype Term Accession URL" ;
+            :Value "http://www.ebi.ac.uk/cmpo/CMPO_0000425" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7313399> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene/supplementary" ;
+    :Map [ :Key "Targeted Protein URL" ;
+            :Value "http://www.ebi.ac.uk/pdbe/entry/search/index?text:CDK5RAP2" ],
+        [ :Key "Gene Symbol Synonyms" ;
+            :Value "CEP215" ],
+        [ :Key "Gene Annotation Comments" ;
+            :Value "Gene identifiers and symbols from GRCh38.p5, Ensembl release 84, Mar 2016. Added by IDR curators." ],
+        [ :Key "Targeted Protein" ;
+            :Value "CDK5RAP2" ],
+        [ :Key "Antibody Target" ;
+            :Value "CDK5RAP2-C" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7396463> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line" ;
+    :Map [ :Key "Cell Line" ;
+            :Value "HeLa" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/8351825> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Channels" ;
+            :Value "442:CENT2; 525:PCNT; 615:CDK5RAP2-C" ],
+        [ :Key "Has Phenotype" ;
+            :Value "yes" ],
+        [ :Key "Phenotype Annotation Level" ;
+            :Value "protein" ],
+        [ :Key "Cell Cycle Phase" ;
+            :Value "interphase" ] .
+
+<https://idr.openmicroscopy.org/Dataset/51> a :Dataset ;
+    rdfs:label "CDK5RAP2-C" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/1884807> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/1884807> a :Image ;
+    rdfs:label "Centrin_PCNT_Cep215_20110506_Fri-1545_0_SIR_PRJ.dv" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/51> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/4587103>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7313398>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7313399>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7396463>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/8351825> ;
+    omero:series 0 .
+
+

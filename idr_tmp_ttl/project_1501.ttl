@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/13101> a :Dataset ;
+    rdfs:label "Rep1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1501> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/30314851> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1501> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/36461741> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/1501> a :Project ;
+    rdfs:label "idr0103-coomer-hiv1fusion/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/13101>,
+        <https://idr.openmicroscopy.org/FileAnnotation/30314851> ;
+    schema:description """Publication Title
+Single-cell glycolytic activity regulates membrane tension and HIV-1 fusion
+
+Experiment Description
+TZM-bl cells stably expressing CD4 and CCR5 receptors and charged with CCF2, were exposed to HIV-1 pseudoparticles where the Vpr is cloned with BlaM (Vpr-Blam) at MOI = 1. When treating the cells with 100 mM 2-Deoxyglucose (2DG), HIV-1 fusion is blocked. Successive treatment of these cells with 100, 200 and 400 ug/mL of Cholesterol rescues HIV-1 fusion. This experiment shows that cholesterol is key for HIV-1 fusion and that 2DG might downregulate the concentration of cholesterol in the plasma membrane of the host, impeding HIV-1 to effectively fuse in the host.  There are 3 different repeats and in each repeat 6 different experiments (images acquired in different conditions).""" .
+
+

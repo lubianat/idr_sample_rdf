@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/827> a :Dataset ;
+    rdfs:label "test" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/402> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/8709933> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/402> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/15483526> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/402> a :Project ;
+    rdfs:label "idr0042-nirschl-wsideeplearning/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/827>,
+        <https://idr.openmicroscopy.org/FileAnnotation/8709933> ;
+    schema:description """Publication Title
+A deep-learning classifier identifies patients with clinical heart failure using whole-slide images of H&E tissue.
+
+Experiment Description
+Histopathology sub-image from patient whole-slide images from patients with end-stage clinical heart failure or cadaveric donor hearts from patients without heart failure.""" .
+
+

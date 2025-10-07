@@ -1,0 +1,276 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318039> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD20" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_10734358" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_10734358" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318061> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD68" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_3073741" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_3073741" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318075> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_10003502" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_10003502" ],
+        [ :Key "Antibody Name" ;
+            :Value "IRF4" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318076> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_3083666" ],
+        [ :Key "Antibody Name" ;
+            :Value "BCL2" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_3083666" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318077> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_354652" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_354652" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD10" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318078> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_3083669" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_3083669" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD21" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318079> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_10689801" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_10689801" ],
+        [ :Key "Antibody Name" ;
+            :Value "DC-SIGN" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318080> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD4" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2889191" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2889191" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318081> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD3D" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2728789" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2728789" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318082> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_2650712" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2650712" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD8" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318083> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_1660247" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_1660247" ],
+        [ :Key "Antibody Name" ;
+            :Value "Ki-67" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318692> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/OMAP" ;
+    :Map [ :Key "OMAP Number URL" ;
+            :Value "https://lod.humanatlas.io/omap/18-lymph-node-cell-dive-ibex/v1.0/" ],
+        [ :Key "OMAP Number" ;
+            :Value "OMAP-18" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319484> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:10" ],
+        [ :Key "Antibody Name" ;
+            :Value "IRF4" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319485> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:500" ],
+        [ :Key "Antibody Name" ;
+            :Value "BCL2" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319486> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD10" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:50" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319487> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:100" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD20" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319488> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:200" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD21" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319489> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD68" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:50" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319490> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:40" ],
+        [ :Key "Antibody Name" ;
+            :Value "DC-SIGN" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319491> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD4" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:25" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319492> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD3D" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:50" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319493> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:50" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD8" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319494> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:100" ],
+        [ :Key "Antibody Name" ;
+            :Value "Ki-67" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319495> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Secondary Antibody 1 Name" ;
+            :Value "Goat anti-mouse IgG1" ],
+        [ :Key "Secondary Antibody 2 Identifier" ;
+            :Value "AB_2536183" ],
+        [ :Key "Secondary Antibody 1 Dilution" ;
+            :Value "1:200" ],
+        [ :Key "Secondary Antibody 3 Name" ;
+            :Value "Donkey anti-goat IgG" ],
+        [ :Key "Secondary Antibody 3 Identifier" ;
+            :Value "AB_2556671" ],
+        [ :Key "Secondary Antibody 2 Dilution" ;
+            :Value "1:400" ],
+        [ :Key "Secondary Antibody 3 Dilution" ;
+            :Value "1:200" ],
+        [ :Key "Secondary Antibody 4 Name" ;
+            :Value "Donkey anti-rat IgG" ],
+        [ :Key "Secondary Antibody 4 Identifier" ;
+            :Value "AB_2556611" ],
+        [ :Key "Secondary Antibody 1 Identifier" ;
+            :Value "AB_2535764" ],
+        [ :Key "Secondary Antibody 4 Dilution" ;
+            :Value "1:200" ],
+        [ :Key "Secondary Antibody 2 Name" ;
+            :Value "Donkey anti-rabbit IgG" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319496> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Sample ID" ;
+            :Value "FL-10" ],
+        [ :Key "Clinical Group" ;
+            :Value "Non-Progressor" ],
+        [ :Key "Organism Part 1" ;
+            :Value "Lymph node" ],
+        [ :Key "Image Quality Comment" ;
+            :Value "Several channels are dim on a 16-bit scale. For best rendering: CD4 (Max: 2500), CD10 (Max: 3000), CD68 (Max: 5000), and IRF4 (Max: 4000)." ],
+        [ :Key "Sex" ;
+            :Value "Male" ],
+        [ :Key "Organism Part 2" ;
+            :Value "Cortex of lymph node" ],
+        [ :Key "Age" ;
+            :Value "45" ],
+        [ :Key "Ethnic or Racial Group" ;
+            :Value "White - Hispanic" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/18401> a :Dataset ;
+    rdfs:label "CellDIVE_IBEX" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/15159140> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/15159140> a :Image ;
+    rdfs:label "CellDIVE_IBEX_Immune_FL10.ims" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/18401> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38318039>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318061>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318075>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318076>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318077>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318078>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318079>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318080>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318081>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318082>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318083>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318692>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319484>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319485>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319486>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319487>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319488>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319489>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319490>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319491>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319492>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319493>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319494>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319495>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319496>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 .
+
+

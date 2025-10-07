@@ -1,0 +1,94 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/15148782> .
+
+<https://idr.openmicroscopy.org/Image/15148782> a :Image ;
+    rdfs:label "position_100.tif" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/4594824>,
+        <https://idr.openmicroscopy.org/Pixels/15148782> ;
+    omero:series 0 ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Mask/9080301> a :Mask ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/ROI/2382651> ;
+    :FillColor -65408 ;
+    :Height 1.2e+03 ;
+    :TheT 0 ;
+    :Width 1.2e+03 ;
+    :X 0e+00 ;
+    :Y 0e+00 .
+
+<https://idr.openmicroscopy.org/Pixels/15148782> a :Pixels ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/ROI/2382651> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/15148782> ;
+    :SignificantBits 16 ;
+    :SizeC 1 ;
+    :SizeT 50 ;
+    :SizeX 1200 ;
+    :SizeY 1200 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "762f882cc8ee5e158f7a15df9682fc95ee49a583" .
+
+<https://idr.openmicroscopy.org/ROI/2382651> a :ROI ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Mask/9080301> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Pixels/15148782> ;
+    :shapes <https://idr.openmicroscopy.org/Mask/9080301>,
+        <https://idr.openmicroscopy.org/Mask/9080302>,
+        <https://idr.openmicroscopy.org/Mask/9080303>,
+        <https://idr.openmicroscopy.org/Mask/9080304>,
+        <https://idr.openmicroscopy.org/Mask/9080305>,
+        <https://idr.openmicroscopy.org/Mask/9080306>,
+        <https://idr.openmicroscopy.org/Mask/9080307>,
+        <https://idr.openmicroscopy.org/Mask/9080308>,
+        <https://idr.openmicroscopy.org/Mask/9080309>,
+        <https://idr.openmicroscopy.org/Mask/9080310>,
+        <https://idr.openmicroscopy.org/Mask/9080311>,
+        <https://idr.openmicroscopy.org/Mask/9080312>,
+        <https://idr.openmicroscopy.org/Mask/9080313>,
+        <https://idr.openmicroscopy.org/Mask/9080314>,
+        <https://idr.openmicroscopy.org/Mask/9080315>,
+        <https://idr.openmicroscopy.org/Mask/9080316>,
+        <https://idr.openmicroscopy.org/Mask/9080317>,
+        <https://idr.openmicroscopy.org/Mask/9080318>,
+        <https://idr.openmicroscopy.org/Mask/9080319>,
+        <https://idr.openmicroscopy.org/Mask/9080320>,
+        <https://idr.openmicroscopy.org/Mask/9080321>,
+        <https://idr.openmicroscopy.org/Mask/9080322>,
+        <https://idr.openmicroscopy.org/Mask/9080323>,
+        <https://idr.openmicroscopy.org/Mask/9080324>,
+        <https://idr.openmicroscopy.org/Mask/9080325>,
+        <https://idr.openmicroscopy.org/Mask/9080326>,
+        <https://idr.openmicroscopy.org/Mask/9080327>,
+        <https://idr.openmicroscopy.org/Mask/9080328>,
+        <https://idr.openmicroscopy.org/Mask/9080329>,
+        <https://idr.openmicroscopy.org/Mask/9080330>,
+        <https://idr.openmicroscopy.org/Mask/9080331>,
+        <https://idr.openmicroscopy.org/Mask/9080332>,
+        <https://idr.openmicroscopy.org/Mask/9080333>,
+        <https://idr.openmicroscopy.org/Mask/9080334>,
+        <https://idr.openmicroscopy.org/Mask/9080335>,
+        <https://idr.openmicroscopy.org/Mask/9080336>,
+        <https://idr.openmicroscopy.org/Mask/9080337>,
+        <https://idr.openmicroscopy.org/Mask/9080338>,
+        <https://idr.openmicroscopy.org/Mask/9080339>,
+        <https://idr.openmicroscopy.org/Mask/9080340>,
+        <https://idr.openmicroscopy.org/Mask/9080341>,
+        <https://idr.openmicroscopy.org/Mask/9080342>,
+        <https://idr.openmicroscopy.org/Mask/9080343>,
+        <https://idr.openmicroscopy.org/Mask/9080344>,
+        <https://idr.openmicroscopy.org/Mask/9080345>,
+        <https://idr.openmicroscopy.org/Mask/9080346>,
+        <https://idr.openmicroscopy.org/Mask/9080347>,
+        <https://idr.openmicroscopy.org/Mask/9080348>,
+        <https://idr.openmicroscopy.org/Mask/9080349>,
+        <https://idr.openmicroscopy.org/Mask/9080350> .
+
+

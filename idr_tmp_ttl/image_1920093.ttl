@@ -1,0 +1,41 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/1920093> .
+
+<https://idr.openmicroscopy.org/Pixels/1920093> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/1920093> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 2.274433e-01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 2.275986e-01 ] ;
+    :SignificantBits 8 ;
+    :SizeC 3 ;
+    :SizeT 1 ;
+    :SizeX 122880 ;
+    :SizeY 103424 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/5> ;
+    omero:sha1 "Pending..." .
+
+<https://idr.openmicroscopy.org/Image/1920093> a :Image ;
+    rdfs:label "Bazla-14-100-brain - 2015-06-19 23.34.11.ndpi [Series 1]" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/6598299>,
+        <https://idr.openmicroscopy.org/Pixels/1920093> ;
+    :AcquisitionDate 1434760525000 ;
+    omero:series 0 ;
+    ns1:Organism "Mus musculus" ;
+    schema:description "070263" .
+
+

@@ -1,0 +1,106 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25030529> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD3" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_868901" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_868901" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25030530> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_2282030" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2282030" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD20" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25031693> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/phenotype" ;
+    :Map [ :Key "Phenotype Term Accession" ;
+            :Value "GO_0002449" ],
+        [ :Key "Phenotype" ;
+            :Value "lymphocyte mediated immunity" ],
+        [ :Key "Phenotype Term Accession URL" ;
+            :Value "http://purl.obolibrary.org/obo/GO_0002449" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25032204> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD3" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:50" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25032205> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:500" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD20" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25032206> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Age" ;
+            :Value "44" ],
+        [ :Key "IHC Staining" ;
+            :Value "CD3 colored in brown, CD20 colored in red" ],
+        [ :Key "Individual" ;
+            :Value "B1" ],
+        [ :Key "Sex" ;
+            :Value "Female" ],
+        [ :Key "Organism Part" ;
+            :Value "breast" ],
+        [ :Key "Diagnosis" ;
+            :Value "Breast cancer" ],
+        [ :Key "Medical Condition" ;
+            :Value "Breast cancer resection" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4612244> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "CD3E" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000198851" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000198851" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4622200> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000156738" ],
+        [ :Key "Gene Symbol" ;
+            :Value "MS4A1" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000156738" ] .
+
+<https://idr.openmicroscopy.org/Dataset/10151> a :Dataset ;
+    rdfs:label "Breast Cancer" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/9798441> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/9798441> a :Image ;
+    rdfs:label "breastCancer01" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/10151> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/25030529>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25030530>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25031693>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25032204>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25032205>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25032206>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4612244>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4622200> ;
+    omero:series 0 .
+
+

@@ -1,0 +1,58 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33516756> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "https://www.ncbi.nlm.nih.gov/nuccore/NM_021926" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "NM_021926" ],
+        [ :Key "Antibody Name" ;
+            :Value "ALX4" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33518816> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Source Name" ;
+            :Value "Fetus 13136, slide 15" ],
+        [ :Key "Expression Pattern Description" ;
+            :Value "Bone (strong)" ],
+        [ :Key "Developmental Stage" ;
+            :Value "10PCW" ],
+        [ :Key "Protocol REF" ;
+            :Value "Immunohistochemistry" ],
+        [ :Key "Visualisation Method" ;
+            :Value "DAB" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4589014> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000052850" ],
+        [ :Key "Gene Symbol" ;
+            :Value "ALX4" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000052850" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/15404> a :Dataset ;
+    rdfs:label "ALX4_10PCW" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/13462398> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/13462398> a :Image ;
+    rdfs:label "13168,6,ribs,10pcw,15_ALX4.ome.tiff" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/15404> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/33516756>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/33518816>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4589014>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 ;
+    schema:description "Aperio Image Library v12.4.5" .
+
+

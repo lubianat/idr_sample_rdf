@@ -1,0 +1,60 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/9008> a :Dataset ;
+    rdfs:label "Figure 1B" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/904> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/23041371> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/904> ;
+    :Map [ :Key "Study Type" ;
+            :Value "time-lapse imaging" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.7554/eLife.47156 https://doi.org/10.7554/eLife.47156" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0067-experimentA-annotation.csv https://github.com/IDR/idr0067-king-yeastmeiosis/blob/HEAD/experimentA/idr0067-experimentA-annotation.csv" ],
+        [ :Key "BioStudies Accession" ;
+            :Value "S-BIAD15 https://www.ebi.ac.uk/biostudies/studies/S-BIAD15" ],
+        [ :Key "Imaging Method" ;
+            :Value "transmission electron microscopy" ],
+        [ :Key "Imaging Method" ;
+            :Value "bright-field microscopy" ],
+        [ :Key "Publication Authors" ;
+            :Value "King GA, Goodman JS, Schick JG, Chetlapalli K, Jorgens DM, McDonald KL, Ünal E" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC6711709 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6711709" ],
+        [ :Key "Publication Title" ;
+            :Value "Meiotic cellular rejuvenation is coupled to nuclear remodeling in budding yeast" ],
+        [ :Key "Imaging Method" ;
+            :Value "fluorescence microscopy" ],
+        [ :Key "Release Date" ;
+            :Value "2019-12-10" ],
+        [ :Key "PubMed ID" ;
+            :Value "31397671 https://www.ncbi.nlm.nih.gov/pubmed/31397671" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000130 https://doi.org/10.17867/10000130" ],
+        [ :Key "Copyright" ;
+            :Value "King et al." ],
+        [ :Key "Sample Type" ;
+            :Value "cell" ] .
+
+<https://idr.openmicroscopy.org/Project/904> a :Project ;
+    rdfs:label "idr0067-king-yeastmeiosis/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/9008>,
+        <https://idr.openmicroscopy.org/MapAnnotation/23041371> ;
+    ns1:Organism "Saccharomyces cerevisiae" ;
+    schema:description """Publication Title
+Meiotic cellular rejuvenation is coupled to nuclear remodeling in budding yeast
+
+Experiment Description
+Time-lapse and fixed cell fluorescence microscopy or transmission electron microscopy images depicting budding yeast cells progressing through meiosis. The goal of this study was to characterize nuclear remodeling during budding yeast meiosis, with a focus on determining how various nuclear senescence factors are eliminated.""" .
+
+

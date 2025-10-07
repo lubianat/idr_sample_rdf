@@ -1,0 +1,516 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152863> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152864> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152865> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152866> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152867> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152868> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152869> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152870> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152871> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152872> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152873> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152874> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152875> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152876> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152877> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152878> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152879> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152880> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152881> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152882> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152883> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152884> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152885> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152886> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152887> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152888> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152889> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152890> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152891> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152892> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152893> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152894> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152895> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152896> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152897> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152898> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152899> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152900> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152901> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152902> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152903> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152904> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152905> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152906> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152907> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152908> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152909> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152910> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152911> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152912> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152913> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152914> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152915> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152916> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152917> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152918> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152919> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152920> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152921> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152922> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152923> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152924> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152925> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152926> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152927> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152928> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152929> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152930> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152931> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152932> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152933> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152934> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152935> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152936> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152937> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152938> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152939> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152940> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152941> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152942> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152943> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152944> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152945> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152946> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152947> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152948> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152949> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152950> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152951> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152952> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152953> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152954> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152955> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152956> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152957> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152958> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152959> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152960> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152961> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152962> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152963> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152964> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152965> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152966> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152967> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152968> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152969> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152970> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152971> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152972> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152973> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152974> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152975> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152976> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152977> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152978> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152979> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152980> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152988> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Genotype" ;
+            :Value "Tg/+" ],
+        [ :Key "Organism Part" ;
+            :Value "Brain" ],
+        [ :Key "Image Description" ;
+            :Value "Electroporated mouse brain (E15) imaged at P65" ],
+        [ :Key "Reporter" ;
+            :Value "CAG-Cytbow" ],
+        [ :Key "Mouse Age" ;
+            :Value "P65" ],
+        [ :Key "Strain" ;
+            :Value "SWR/J" ],
+        [ :Key "Channels" ;
+            :Value "Red: Brainbow Red; Green: Brainbow Green; Blue: Brainbow Blue" ],
+        [ :Key "Reporter Comment" ;
+            :Value "Random expression of mTurquoise, mEYFP and tdTomato" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/10751> a :Dataset ;
+    rdfs:label "Brain" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/9846151> ;
+    ns1:Organism "Mus musculus" ;
+    schema:description "" .
+
+<https://idr.openmicroscopy.org/Image/9846151> a :Image ;
+    rdfs:label "Astrocytes" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/10751> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/25152863>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152864>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152865>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152866>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152867>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152868>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152869>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152870>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152871>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152872>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152873>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152874>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152875>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152876>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152877>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152878>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152879>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152880>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152881>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152882>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152883>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152884>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152885>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152886>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152887>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152888>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152889>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152890>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152891>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152892>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152893>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152894>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152895>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152896>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152897>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152898>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152899>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152900>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152901>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152902>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152903>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152904>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152905>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152906>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152907>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152908>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152909>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152910>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152911>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152912>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152913>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152914>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152915>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152916>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152917>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152918>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152919>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152920>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152921>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152922>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152923>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152924>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152925>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152926>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152927>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152928>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152929>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152930>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152931>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152932>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152933>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152934>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152935>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152936>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152937>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152938>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152939>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152940>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152941>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152942>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152943>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152944>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152945>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152946>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152947>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152948>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152949>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152950>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152951>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152952>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152953>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152954>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152955>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152956>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152957>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152958>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152959>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152960>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152961>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152962>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152963>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152964>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152965>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152966>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152967>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152968>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152969>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152970>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152971>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152972>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152973>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152974>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152975>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152976>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152977>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152978>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152979>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152980>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25152988>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598299> ;
+    omero:series 0 .
+
+

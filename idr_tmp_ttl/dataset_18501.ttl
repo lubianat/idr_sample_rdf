@@ -1,0 +1,34 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/31155905> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38323228> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Channels" ;
+            :Value "488 nm laser / 525/50 bandpass filter" ],
+        [ :Key "Image File Type" ;
+            :Value "raw" ],
+        [ :Key "Transgenic Line" ;
+            :Value "EFA-nEGFP" ],
+        [ :Key "Strain" ;
+            :Value "Vermillion White" ] .
+
+<https://idr.openmicroscopy.org/Dataset/18501> a :Dataset ;
+    rdfs:label "DS0001" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/15159985> ;
+    ns1:Organism "Tribolium castaneum" .
+
+<https://idr.openmicroscopy.org/Image/15159985> a :Image ;
+    rdfs:label "B1-Strobl2014A-DS0001TP(TS)DR0001CH0001PL(ZS).ome.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/18501> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/31155905>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38323228> ;
+    omero:series 0 .
+
+

@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/20738097> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/855> ;
+    :Map [ :Key "Publication DOI" ;
+            :Value "10.1038/s41592-019-0554-0 https://doi.org/10.1038/s41592-019-0554-0" ],
+        [ :Key "Release Date" ;
+            :Value "2019-09-17" ],
+        [ :Key "Copyright" ;
+            :Value "Voigt et al." ],
+        [ :Key "External URL" ;
+            :Value "http://mesospim.org/" ],
+        [ :Key "Publication Authors" ;
+            :Value "Voigt FF, Kirschenbaum D, Platonova E, Pagès S, Campbell RAA, Kastli R, Schaettin M, Egolf L, van der Bourg A, Bethge P, Haenraets K, Frézel N, Topilko T,  Perin P, Hillier D, Hildebrand S, Schueth A, Roebroeck A, Roska B, Stoeckli E, Pizzala R, Renier N, Zeilhofer HU, Karayannis T, Ziegler U, Batti L, Holtmaat A, Lüscher C, Aguzzi A, Helmchen F" ],
+        [ :Key "Publication Title" ;
+            :Value "The mesoSPIM initiative – open-source light-sheet microscopes for imaging cleared tissue" ],
+        [ :Key "PubMed ID" ;
+            :Value "31527839 https://www.ncbi.nlm.nih.gov/pubmed/31527839" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000127 https://doi.org/10.17867/10000127" ] .
+
+<https://idr.openmicroscopy.org/Project/855> a :Project ;
+    rdfs:label "idr0066-voigt-mesospim" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/20738097> ;
+    schema:description """Publication Title
+The mesoSPIM initiative – open-source light-sheet microscopes for imaging cleared tissue
+
+Study Description
+The mesoscale selective plane illumination microscope (mesoSPIM) designed in this study was tested with various cleared tissue samples.""" .
+
+

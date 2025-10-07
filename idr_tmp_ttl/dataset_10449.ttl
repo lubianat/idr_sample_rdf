@@ -1,0 +1,64 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38307589> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "https://www.ncbi.nlm.nih.gov/nuccore/NM_001613.2" ],
+        [ :Key "Antibody Name" ;
+            :Value "ACTA2" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "NM_001613.2" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38310300> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Expression Pattern Description" ;
+            :Value "Heart (strong)" ],
+        [ :Key "Developmental Stage" ;
+            :Value "12PCW" ],
+        [ :Key "Image File Comments" ;
+            :Value "Original experimental image" ],
+        [ :Key "Assay Name" ;
+            :Value "HuDSeN:775" ],
+        [ :Key "Antibody Comment" ;
+            :Value "Sigma A2547" ],
+        [ :Key "Source Name" ;
+            :Value "Fetus E51, slide 134" ],
+        [ :Key "Protocol REF" ;
+            :Value "Immunohistochemistry" ],
+        [ :Key "Channels" ;
+            :Value "Brightfield" ],
+        [ :Key "Visualisation Method" ;
+            :Value "DAB" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4576044> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "ACTA2" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000107796" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000107796" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/10449> a :Dataset ;
+    rdfs:label "ACTA2-12PCW" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/9840217> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/9840217> a :Image ;
+    rdfs:label "HDBR_ACTA2_IHC/E51_12pcw_134_ACTA2.jpg" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/10449> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38307589>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38310300>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4576044>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 .
+
+

@@ -1,0 +1,27 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/10801> a :Dataset ;
+    rdfs:label "Lung Carcinoma" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1251> ;
+    schema:description "" .
+
+<https://idr.openmicroscopy.org/FileAnnotation/25157228> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1251> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/29701485> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/1251> a :Project ;
+    rdfs:label "idr0082-pennycuick-lesions/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/10801>,
+        <https://idr.openmicroscopy.org/FileAnnotation/25157228> ;
+    schema:description """Publication Title
+Immune surveillance in clinical regression of pre-invasive squamous cell lung cancer
+
+Experiment Description
+H&E Imaging of 112 lung carcinoma in-situ lesions, with CIS and stromal regions annotated, and quantification of infiltrating lymphocytes.""" .
+
+

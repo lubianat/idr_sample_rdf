@@ -1,0 +1,38 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/16572994> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Stretch Duration" ;
+            :Value "10min" ],
+        [ :Key "Organism Part" ;
+            :Value "umbilical cord" ],
+        [ :Key "Pharmacological Treatment" ;
+            :Value "DMSO" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/16573730> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line" ;
+    :Map [ :Key "Cell Line" ;
+            :Value "HUVEC" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/5573> a :Dataset ;
+    rdfs:label "DMSO 10min Actin" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/4995034> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/4995034> a :Image ;
+    rdfs:label "ExperimentB_No05_DMSO_11_10min__001.czi" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/5573> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/16572994>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/16573730>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 .
+
+

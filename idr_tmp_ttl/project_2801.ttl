@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/18101> a :Dataset ;
+    rdfs:label "1-TNBC" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2801> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/38278094> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2801> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/52012811> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/2801> a :Project ;
+    rdfs:label "idr0150-friedman-cafs/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/18101>,
+        <https://idr.openmicroscopy.org/FileAnnotation/38278094> ;
+    schema:description """Publication Title
+Cancer-associated fibroblast compositions change with breast cancer progression linking the ratio of S100A4+and PDPN+CAFs to clinical outcome
+
+Experiment Description
+Immunofluorescent staining performed on FFPE sections from a cohort of triple-negative breast cancer patients and a cohort of breast cancer patients.""" .
+
+

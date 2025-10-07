@@ -1,0 +1,40 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/6674618> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13461591> .
+
+<https://idr.openmicroscopy.org/Pixels/13461591> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13461591> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 1e+00 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 1e+00 ] ;
+    :SignificantBits 16 ;
+    :SizeC 2 ;
+    :SizeT 96 ;
+    :SizeX 987 ;
+    :SizeY 978 ;
+    :SizeZ 200 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "772ac0e8885d9bdf027e252a7e7c9ef712dfccd2" .
+
+<https://idr.openmicroscopy.org/Image/13461591> a :Image ;
+    rdfs:label "byn_sample1_Raw_Images.tif" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/6674618>,
+        <https://idr.openmicroscopy.org/Pixels/13461591> ;
+    omero:series 0 ;
+    ns1:Organism "Drosophila melanogaster" ;
+    schema:description "" .
+
+

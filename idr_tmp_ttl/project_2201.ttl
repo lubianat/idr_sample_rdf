@@ -1,0 +1,74 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534188> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534189> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534190> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534191> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534192> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534193> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/Dataset/16501> a :Dataset ;
+    rdfs:label "Atlas Specimens" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2201> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/35534188>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35534189>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35534190>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35534191>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35534192>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35534193> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/35534195> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2201> ;
+    :Map [ :Key "Study Type" ;
+            :Value "morphogenesis" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000174 https://doi.org/10.17867/10000174" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1038/s44161-022-00065-1 https://doi.org/10.1038/s44161-022-00065-1" ],
+        [ :Key "Publication Title" ;
+            :Value "Pseudo-dynamic analysis of heart tube formation in the mouse reveals strong regional variability and early left-right asymmetry" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0124-experimentA-annotation.csv https://github.com/IDR/idr0124-esteban-heartmorphogenesis/blob/HEAD/experimentA/idr0124-experimentA-annotation.csv" ],
+        [ :Key "Release Date" ;
+            :Value "2022-01-17" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Sample Type" ;
+            :Value "tissue" ],
+        [ :Key "Publication Authors" ;
+            :Value "Esteban I, Schmidt P, Desgrange A, Raiola M, Temino S, Meilhac SM, Kobbelt L, Torres M" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Imaging Method" ;
+            :Value "array-scan confocal microscopy" ],
+        [ :Key "Copyright" ;
+            :Value "Esteban et al" ] .
+
+<https://idr.openmicroscopy.org/Project/2201> a :Project ;
+    rdfs:label "idr0124-esteban-heartmorphogenesis/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/16501>,
+        <https://idr.openmicroscopy.org/MapAnnotation/35534195> ;
+    ns1:Organism "Mus musculus" ;
+    schema:description """Publication Title
+Pseudo-dynamic analysis of heart tube formation in the mouse reveals strong regional variability and early left-right asymmetry
+
+Experiment Description
+Imaging of a temporally dense collection of mouse embryonic heart morphologies between E7.75 and E8.5.""" .
+
+

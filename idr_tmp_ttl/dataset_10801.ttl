@@ -1,0 +1,70 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25153199> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25157366> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Pack Years" ;
+            :Value "60" ],
+        [ :Key "Phenotype Outcome" ;
+            :Value "Progression" ],
+        [ :Key "Stroma - Tumors" ;
+            :Value "3707" ],
+        [ :Key "CIS - Other Cells" ;
+            :Value "274" ],
+        [ :Key "Methylation" ;
+            :Value "GSM2890317" ],
+        [ :Key "CIS - Area" ;
+            :Value "2777587.5" ],
+        [ :Key "Organism Part" ;
+            :Value "Lung" ],
+        [ :Key "Sex" ;
+            :Value "Male" ],
+        [ :Key "Stroma - Other Cells" ;
+            :Value "649" ],
+        [ :Key "Stroma - Area" ;
+            :Value "4936471.125" ],
+        [ :Key "Smoking Status" ;
+            :Value "Former" ],
+        [ :Key "Stroma - Lymphocytes" ;
+            :Value "2071" ],
+        [ :Key "Previous Lung Cancer" ;
+            :Value "TRUE" ],
+        [ :Key "Stroma - Stromals" ;
+            :Value "1107" ],
+        [ :Key "Tissue Source" ;
+            :Value "Bronchoscopic biopsy" ],
+        [ :Key "CIS - Tumors" ;
+            :Value "3422" ],
+        [ :Key "CIS - Stromals" ;
+            :Value "334" ],
+        [ :Key "CIS - Lymphocytes" ;
+            :Value "1040" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/10801> a :Dataset ;
+    rdfs:label "Lung Carcinoma" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/9846357> ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description "" .
+
+<https://idr.openmicroscopy.org/Image/9846357> a :Image ;
+    rdfs:label "S11_HandE.ndpi [0]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/10801> ;
+    :AcquisitionDate 1456253599000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/25153199>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25157366>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 ;
+    schema:description "530002" .
+
+

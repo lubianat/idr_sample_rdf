@@ -1,0 +1,42 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/15159140> .
+
+<https://idr.openmicroscopy.org/Pixels/15159140> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/15159140> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 3.249998e-01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 3.25e-01 ] ;
+    :PhysicalSizeZ [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 1e+00 ] ;
+    :SignificantBits 16 ;
+    :SizeC 12 ;
+    :SizeT 1 ;
+    :SizeX 29593 ;
+    :SizeY 47964 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "Pending..." .
+
+<https://idr.openmicroscopy.org/Image/15159140> a :Image ;
+    rdfs:label "CellDIVE_IBEX_Immune_FL10.ims" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/4594824>,
+        <https://idr.openmicroscopy.org/Pixels/15159140> ;
+    omero:series 0 ;
+    ns1:Organism "Homo sapiens" .
+
+

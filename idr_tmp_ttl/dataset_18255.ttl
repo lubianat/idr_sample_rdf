@@ -1,0 +1,57 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38303836> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    :Map [ :Key "Alternative Organism Name" ;
+            :Value "Asterella gracilis (F.Weber) Underw." ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38303837> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/phenotype" ;
+    :Map [ :Key "Phenotype Term Accession" ;
+            :Value "GENEPIO_0100283" ],
+        [ :Key "Phenotype" ;
+            :Value "host specimen voucher field" ],
+        [ :Key "Phenotype Term Name" ;
+            :Value "host specimen voucher field" ],
+        [ :Key "Phenotype Term Accession URL" ;
+            :Value "http://purl.obolibrary.org/obo/GENEPIO_0100283" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38356606> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "GBIF Taxonomy" ;
+            :Value "GBIF:5286285" ],
+        [ :Key "Latitude" ;
+            :Value "58.030607" ],
+        [ :Key "Voucher Specimen" ;
+            :Value "JE4010742" ],
+        [ :Key "Image Description" ;
+            :Value "Mannia gracilis voucher specimen" ],
+        [ :Key "Basis of Record" ;
+            :Value "Preserved Specimen" ],
+        [ :Key "Geodetic Datum" ;
+            :Value "WGS84" ],
+        [ :Key "Specimen Description" ;
+            :Value "voucher specimen" ],
+        [ :Key "Longitude" ;
+            :Value "16.45569932" ] .
+
+<https://idr.openmicroscopy.org/Dataset/18255> a :Dataset ;
+    rdfs:label "Asterella gracilis SWE" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/15154257> ;
+    ns1:Organism "Mannia gracilis" .
+
+<https://idr.openmicroscopy.org/Image/15154257> a :Image ;
+    rdfs:label "IMG_0005 Asterella gracilis (Mannia gracilis) voucher specimen.ome.tiff" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/18255> ;
+    :AcquisitionDate 1684056471000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38303836>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38303837>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38356606> ;
+    omero:series 0 .
+
+

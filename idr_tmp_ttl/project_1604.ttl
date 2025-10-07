@@ -1,0 +1,33 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/31153416> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1604> ;
+    :Map [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Publication Authors" ;
+            :Value "Calderon-Delgado M, Lin MY, Tjiu JW, Huang SL" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000155 https://doi.org/10.17867/10000155" ],
+        [ :Key "Copyright" ;
+            :Value "Calderon-Delgado et al" ],
+        [ :Key "Release Date" ;
+            :Value "2021-02-11" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Publication Title" ;
+            :Value "OCT-MoS, a dataset of mouse skin squamous cell carcinoma stages by full-field optical coherence tomography" ] .
+
+<https://idr.openmicroscopy.org/Project/1604> a :Project ;
+    rdfs:label "idr0098-huang-octmos" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/31153416> ;
+    schema:description """Publication Title
+OCT-MoS, a dataset of mouse skin squamous cell carcinoma stages by full-field optical coherence tomography
+
+Study Description
+The incidence of cutaneous squamous cell carcinoma (SCC) has increased in recent years, while it remains as an understudied subject. Current methods for the diagnose of skin cancer are either invasive, present a low resolution, or images that are difficult to interpret. Full-field optical coherence tomography (FF-OCT) has proven its potential as a non-invasive imaging technique of epithelial tissue. The sub-micrometer resolution offered by FF-OCT is able to show fine features such as cell nuclei, blood vessels, and fibrous structures in the dermis. However, not many physicians are familiar with the images derived from this technique. Using a well-known mouse model of SCC, we acquired volumetric data from skin samples at different stages of the disease using our home-made FF-OCT system. We present OCT-Mouse Skin (OCT-MoS) dataset, a curated dataset of 3400 annotated tomograms distributed into four classes, representing different stages in the development of SCC: normal, dysplasia, papilloma, and SCC. This dataset has a high potential for reuse in areas such as cancer research, medical training, image processing, and deep learning.""" .
+
+

@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/28268849> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1401> ;
+    :Map [ :Key "PMC ID" ;
+            :Value "PMC7505660 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7505660" ],
+        [ :Key "Publication Authors" ;
+            :Value "Ali MZ, Parisutham V, Choubey S, Brewster RC" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000151 https://doi.org/10.17867/10000151" ],
+        [ :Key "Copyright" ;
+            :Value "Ali et al" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.7554/eLife.56517 https://doi.org/10.7554/eLife.56517" ],
+        [ :Key "Publication Title" ;
+            :Value "Inherent regulatory asymmetry emanating from network architecture in a prevalent autoregulatory motif" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "PubMed ID" ;
+            :Value "32808926 https://www.ncbi.nlm.nih.gov/pubmed/32808926" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Release Date" ;
+            :Value "2020-11-19" ] .
+
+<https://idr.openmicroscopy.org/Project/1401> a :Project ;
+    rdfs:label "idr0095-ali-asymmetry" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/28268849> ;
+    schema:description """Publication Title
+Inherent regulatory asymmetry emanating from network architecture in a prevalent autoregulatory motif
+
+Study Description
+Predicting gene expression from DNA sequence remains a major goal in the field of gene regulation. A challenge to this goal is the connectivity of the network, whose role in altering gene expression remains unclear. Here, we study a common autoregulatory network motif, the negative single-input module, to explore the regulatory properties inherited from the motif. Using stochastic simulations and a synthetic biology approach in E. coli, we find that the TF gene and its target genes have inherent asymmetry in regulation, even when their promoters are identical; the TF gene being more repressed than its targets. The magnitude of asymmetry depends on network features such as network size and TF binding affinities. Intriguingly, asymmetry disappears when the growth rate is too fast or too slow and is most significant for typical growth conditions. These results highlight the importance of accounting for network architecture in quantitative models of gene expression.""" .
+
+

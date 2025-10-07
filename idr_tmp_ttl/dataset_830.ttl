@@ -1,0 +1,56 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4570771> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000138160" ],
+        [ :Key "Gene Symbol" ;
+            :Value "KIF11" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000138160" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7396463> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line" ;
+    :Map [ :Key "Cell Line" ;
+            :Value "HeLa" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/9527978> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene/supplementary" ;
+    :Map [ :Key "Gene Annotation Comments" ;
+            :Value "Gene identifiers and symbols from GRCh38.p10, Ensembl release 89, May 2017." ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/9527979> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Channels" ;
+            :Value "587-621:mCherry | 622-695:SiR-DNA" ],
+        [ :Key "Channels" ;
+            :Value "490-552:GFP" ],
+        [ :Key "Cell ID" ;
+            :Value "cell0003_R0028" ],
+        [ :Key "Channels" ;
+            :Value "622-695:Dy-481XL" ] .
+
+<https://idr.openmicroscopy.org/Dataset/830> a :Dataset ;
+    rdfs:label "140411_KIF11_MitoSys1_conc" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/3500676> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/3500676> a :Image ;
+    rdfs:label "cell0003_R0028_T0001" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/830> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/4570771>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7396463>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/9527978>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/9527979> ;
+    omero:series 0 .
+
+

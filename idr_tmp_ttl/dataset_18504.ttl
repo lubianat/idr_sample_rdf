@@ -1,0 +1,54 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38323271> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Sample reused from" ;
+            :Value "idr0116" ],
+        [ :Key "Description" ;
+            :Value "npod control" ],
+        [ :Key "BioSample ID" ;
+            :Value "SAMN15879183" ],
+        [ :Key "Organism Part" ;
+            :Value "Pancreas" ],
+        [ :Key "Original large-scale EM nanotomy" ;
+            :Value "http://www.nanotomy.org/OA/nPOD/6126-368b/0.html" ],
+        [ :Key "nPOD ID" ;
+            :Value "6126" ],
+        [ :Key "Sex" ;
+            :Value "male" ],
+        [ :Key "Diagnosis" ;
+            :Value "No diabetes" ],
+        [ :Key "Original large-scale EM IDR" ;
+            :Value "https://idr.openmicroscopy.org/webclient/img_detail/13457650/?dataset=15186" ],
+        [ :Key "Nanotomy URL" ;
+            :Value "http://www.nanotomy.org/avivator/?image_url=http://www.nanotomy.org/OA/Duinkerken2024NPJI/figures/fig1/Figure1_Multichannel.ome.tif" ],
+        [ :Key "Sample ID" ;
+            :Value "6126" ],
+        [ :Key "Ethnic or Racial Group" ;
+            :Value "Hispanic/Latino" ],
+        [ :Key "BioSample URL" ;
+            :Value "https://www.ncbi.nlm.nih.gov/biosample/SAMN15879183" ],
+        [ :Key "Age" ;
+            :Value "25.2" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/18504> a :Dataset ;
+    rdfs:label "npod control" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/15160018> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/15160018> a :Image ;
+    rdfs:label "Figure1_Multichannel.ome.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/18504> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38323271>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 .
+
+

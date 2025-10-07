@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/18504> a :Dataset ;
+    rdfs:label "npod control" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/3102> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/38323270> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/3102> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/64272683> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/3102> a :Project ;
+    rdfs:label "idr0165-duinkerken-hyperspectraledx/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/18504>,
+        <https://idr.openmicroscopy.org/FileAnnotation/38323270> ;
+    schema:description """Publication Title
+Automated analysis of ultrastructure through large-scale hyperspectral electron microscopy
+
+Experiment Description
+	Large-scale scanning-transmission EM complemented with EDX imaging (STEM-EDX) on conventionally processed human pancreas and skin EM samples. The hyperspectral EDX output was subsequently used as input for automated ultrasctructure feature recognition.""" .
+
+

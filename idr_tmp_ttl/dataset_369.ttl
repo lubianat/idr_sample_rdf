@@ -1,0 +1,63 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598319> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSMUSG00000035021" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSMUSG00000035021" ],
+        [ :Key "Gene Symbol" ;
+            :Value "Baz1a" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598355> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene/supplementary" ;
+    :Map [ :Key "Human Ortholog URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000198604" ],
+        [ :Key "Human Ortholog Gene Symbol" ;
+            :Value "BAZ1A" ],
+        [ :Key "Human Ortholog" ;
+            :Value "ENSG00000198604" ],
+        [ :Key "Gene Annotation Comments" ;
+            :Value "Gene Identifiers and Symbols: Mouse, GRCm38.p4, Ensembl mouse release 84, Mar 2016  Human, GRCh38.p5, Ensembl Human release 84, Mar 2016. Added by IDR curators." ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598356> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Individual" ;
+            :Value "Baz1a-14-100" ],
+        [ :Key "Channels" ;
+            :Value "RGB" ],
+        [ :Key "Genotype" ;
+            :Value "Baz1a knockout" ],
+        [ :Key "Image File Type" ;
+            :Value "raw" ],
+        [ :Key "Sex" ;
+            :Value "female" ],
+        [ :Key "Organism Part" ;
+            :Value "brain" ] .
+
+<https://idr.openmicroscopy.org/Dataset/369> a :Dataset ;
+    rdfs:label "Baz1a-14-100-brain" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/1920093> ;
+    ns1:Organism "Mus musculus" .
+
+<https://idr.openmicroscopy.org/Image/1920093> a :Image ;
+    rdfs:label "Bazla-14-100-brain - 2015-06-19 23.34.11.ndpi [Series 1]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/369> ;
+    :AcquisitionDate 1434760525000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/6598299>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598319>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598355>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598356> ;
+    omero:series 0 ;
+    schema:description "070263" .
+
+

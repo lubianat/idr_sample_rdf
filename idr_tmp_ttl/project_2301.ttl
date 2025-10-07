@@ -1,0 +1,30 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35535387> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/Dataset/16602> a :Dataset ;
+    rdfs:label "NUP107" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2301> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/35535387> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/35535154> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2301> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/43413950> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/2301> a :Project ;
+    rdfs:label "idr0115-otsuka-nucleoporins/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/16602>,
+        <https://idr.openmicroscopy.org/FileAnnotation/35535154> ;
+    schema:description """Publication Title
+A quantitative map of nuclear pore assembly reveals two distinct mechanisms
+
+Experiment Description
+3D time-lapse imaging of nucleoporins and DNA during mitosis exit.""" .
+
+

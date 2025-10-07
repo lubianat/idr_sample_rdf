@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/1226> a :Dataset ;
+    rdfs:label "YDA141_AGA1y_FIG1r_kss1D_PheromoneTreatment" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/401> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/9524361> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/401> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/15832365> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/401> a :Project ;
+    rdfs:label "idr0040-aymoz-singlecell/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/1226>,
+        <https://idr.openmicroscopy.org/FileAnnotation/9524361> ;
+    schema:description """Publication Title
+Timing of gene expression in a cell-fate decision system.
+
+Experiment Description
+Time-lapse with addition of 1uM alpha-factor at time 0""" .
+
+

@@ -1,0 +1,37 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/38359089> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/3157> ;
+    :Map [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "PubMed ID" ;
+            :Value "33077913 https://www.ncbi.nlm.nih.gov/pubmed/33077913" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC7610512 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7610512" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1038/s41588-020-00716-8 https://doi.org/10.1038/s41588-020-00716-8" ],
+        [ :Key "Copyright" ;
+            :Value "Szabo et al" ],
+        [ :Key "Publication Authors" ;
+            :Value "Szabo Q, Donjon A, Jerkovic I, Papadopoulos GL, Cheutin T, Bonev B, Nora EP, Bruneau BG, Bantignies F, Cavalli G" ],
+        [ :Key "Publication Title" ;
+            :Value "Regulation of single-cell genome organization into TADs and chromatin nanodomains" ],
+        [ :Key "Release Date" ;
+            :Value "2025-05-08" ] .
+
+<https://idr.openmicroscopy.org/Project/3157> a :Project ;
+    rdfs:label "idr0156-szabo-tadcnd" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/38359089> ;
+    schema:description """Publication Title
+Regulation of single-cell genome organization into TADs and chromatin nanodomains
+
+Study Description
+The genome folds into a hierarchy of three-dimensional structures within the nucleus. At the sub-megabase scale, chromosomes form topologically associating domains (TADs). However, how TADs fold in single cells is elusive. Here, we reveal TAD features inaccessible to cell population analysis by using super-resolution microscopy. TAD structures and physical insulation associated with their borders are variable between individual cells,  yet chromatin intermingling is enriched within TADs compared to adjacent TADs in most cells. The spatial segregation of TADs is further exacerbated during cell differentiation.  Favored interactions within TADs are regulated by cohesin and CTCF through distinct mechanisms:  cohesin generates chromatin contacts and intermingling while CTCF prevents inter-TAD contacts.  Furthermore, TADs are subdivided into discrete nanodomains, which persist in cells depleted of CTCF or cohesin,  whereas disruption of nucleosome contacts alters their structural organization. Altogether, these results provide a physical basis for the folding of individual chromosomes at the nanoscale.""" .
+
+

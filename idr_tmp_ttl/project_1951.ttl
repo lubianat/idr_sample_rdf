@@ -1,0 +1,52 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/15001> a :Dataset ;
+    rdfs:label "SNAP-NUP107" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1951> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/33418134> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1951> ;
+    :Map [ :Key "Data DOI" ;
+            :Value "10.17867/10000166 https://doi.org/10.17867/10000166" ],
+        [ :Key "Release Date" ;
+            :Value "2021-09-01" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1091/mbc.E20-11-0728 https://doi.org/10.1091/mbc.E20-11-0728" ],
+        [ :Key "Publication Authors" ;
+            :Value "Sabinina VJ, Hossain MJ, Hrich JK, Hoess P, Nijmeijer B, Mosalaganti S, Kueblbeck M, Callegari A, Szymborska A, Beck M, Ries J, Ellenberg J" ],
+        [ :Key "PubMed ID" ;
+            :Value "34191541 https://www.ncbi.nlm.nih.gov/pubmed/34191541" ],
+        [ :Key "Study Type" ;
+            :Value "time-lapse imaging" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0108-experimentA-annotation.csv https://github.com/IDR/idr0108-sabinina-nuclearporecomplex/blob/HEAD/experimentA/idr0108-experimentA-annotation.csv" ],
+        [ :Key "Publication Title" ;
+            :Value "3D super-resolution fluorescence microscopy maps the variable molecular architecture of the Nuclear Pore Complex" ],
+        [ :Key "Sample Type" ;
+            :Value "cell" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Copyright" ;
+            :Value "Sabinina et al" ],
+        [ :Key "Imaging Method" ;
+            :Value "super-resolution microscopy" ] .
+
+<https://idr.openmicroscopy.org/Project/1951> a :Project ;
+    rdfs:label "idr0108-sabinina-nuclearporecomplex/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/15001>,
+        <https://idr.openmicroscopy.org/MapAnnotation/33418134> ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description """Publication Title
+3D super-resolution fluorescence microscopy maps the variable molecular architecture of the Nuclear Pore Complex
+
+Experiment Description
+Dual color super-resolution imaging of ELYS and NUP107, NUP133, RANBP2, SEH1, TPR.""" .
+
+

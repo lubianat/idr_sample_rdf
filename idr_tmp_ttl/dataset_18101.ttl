@@ -1,0 +1,54 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38278118> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Core Number" ;
+            :Value "1" ],
+        [ :Key "RFS*" ;
+            :Value "0" ],
+        [ :Key "Sx Tumor Size (cm)" ;
+            :Value "1" ],
+        [ :Key "Age at Dx" ;
+            :Value "34" ],
+        [ :Key "RFS" ;
+            :Value "9.17" ],
+        [ :Key "T Stage" ;
+            :Value "1" ],
+        [ :Key "Organism Part" ;
+            :Value "Breast" ],
+        [ :Key "BRCA Status" ;
+            :Value "BRCA2 mut" ],
+        [ :Key "Sx Grade" ;
+            :Value "3" ],
+        [ :Key "OS*" ;
+            :Value "0" ],
+        [ :Key "Channels" ;
+            :Value "1:S100A4-Opal 520, 2:CK-Opal 570, 3:PDPN-Opal 650, 4:DAPI, 5:Bright-field" ],
+        [ :Key "OS" ;
+            :Value "9.4" ],
+        [ :Key "LN" ;
+            :Value "0" ],
+        [ :Key "Patient Number" ;
+            :Value "10" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/18101> a :Dataset ;
+    rdfs:label "1-TNBC" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/15148237> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/15148237> a :Image ;
+    rdfs:label "Patient_10_core_1.tiff" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/18101> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38278118>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 .
+
+

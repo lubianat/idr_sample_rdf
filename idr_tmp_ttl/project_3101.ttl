@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/18501> a :Dataset ;
+    rdfs:label "DS0001" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/3101> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/38323227> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/3101> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/64272659> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/3101> a :Project ;
+    rdfs:label "idr0159-strobl-insectlightsheet/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/18501>,
+        <https://idr.openmicroscopy.org/FileAnnotation/38323227> ;
+    schema:description """Publication Title
+Non-invasive long-term fluorescence live imaging of Tribolium castaneum embryos
+
+Experiment Description
+Fluorescence live imaging of a Tribolium castaneum embryo.""" .
+
+

@@ -1,0 +1,74 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6625787> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6630972> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier" ;
+            :Value "YBR040W" ],
+        [ :Key "Gene Symbol" ;
+            :Value "FIG1" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "https://www.yeastgenome.org/locus/YBR040W" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6663724> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "AGA1" ],
+        [ :Key "Gene Identifier" ;
+            :Value "YNR044W" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "https://www.yeastgenome.org/locus/YNR044W" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/9525139> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Channels" ;
+            :Value "CFP:nuclei" ],
+        [ :Key "Strain" ;
+            :Value "YDA141" ],
+        [ :Key "Channels" ;
+            :Value "RFP:pFIG1-dPSTR" ],
+        [ :Key "Mating Type" ;
+            :Value "mating type a" ],
+        [ :Key "Genotype" ;
+            :Value "pAGA1-dPSTRY" ],
+        [ :Key "Treatment" ;
+            :Value "1uM Pheromone at Time 0" ],
+        [ :Key "Genotype" ;
+            :Value "Histone-CFP" ],
+        [ :Key "EFO term" ;
+            :Value "EFO_0001275" ],
+        [ :Key "Genotype" ;
+            :Value "pFIG1-dPSTRR" ],
+        [ :Key "Channels" ;
+            :Value "BF1: Brightfield out of focus" ],
+        [ :Key "Channels" ;
+            :Value "BF: Brightfield" ],
+        [ :Key "Genotype" ;
+            :Value "kss1" ],
+        [ :Key "Channels" ;
+            :Value "YFP: pAGA1-dPSTR" ] .
+
+<https://idr.openmicroscopy.org/Dataset/1226> a :Dataset ;
+    rdfs:label "YDA141_AGA1y_FIG1r_kss1D_PheromoneTreatment" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/3491626> ;
+    ns1:Organism "Saccharomyces cerevisiae" .
+
+<https://idr.openmicroscopy.org/Image/3491626> a :Image ;
+    rdfs:label "Pos20" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/1226> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/6625787>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6630972>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6663724>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/9525139> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/38083162> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2757> ;
+    :Map [ :Key "Publication Title" ;
+            :Value "Cohesin-mediated DNA loop extrusion resolves sister chromatids in G2 phase" ],
+        [ :Key "PubMed ID" ;
+            :Value "37357575 https://www.ncbi.nlm.nih.gov/pubmed/37357575" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "External URL" ;
+            :Value "https://github.com/gerlichlab/Batty_et_al_EMBO.J_2023" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Release Date" ;
+            :Value "2023-08-17" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000191 https://doi.org/10.17867/10000191" ],
+        [ :Key "Copyright" ;
+            :Value "Batty et al" ],
+        [ :Key "Publication Authors" ;
+            :Value "Batty P, Langer CCH, Takacs Z, Tang W, Blaukopf C, Peters J-M, Gerlich DW" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.15252/embj.2023113475 https://doi.org/10.15252/embj.2023113475" ] .
+
+<https://idr.openmicroscopy.org/Project/2757> a :Project ;
+    rdfs:label "idr0149-batty-sisterchromatids" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/38083162> ;
+    schema:description """Publication Title
+Cohesin-mediated DNA loop extrusion resolves sister chromatids in G2 phase
+
+Study Description
+Genetic information is stored in linear DNA molecules, which fold extensively inside cells. DNA replication along the folded template path yields two sister chromatids that initially occupy the same nuclear region in a highly intertwined arrangement. Dividing cells must disentangle and condense the sister chromatids into separate bodies such that a microtubule-based spindle can move them to opposite poles. While the spindle-mediated transport of sister chromatids has been studied in detail, the chromosome-intrinsic mechanics pre-segregating sister chromatids have remained elusive. Here, we show that human sister chromatids resolve extensively already during interphase, in a process dependent on the loop-extruding activity of cohesin, but not that of condensins. Increasing cohesin’s looping capability increases sister DNA resolution in interphase nuclei to an extent normally seen only during mitosis, despite the presence of abundant arm cohesion. That cohesin can resolve sister chromatids so extensively in the absence of mitosis-specific activities indicates that DNA loop extrusion is a generic mechanism for segregating replicated genomes, shared across different Structural Maintenance of Chromosomes (SMC) protein complexes in all kingdoms of life.""" .
+
+

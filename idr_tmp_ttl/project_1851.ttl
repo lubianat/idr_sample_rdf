@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/33373442> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1851> ;
+    :Map [ :Key "PMC ID" ;
+            :Value "PMC8119502 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8119502" ],
+        [ :Key "PubMed ID" ;
+            :Value "33986306 https://www.ncbi.nlm.nih.gov/pubmed/33986306" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Copyright" ;
+            :Value "Lee et al" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000163 https://doi.org/10.17867/10000163" ],
+        [ :Key "Publication Title" ;
+            :Value "Distinct Roles of Tumor Associated Mutations in Collective Cell Migration" ],
+        [ :Key "Publication Authors" ;
+            :Value "Lee RM, Vitolo MI, Losert W, Martin SS" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1038/s41598-021-89130-6 https://doi.org/10.1038/s41598-021-89130-6" ],
+        [ :Key "Release Date" ;
+            :Value "2021-06-30" ] .
+
+<https://idr.openmicroscopy.org/Project/1851> a :Project ;
+    rdfs:label "idr0111-lee-cellmigration" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/33373442> ;
+    schema:description """Publication Title
+Distinct Roles of Tumor Associated Mutations in Collective Cell Migration
+
+Study Description
+Recent evidence suggests that groups of cells are more likely to form clinically dangerous metastatic tumors, emphasizing the importance of understanding mechanisms underlying collective behavior. The emergent collective behavior of migrating cell sheets in vitro has been shown to be disrupted in tumorigenic cells but the connection between this behavior and in vivo tumorigenicity remains unclear. We use particle image velocimetry to measure a multidimensional migration phenotype for genetically defined human breast epithelial cell lines that range in their in vivo behavior from non-tumorigenic to aggressively metastatic. By using cells with controlled mutations, we show that PTEN deletion enhances collective migration, while Ras activation suppresses it, even when combined with PTEN deletion. These opposing effects on collective migration of two mutations that are frequently found in patient tumors could be exploited in the development of novel treatments for metastatic disease. Our methods are based on label-free phase contrast imaging, and thus could easily be applied to patient tumor cells. The short time scales of our approach do not require potentially selective growth, and thus in combination with label-free imaging would allow multidimensional collective migration phenotypes to be utilized in clinical assessments of metastatic potential.""" .
+
+

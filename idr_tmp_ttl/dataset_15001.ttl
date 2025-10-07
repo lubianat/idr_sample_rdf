@@ -1,0 +1,57 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38359166> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene/supplementary" ;
+    :Map [ :Key "Gene Annotation Comments" ;
+            :Value "Gene identifiers and symbols from GRCh38.p10, Ensembl release 89, May 2017." ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38359167> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Experimental Condition" ;
+            :Value "Genome-edited cell" ],
+        [ :Key "Image Channels Comments" ;
+            :Value "The emitted light was split with a 665LP dichroic mirror with the longer wavelengths filtered by a 685/70 filter and imaged in the bottom half of the camera and the shorter wavelengths filtered by a 676/37 filter and imaged in the upper half. These two channels were used in a ratiometric procedure to assign signal to the channels of the reconstructed images." ],
+        [ :Key "Image File Type" ;
+            :Value "raw blinking data" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4627424> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000111581" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000111581" ],
+        [ :Key "Gene Symbol" ;
+            :Value "NUP107" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7907544> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line" ;
+    :Map [ :Key "Cell Line" ;
+            :Value "U2OS" ] .
+
+<https://idr.openmicroscopy.org/Dataset/15001> a :Dataset ;
+    rdfs:label "SNAP-NUP107" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/13425351> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/13425351> a :Image ;
+    rdfs:label "01_638i100_UVi50_Boosti150mW_x20_2C-A647-CF680_1_MMStack_Pos0.ome.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/15001> ;
+    :AcquisitionDate 1532682691000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38359166>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38359167>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4627424>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7907544> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

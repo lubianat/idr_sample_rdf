@@ -1,0 +1,41 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/33515871> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2104> ;
+    :Map [ :Key "Publication Title" ;
+            :Value "MarrowQuant in Aging and Aplasia: A Digital Pathology Workflow For Quantification of Bone Marrow Compartments in Histological Sections" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000170 https://doi.org/10.17867/10000170" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Release Date" ;
+            :Value "2021-11-10" ],
+        [ :Key "Publication Authors" ;
+            :Value "Tratwal J, Bekri D, Boussema C, Sarkis R, Kunz N, Koliqi T, Rojas-Sutterlin S, Schyrr F, Tavakol DN, Campos V, Scheller EL, Sarro R, Barcena C, Bisig B, Nardi V, de Leval L, Burri O, Naveiras O" ],
+        [ :Key "Study Title" ;
+            :Value "Quantification of Bone Marrow Compartments in Histological Sections" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "PubMed ID" ;
+            :Value "33071956 https://www.ncbi.nlm.nih.gov/pubmed/33071956" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.3389/fendo.2020.00480 https://doi.org/10.3389/fendo.2020.00480" ],
+        [ :Key "Copyright" ;
+            :Value "Tratwal et al" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC7542184 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7542184" ] .
+
+<https://idr.openmicroscopy.org/Project/2104> a :Project ;
+    rdfs:label "idr0096-tratwal-marrowquant" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/33515871> ;
+    schema:description """Publication Title
+MarrowQuant in Aging and Aplasia: A Digital Pathology Workflow For Quantification of Bone Marrow Compartments in Histological Sections
+
+Study Description
+We report the development of a semi-automated image analysis plug-in, MarrowQuant, which employs the open-source software QuPath, to systematically quantify multiple bone components in H&E sections in an unbiased manner. MarrowQuant discerns and quantifies the areas occupied by bone, adipocyte ghosts, hematopoietic cells and the interstitial/microvascular compartment. A separate feature, AdipoQuant, fragments adipocyte ghosts in H&E-stained sections of extramedullary adipose tissue sections to render adipocyte area and size distribution. Quantification of BM hematopoietic cellularity with MarrowQuant lies within the range of scoring by four independent pathologists, while quantification of the total adipocyte area in whole bone sections compares with volumetric measurements.""" .
+
+

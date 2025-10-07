@@ -1,0 +1,48 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/7313398> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/phenotype" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/1884807> ;
+    :Map [ :Key "Phenotype" ;
+            :Value "protein localized to centrosome" ],
+        [ :Key "Phenotype Term Accession" ;
+            :Value "CMPO_0000425" ],
+        [ :Key "Phenotype Term Accession URL" ;
+            :Value "http://www.ebi.ac.uk/cmpo/CMPO_0000425" ],
+        [ :Key "Phenotype Term Name" ;
+            :Value "protein localized in centrosome phenotype" ] .
+
+<https://idr.openmicroscopy.org/Pixels/1884807> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/1884807> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 3.96e-02 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 3.96e-02 ] ;
+    :PhysicalSizeZ [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 1.25e-01 ] ;
+    :SignificantBits 32 ;
+    :SizeC 3 ;
+    :SizeT 1 ;
+    :SizeX 256 ;
+    :SizeY 256 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/8> ;
+    omero:sha1 "33dd0d24806bdbb4041c6d6f7c56dce45f5642be" .
+
+<https://idr.openmicroscopy.org/Image/1884807> a :Image ;
+    rdfs:label "Centrin_PCNT_Cep215_20110506_Fri-1545_0_SIR_PRJ.dv" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/7313398>,
+        <https://idr.openmicroscopy.org/Pixels/1884807> ;
+    omero:series 0 .
+
+

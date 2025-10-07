@@ -1,0 +1,49 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/9822151> .
+
+<https://idr.openmicroscopy.org/Image/9822151> a :Image ;
+    rdfs:label "hSIOs-1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/4594824>,
+        <https://idr.openmicroscopy.org/Pixels/9822151> ;
+    omero:series 0 ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Pixels/9822151> a :Pixels ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/ROI/1432201> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/9822151> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "nm" ;
+            :Unit "NANOMETER" ;
+            :Value 9.96747e-01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "nm" ;
+            :Unit "NANOMETER" ;
+            :Value 9.96747e-01 ] ;
+    :SignificantBits 16 ;
+    :SizeC 1 ;
+    :SizeT 1 ;
+    :SizeX 79360 ;
+    :SizeY 167424 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "Pending..." .
+
+<https://idr.openmicroscopy.org/Polygon/1795451> a :Polygon ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/ROI/1432201> ;
+    :Points "4251.00,24361.50 74065.50,28285.50 68343.00,153036.00 817.50,150093.00" ;
+    :Text "Figure 4a" .
+
+<https://idr.openmicroscopy.org/ROI/1432201> a :ROI ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Polygon/1795451> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Pixels/9822151> ;
+    :shapes <https://idr.openmicroscopy.org/Polygon/1795451> .
+
+

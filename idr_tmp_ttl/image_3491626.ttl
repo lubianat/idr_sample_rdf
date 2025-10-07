@@ -1,0 +1,36 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/6630972> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/3491626> ;
+    :Map [ :Key "Gene Identifier URL" ;
+            :Value "https://www.yeastgenome.org/locus/YBR040W" ],
+        [ :Key "Gene Symbol" ;
+            :Value "FIG1" ],
+        [ :Key "Gene Identifier" ;
+            :Value "YBR040W" ] .
+
+<https://idr.openmicroscopy.org/Pixels/3491626> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/3491626> ;
+    :SignificantBits 16 ;
+    :SizeC 5 ;
+    :SizeT 20 ;
+    :SizeX 2048 ;
+    :SizeY 2048 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "d449045e9ddaa2f48db6503efcf2d3dc65cd8136" .
+
+<https://idr.openmicroscopy.org/Image/3491626> a :Image ;
+    rdfs:label "Pos20" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/6630972>,
+        <https://idr.openmicroscopy.org/Pixels/3491626> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

@@ -1,0 +1,55 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/10751> a :Dataset ;
+    rdfs:label "Brain" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1201> ;
+    schema:description "" .
+
+<https://idr.openmicroscopy.org/MapAnnotation/25152985> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1201> ;
+    :Map [ :Key "PubMed ID" ;
+            :Value "30971684 https://www.ncbi.nlm.nih.gov/pubmed/30971684" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0048-experimentA-annotation.csv https://github.com/IDR/idr0048-abdeladim-chroms/blob/HEAD/experimentA/idr0048-experimentA-annotation.csv" ],
+        [ :Key "Publication Authors" ;
+            :Value "Abdeladim L, Matho KS, Clavreul S, Mahou P, Sintes J-M, Solinas X, Arganda-Carreras I, Turney SG, Lichtman JW, Chessel A, Bemelmans A-P, Loulier K, Supatto W, Livet J, Beaurepaire E" ],
+        [ :Key "Publication Title" ;
+            :Value "Multicolor multiscale brain imaging with chromatic multiphoton serial microscopy" ],
+        [ :Key "Release Date" ;
+            :Value "2020-08-12" ],
+        [ :Key "Sample Type" ;
+            :Value "tissue" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1038/s41467-019-09552-9 https://doi.org/10.1038/s41467-019-09552-9" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC6458155 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6458155" ],
+        [ :Key "Copyright" ;
+            :Value "Abdeladim et al" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Imaging Method" ;
+            :Value "multi-photon microscopy" ],
+        [ :Key "Study Type" ;
+            :Value "microscopy assay" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000142 https://doi.org/10.17867/10000142" ],
+        [ :Key "License" ;
+            :Value "CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/" ] .
+
+<https://idr.openmicroscopy.org/Project/1201> a :Project ;
+    rdfs:label "idr0048-abdeladim-chroms/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/10751>,
+        <https://idr.openmicroscopy.org/MapAnnotation/25152985> ;
+    ns1:Organism "Mus musculus" ;
+    schema:description """Publication Title
+Multicolor multiscale brain imaging with chromatic multiphoton serial microscopy
+
+Experiment Description
+Multicolor brain-wide anatomical mapping and high-resolution continuous multicolor imaging of a >5mm3 cortical portion.  Astrocytes and layer 2/3 neurons are 'Brainbow-labeled'.  The dataset consists of a sequence of 92 high-resolution multicolor 2D whole-brain sections with high-content anatomical details and gives access to single-cell astrocyte morphologies with subcellular resolution over an unprecedented millimetric spatial scale.""" .
+
+

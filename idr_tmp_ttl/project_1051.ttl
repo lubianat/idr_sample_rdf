@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/10201> a :Dataset ;
+    rdfs:label "Intestinal Organoids" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1051> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/25041063> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1051> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/29635625> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/1051> a :Project ;
+    rdfs:label "idr0083-lamers-sarscov2/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/10201>,
+        <https://idr.openmicroscopy.org/FileAnnotation/25041063> ;
+    schema:description """Publication Title
+SARS-CoV-2 productively Infects Human Gut Enterocytes
+
+Experiment Description
+TEM analysis of SARS-CoV-2 infected intestine organoids""" .
+
+

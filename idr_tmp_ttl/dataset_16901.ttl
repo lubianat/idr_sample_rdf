@@ -1,0 +1,41 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35997323> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    :Map [ :Key "Alternative Organism Name" ;
+            :Value "Lunularia cruciata (L.) Dumort. ex Lindb." ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35997327> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Basis of Record" ;
+            :Value "Preserved Specimen" ],
+        [ :Key "Image Description" ;
+            :Value "NCBI specimen voucher" ],
+        [ :Key "Voucher Specimen" ;
+            :Value "Peters-2021-42" ],
+        [ :Key "Specimen Description" ;
+            :Value "voucher specimen" ],
+        [ :Key "GBIF Taxonomy" ;
+            :Value "GBIF:5286308" ],
+        [ :Key "Open Tree Taxonomy" ;
+            :Value "GBIF:5286308" ] .
+
+<https://idr.openmicroscopy.org/Dataset/16901> a :Dataset ;
+    rdfs:label "Lunularia cruciata" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/14276280> ;
+    ns1:Organism "Lunularia cruciata" .
+
+<https://idr.openmicroscopy.org/Image/14276280> a :Image ;
+    rdfs:label "IMG_0005 Lunularia cruciata voucher specimen.ome.tiff" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/16901> ;
+    :AcquisitionDate 1667829649000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/35997323>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35997327> ;
+    omero:series 0 .
+
+

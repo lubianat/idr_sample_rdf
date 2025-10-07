@@ -1,0 +1,825 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318034> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_2892754" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2892754" ],
+        [ :Key "Antibody Name" ;
+            :Value "SPARC" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318039> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_10734358" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD20" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_10734358" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318042> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2566326" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2566326" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD31" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318053> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_10611571" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_10611571" ],
+        [ :Key "Antibody Name" ;
+            :Value "Ki-67" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318054> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD8" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_10549301" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_10549301" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318060> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_2892756" ],
+        [ :Key "Antibody Name" ;
+            :Value "LYVE-1" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2892756" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318062> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD39" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_940425" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_940425" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318069> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Desmin" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2892748" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2892748" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38318070> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2892753" ],
+        [ :Key "Antibody Name" ;
+            :Value "Vimentin" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2892753" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319926> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_2892553" ],
+        [ :Key "Antibody Name" ;
+            :Value "Chromogranin A" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2892553" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319927> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_1134002" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD163" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_1134002" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319928> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_2892737" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD3" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2892737" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319929> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD99" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_306816" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_306816" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319930> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD11c" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2864379" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2864379" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319931> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_3095828" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD7" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_3095828" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319932> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_2892741" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2892741" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD34" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319933> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_493037" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_493037" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD5" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319934> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_2892767" ],
+        [ :Key "Antibody Name" ;
+            :Value "Beta-tubulin III" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2892767" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319935> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Valpha7.2" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_10899577" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_10899577" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319936> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_3095829" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD4" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_3095829" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319937> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_492984" ],
+        [ :Key "Antibody Name" ;
+            :Value "FOXP3" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_492984" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319938> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_3095830" ],
+        [ :Key "Antibody Name" ;
+            :Value "Lamin A" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_3095830" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319939> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_314580" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD123" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_314580" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319940> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "HLA-DR" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2892750" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2892750" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319941> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD206" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2913079" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2913079" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319942> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2573623" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2573623" ],
+        [ :Key "Antibody Name" ;
+            :Value "AIRE" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319943> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_3086601" ],
+        [ :Key "Antibody Name" ;
+            :Value "Aquaporin 1" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_3086601" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319944> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_493635" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_493635" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD49f" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319945> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Lumican" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_3095832" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_3095832" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319946> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD49a" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2129242" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2129242" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319947> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Keratin 15" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2616894" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2616894" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319948> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2857448" ],
+        [ :Key "Antibody Name" ;
+            :Value "Annexin 1" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2857448" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319949> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_3095833" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_3095833" ],
+        [ :Key "Antibody Name" ;
+            :Value "Keratin 14" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319950> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_3095834" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_3095834" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD15" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319951> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_1089218" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_1089218" ],
+        [ :Key "Antibody Name" ;
+            :Value "gammadelta TCR" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319952> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD45" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2892743" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2892743" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319953> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Synaptophysin" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2783411" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2783411" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319954> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_1834350" ],
+        [ :Key "Antibody Name" ;
+            :Value "Pan-Cytokeratin" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_1834350" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319955> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_3095835" ],
+        [ :Key "Antibody Name" ;
+            :Value "Keratin 5" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_3095835" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319956> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_2573631" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_2573631" ],
+        [ :Key "Antibody Name" ;
+            :Value "alpha-SMA" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319957> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_3095836" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_3095836" ],
+        [ :Key "Antibody Name" ;
+            :Value "Keratin 8" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319958> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/OMAP" ;
+    :Map [ :Key "OMAP Number URL" ;
+            :Value "https://lod.humanatlas.io/omap/17-thymus-ibex/v1.0/" ],
+        [ :Key "OMAP Number" ;
+            :Value "OMAP-17" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319973> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD8" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:25" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319974> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Chromogranin A" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:50" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319975> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:100" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD163" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319976> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD3" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:300" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319977> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:200" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD99" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319978> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD11c" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:100" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319979> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:100" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD20" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319980> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:200" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD7" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319981> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD34" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:50" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319982> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:200" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD5" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319983> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:10" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD31" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319984> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:10" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD39" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319985> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Beta-tubulin III" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:100" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319986> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Valpha7.2" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:25" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319987> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:50" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD4" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319988> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "FOXP3" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:15" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319989> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:10" ],
+        [ :Key "Antibody Name" ;
+            :Value "Lamin A" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319990> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD123" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:25" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319991> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "HLA-DR" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:400" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319992> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:400" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD206" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319993> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:200" ],
+        [ :Key "Antibody Name" ;
+            :Value "SPARC" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319994> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Desmin" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:500" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319995> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:40" ],
+        [ :Key "Antibody Name" ;
+            :Value "AIRE" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319996> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:3000" ],
+        [ :Key "Antibody Name" ;
+            :Value "Aquaporin 1" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319997> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Ki-67" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:25" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319998> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:25" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD49f" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38319999> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:250" ],
+        [ :Key "Antibody Name" ;
+            :Value "LYVE-1" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320000> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:200" ],
+        [ :Key "Antibody Name" ;
+            :Value "Lumican" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320001> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:100" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD49a" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320002> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:600" ],
+        [ :Key "Antibody Name" ;
+            :Value "Keratin 15" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320003> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:100" ],
+        [ :Key "Antibody Name" ;
+            :Value "Annexin 1" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320004> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Vimentin" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:800" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320005> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:1000" ],
+        [ :Key "Antibody Name" ;
+            :Value "Keratin 14" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320006> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "CD15" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:400" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320007> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:50" ],
+        [ :Key "Antibody Name" ;
+            :Value "gammadelta TCR" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320008> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:300" ],
+        [ :Key "Antibody Name" ;
+            :Value "CD45" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320009> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Synaptophysin" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:200" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320010> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Pan-Cytokeratin" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:100" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320011> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:300" ],
+        [ :Key "Antibody Name" ;
+            :Value "Keratin 5" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320012> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "alpha-SMA" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:200" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320013> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Keratin 8" ],
+        [ :Key "Dilution Factor" ;
+            :Value "1:200" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320014> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Secondary Antibody 3 Name" ;
+            :Value "Donkey anti-goat" ],
+        [ :Key "Secondary Antibody 4 Name" ;
+            :Value "Goat anti-chicken" ],
+        [ :Key "Secondary Antibody 4 Identifier" ;
+            :Value "AB_2762846" ],
+        [ :Key "Secondary Antibody 2 Identifier" ;
+            :Value "AB_2534018" ],
+        [ :Key "Secondary Antibody 5 Name" ;
+            :Value "Donkey anti-mouse" ],
+        [ :Key "Secondary Antibody 5 Identifier" ;
+            :Value "AB_2340860" ],
+        [ :Key "Secondary Antibody 1 Dilution" ;
+            :Value "1:400" ],
+        [ :Key "Secondary Antibody 1 Identifier" ;
+            :Value "AB_2868380" ],
+        [ :Key "Secondary Antibody 1 Name" ;
+            :Value "Alpaca anti-mouse" ],
+        [ :Key "Secondary Antibody 4 Dilution" ;
+            :Value "1:400" ],
+        [ :Key "Secondary Antibody 5 Dilution" ;
+            :Value "1:200" ],
+        [ :Key "Secondary Antibody 3 Dilution" ;
+            :Value "1:200" ],
+        [ :Key "Secondary Antibody 2 Name" ;
+            :Value "Donkey anti-rabbit" ],
+        [ :Key "Secondary Antibody 2 Dilution" ;
+            :Value "1:200" ],
+        [ :Key "Secondary Antibody 3 Identifier" ;
+            :Value "AB_2535741" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38320015> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Organism Part 2" ;
+            :Value "Thymic lobule" ],
+        [ :Key "Age in months for Paediatric" ;
+            :Value "2" ],
+        [ :Key "Sample ID" ;
+            :Value "IBEX_01" ],
+        [ :Key "Sex" ;
+            :Value "Female" ],
+        [ :Key "Thickness in microns" ;
+            :Value "20" ],
+        [ :Key "Sample Group" ;
+            :Value "Paediatric" ],
+        [ :Key "Preservation" ;
+            :Value "Fixed Frozen" ],
+        [ :Key "Organism Part 1" ;
+            :Value "Thoracic thymus" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/18451> a :Dataset ;
+    rdfs:label "IBEX" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/15159234> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/15159234> a :Image ;
+    rdfs:label "IBEX_01.ome.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/18451> ;
+    :AcquisitionDate 1683921583505 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38318034>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318039>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318042>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318053>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318054>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318060>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318062>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318069>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38318070>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319926>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319927>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319928>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319929>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319930>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319931>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319932>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319933>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319934>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319935>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319936>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319937>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319938>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319939>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319940>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319941>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319942>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319943>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319944>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319945>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319946>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319947>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319948>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319949>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319950>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319951>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319952>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319953>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319954>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319955>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319956>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319957>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319958>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319973>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319974>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319975>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319976>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319977>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319978>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319979>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319980>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319981>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319982>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319983>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319984>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319985>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319986>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319987>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319988>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319989>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319990>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319991>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319992>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319993>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319994>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319995>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319996>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319997>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319998>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38319999>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320000>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320001>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320002>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320003>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320004>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320005>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320006>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320007>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320008>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320009>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320010>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320011>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320012>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320013>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320014>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38320015>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 ;
+    schema:description "(description not specified)" .
+
+

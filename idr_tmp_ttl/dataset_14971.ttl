@@ -1,0 +1,54 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33385155> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Organism Part" ;
+            :Value "Corpus callosum" ],
+        [ :Key "Strain" ;
+            :Value "Ascl1CreERT2 (Ascl1Cre ERT2; Ascl1 tm1.1(Cre/ERT2)Jejo; JacksonLab strain 012882) bred with the CAG tdTomato (Ai14;B6.Cg-Gt(ROSA) 26Sortm14(CAG-tdTomato)Hze; JacksonLab strain 007914)" ],
+        [ :Key "Image File Type Comments" ;
+            :Value "The raw images of this SPOT (field of view) taken at consecutive time points are compiled in this single 5D image." ],
+        [ :Key "Image File Comments" ;
+            :Value "In each SPOT (field of view) there are one or more clones registered and tracked. The code of the cells of each clone can be found in ROIs folder" ],
+        [ :Key "Demyelinated Corpus Callosum" ;
+            :Value "tdTomato labeled OPCs and their progeny in the demyelinated corpus callosum of Ascl1CreERT2-tdTomato mice" ],
+        [ :Key "Channels" ;
+            :Value "tdTomato labels oligodendrocyte precursor cells (OPCs) and their progeny" ],
+        [ :Key "Reporter" ;
+            :Value "tdTomato reporter" ],
+        [ :Key "Protocol" ;
+            :Value """Demyelination procedure and chronic transcortical
+window implantation""" ],
+        [ :Key "Age" ;
+            :Value "Imaging started at the age of 10 weeks" ],
+        [ :Key "Genotype" ;
+            :Value "Ascl1CreERT2 +/-; tdTomato +/+" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33385374> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/14971> a :Dataset ;
+    rdfs:label "bf3092" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/13425218> ;
+    ns1:Organism "Mus musculus" .
+
+<https://idr.openmicroscopy.org/Image/13425218> a :Image ;
+    rdfs:label "Image5D_bf3092_SPOT10.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/14971> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/33385155>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/33385374>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598299> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/15052> a :Dataset ;
+    rdfs:label "16-cell stage" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2001> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/33418109> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2001> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/41585169> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/2001> a :Project ;
+    rdfs:label "idr0117-croce-marimba/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/15052>,
+        <https://idr.openmicroscopy.org/FileAnnotation/33418109> ;
+    schema:description """Publication Title
+ske-T, a T-box gene expressed in the skeletogenic mesenchyme lineage of the sea urchin embryo
+
+Experiment Description
+Spatial distribution of ske-T transcripts during development.""" .
+
+

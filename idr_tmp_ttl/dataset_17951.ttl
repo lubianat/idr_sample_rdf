@@ -1,0 +1,36 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38049400> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Developmental Stage" ;
+            :Value "8PCW" ],
+        [ :Key "Ethnicity" ;
+            :Value "White British" ],
+        [ :Key "Embryo/Fetus ID" ;
+            :Value "15301" ],
+        [ :Key "Assay Name" ;
+            :Value "Light microscopy" ],
+        [ :Key "Organism Part" ;
+            :Value "Kidney" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/17951> a :Dataset ;
+    rdfs:label "ID_15301" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/14788705> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/14788705> a :Image ;
+    rdfs:label "15301_week8_PAS" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/17951> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38049400>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 .
+
+

@@ -1,0 +1,47 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/27257718> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "cBioPortal URL" ;
+            :Value "https://www.cbioportal.org/patient?studyId=brca_metabric&caseId=MB-0000" ],
+        [ :Key "Image Number" ;
+            :Value "527" ],
+        [ :Key "Age at Diagnosis" ;
+            :Value "75.65000153" ],
+        [ :Key "Metabric ID" ;
+            :Value "MB0000" ],
+        [ :Key "Core ID" ;
+            :Value "1" ],
+        [ :Key "Organism Part" ;
+            :Value "breast" ],
+        [ :Key "Image File Comments" ;
+            :Value "Raw imc ion counts" ],
+        [ :Key "Diagnosis" ;
+            :Value "Breast cancer" ],
+        [ :Key "Cell Mask Comments" ;
+            :Value "Sparse matrix where numbered values represent cells mapping to ObjectNumber" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/11851> a :Dataset ;
+    rdfs:label "Breast Cancer" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/10501751> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/10501751> a :Image ;
+    rdfs:label "MB0000_1_527" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/11851> ;
+    :AcquisitionDate 1567857144000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/27257718>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

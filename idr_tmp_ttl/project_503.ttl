@@ -1,0 +1,54 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13657517> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13657518> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13657519> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13657520> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13657521> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13657522> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13657523> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/Dataset/4451> a :Dataset ;
+    rdfs:label "Exp1_rep1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/503> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/13657517>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/13657518>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/13657519>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/13657520>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/13657521>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/13657522>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/13657523> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/16603220> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/503> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/20508267> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/503> a :Project ;
+    rdfs:label "idr0047-neuert-yeastmrna/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/4451>,
+        <https://idr.openmicroscopy.org/FileAnnotation/16603220> ;
+    schema:description """Publication Title
+Multiplex RNA single molecule FISH of inducible mRNAs in single yeast cells.
+
+Experiment Description
+We performed single molecule in-situ hybridization on yeast cells that have been exposed to osmotic stress and measured mRNA expression for two genes. The goal of this study was to generate data sets for single cell transcription modeling.""" .
+
+

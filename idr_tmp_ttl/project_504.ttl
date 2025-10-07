@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/4405> a :Dataset ;
+    rdfs:label "Human Dendritic" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/504> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/13653961> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/504> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/18812015> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/504> a :Project ;
+    rdfs:label "idr0053-faas-virtualnanoscopy/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/4405>,
+        <https://idr.openmicroscopy.org/FileAnnotation/13653961> ;
+    schema:description """Publication Title
+Virtual nanoscopy: generation of ultra-large high resolution electron microscopy maps.
+
+Experiment Description
+	Ultra-large high resolution electron microscopy maps of the mouse glomerulus, mouse embryonic fibroblasts, human dendritic cells and a zebrafish embryo slice were generated using virtual nanoscopy.""" .
+
+

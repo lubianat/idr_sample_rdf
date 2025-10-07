@@ -1,0 +1,84 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/36507158> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "CAB028364" ],
+        [ :Key "Antibody Name" ;
+            :Value "" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "https://v19.proteinatlas.org/search/CAB028364" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/36507159> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene/supplementary" ;
+    :Map [ :Key "Ensembl version" ;
+            :Value "103.38" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/36507160> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Dilution Factor" ;
+            :Value "1:450" ],
+        [ :Key "Retrieval Method" ;
+            :Value "HIER pH6" ],
+        [ :Key "Human Protein Atlas version" ;
+            :Value "v21" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/36507161> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Organism Part" ;
+            :Value "Testis" ],
+        [ :Key "Organism Part Identifier" ;
+            :Value "T-78000" ],
+        [ :Key "Age" ;
+            :Value "25" ],
+        [ :Key "Pathology Identifier" ;
+            :Value "M-90703" ],
+        [ :Key "Individual" ;
+            :Value "3627" ],
+        [ :Key "Pathology" ;
+            :Value "Carcinoma, Embryonal, NOS" ],
+        [ :Key "Sex" ;
+            :Value "Male" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4618866> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "CDH1" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000039068" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000039068" ] .
+
+<https://idr.openmicroscopy.org/FileAnnotation/36506167> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/16909> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/46126379> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Image/14676985> a :Image ;
+    rdfs:label "58699_A_1_1.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/16909> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/36507158>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/36507159>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/36507160>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/36507161>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4618866> ;
+    omero:series 0 .
+
+<https://idr.openmicroscopy.org/Dataset/16909> a :Dataset ;
+    rdfs:label "CAB028364" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/36506167>,
+        <https://idr.openmicroscopy.org/Image/14676985> ;
+    ns1:Organism "Homo sapiens" .
+
+

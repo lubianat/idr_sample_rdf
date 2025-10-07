@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/830> a :Dataset ;
+    rdfs:label "140411_KIF11_MitoSys1_conc" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/404> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/9029766> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/404> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/15780187> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/404> a :Project ;
+    rdfs:label "idr0041-cai-mitoticatlas/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/830>,
+        <https://idr.openmicroscopy.org/FileAnnotation/9029766> ;
+    schema:description """Publication Title
+Experimental and computational framework for a dynamic protein atlas of human cell division.
+
+Experiment Description
+Image data used to build the mitotic cell atlas. This consists of three subsets: raw images, segmentation masks for the landmarks and protein concentration maps.""" .
+
+

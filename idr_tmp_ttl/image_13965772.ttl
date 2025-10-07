@@ -1,0 +1,44 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/35533658> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13965772> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/43410816> .
+
+<https://idr.openmicroscopy.org/Pixels/13965772> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13965772> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 4.925598e-01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 4.925598e-01 ] ;
+    :PhysicalSizeZ [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 4.9465e-01 ] ;
+    :SignificantBits 8 ;
+    :SizeC 3 ;
+    :SizeT 1 ;
+    :SizeX 1024 ;
+    :SizeY 1024 ;
+    :SizeZ 1023 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/5> ;
+    omero:sha1 "a8cc73564e5789506eb13b49f9570f5bf828bc72" .
+
+<https://idr.openmicroscopy.org/Image/13965772> a :Image ;
+    rdfs:label "E10.lif [Region 3] - 1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/35533658>,
+        <https://idr.openmicroscopy.org/Pixels/13965772> ;
+    :AcquisitionDate 1549737310000 ;
+    omero:series 1 ;
+    schema:description "CUBIC I" .
+
+

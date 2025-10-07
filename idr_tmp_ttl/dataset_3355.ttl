@@ -1,0 +1,34 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/11698015> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/11698020> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Genotype" ;
+            :Value "H2B-GFP" ],
+        [ :Key "Developmental Stage" ;
+            :Value "18 Somite Stage" ],
+        [ :Key "Organism Part" ;
+            :Value "Tailbud" ],
+        [ :Key "Ecotype" ;
+            :Value "Tupfel long fin" ] .
+
+<https://idr.openmicroscopy.org/Dataset/3355> a :Dataset ;
+    rdfs:label "Sample 1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/4007821> ;
+    ns1:Organism "Danio rerio" .
+
+<https://idr.openmicroscopy.org/Image/4007821> a :Image ;
+    rdfs:label "embryo_dmso_2_new_17-00-44_p00_c00_reg_preview.klb.pattern" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/3355> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/11698015>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/11698020> ;
+    omero:series 0 .
+
+

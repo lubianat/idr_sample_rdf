@@ -1,0 +1,43 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/Pixels/13422206> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13422206> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 8.2e-02 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 8.2e-02 ] ;
+    :PhysicalSizeZ [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 1.25e-01 ] ;
+    :SignificantBits 16 ;
+    :SizeC 3 ;
+    :SizeT 1 ;
+    :SizeX 256 ;
+    :SizeY 256 ;
+    :SizeZ 735 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "c2ff76a445d74a7a06a3a8a615361354cb0707a4" .
+
+<https://idr.openmicroscopy.org/TagAnnotation/35534603> a :TagAnnotation ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13422206> ;
+    :Value "Study Example Image" .
+
+<https://idr.openmicroscopy.org/Image/13422206> a :Image ;
+    rdfs:label "20200201_Pulse_Chase_turnover_on_chromatin_CIZ1KO_NPC_220min_01_FUS.dv" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Pixels/13422206>,
+        <https://idr.openmicroscopy.org/TagAnnotation/35534603> ;
+    :AcquisitionDate 1580645805000 ;
+    omero:series 0 ;
+    schema:description "X:(1 256) Y:(1 256) Z:(1 735 1) T:(1 1 1)" .
+
+

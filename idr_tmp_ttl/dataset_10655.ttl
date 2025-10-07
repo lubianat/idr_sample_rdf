@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25152620> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Import Cargo Type" ;
+            :Value "I53-49" ],
+        [ :Key "Channels" ;
+            :Value "C0 (Hoechst), C1(mitoTracker), C2(cargo fluorescence)" ],
+        [ :Key "#NLSs" ;
+            :Value "18" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7396463> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line" ;
+    :Map [ :Key "Cell Line" ;
+            :Value "HeLa" ] .
+
+<https://idr.openmicroscopy.org/Dataset/10655> a :Dataset ;
+    rdfs:label "10_I53-47_18NLS" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/9844380> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/9844380> a :Image ;
+    rdfs:label "exp_A01_G002_0001.oir" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/10655> ;
+    :AcquisitionDate 1558083261625 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/25152620>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7396463> ;
+    omero:series 0 .
+
+

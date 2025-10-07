@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/18156> a :Dataset ;
+    rdfs:label "microglia_oligomer-patient1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2852> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/38284095> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2852> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/52029244> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/2852> a :Project ;
+    rdfs:label "idr0155-fu-alphasynuclein/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/18156>,
+        <https://idr.openmicroscopy.org/FileAnnotation/38284095> ;
+    schema:description """Publication Title
+RASP: Optimal single puncta detection in complex cellular backgrounds
+
+Experiment Description
+We took 5400 field of views from three Parkinson's disease (PD) cases in the anterior cingulate gyrus for microglia and neuron markers respectively, covering dimensions of 4mm x 4mm x 13m per patient. Cells were stained in 488nm channel while alpha-synuclein protein was labelled in 561nm channel. The colocalization study was performed based on the locations of detected cells and alpha-synucleins.""" .
+
+

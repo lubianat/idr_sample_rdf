@@ -1,0 +1,41 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/25135203> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1105> ;
+    :Map [ :Key "Publication DOI" ;
+            :Value "10.7554/eLife.55913 https://doi.org/10.7554/eLife.55913" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC7274788 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7274788" ],
+        [ :Key "External URL" ;
+            :Value "github.com/WhoIsJack/data-driven-analysis-lateralline" ],
+        [ :Key "Release Date" ;
+            :Value "2020-06-30" ],
+        [ :Key "Copyright" ;
+            :Value "Hartmann et al" ],
+        [ :Key "PubMed ID" ;
+            :Value "32501214 https://www.ncbi.nlm.nih.gov/pubmed/32501214" ],
+        [ :Key "Publication Authors" ;
+            :Value "Hartmann J, Wong M, Gallo E, Gilmour D" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000138 https://doi.org/10.17867/10000138" ],
+        [ :Key "Publication Title" ;
+            :Value "An Image-Based Data-Driven Analysis of Cellular Architecture in a Developing Tissue" ] .
+
+<https://idr.openmicroscopy.org/Project/1105> a :Project ;
+    rdfs:label "idr0079-hartmann-lateralline" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/25135203> ;
+    schema:description """Publication Title
+An Image-Based Data-Driven Analysis of Cellular Architecture in a Developing Tissue
+
+Study Description
+A data-driven analysis of cell morphology and intracellular organization in the developing zebrafish posterior lateral line primordium, a model tissue for the study of self-organized morphogenesis. 3D image stacks were acquired using AiryScan FAST-mode confocal fluorescence microscopy. Automated single-cell segmentation and point cloud-based morphometry were developed to extract numerical features representing cell morphology and intracellular protein distributions. Machine learning was used with the extracted numerical features to perform data integration across experiments and context-guided data visualization. The resulting data was analyzed to discover biologically meaningful patterns at the cell and tissue scale.""" .
+
+

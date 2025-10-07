@@ -1,0 +1,32 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38300303> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Protocol REF" ;
+            :Value "Haematoxylin and Eosin" ],
+        [ :Key "Source Name" ;
+            :Value "CS16 embryo" ],
+        [ :Key "Developmental Stage" ;
+            :Value "CS16" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/18151> a :Dataset ;
+    rdfs:label "Human_HE" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/15148767> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/15148767> a :Image ;
+    rdfs:label "CS16_Well31_brightfield_resized.ome.tiff" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/18151> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38300303>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 .
+
+

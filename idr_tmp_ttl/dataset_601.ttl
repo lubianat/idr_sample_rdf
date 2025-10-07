@@ -1,0 +1,52 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7392964> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Treatment" ;
+            :Value "control - cytotoxic T lymphocytes only" ],
+        [ :Key "Image File Type" ;
+            :Value "raw" ],
+        [ :Key "Sex" ;
+            :Value "male" ],
+        [ :Key "Organism Part" ;
+            :Value "tumor" ],
+        [ :Key "Raw Data Capture" ;
+            :Value "part 1 of 1" ],
+        [ :Key "Channels" ;
+            :Value "FD5_BLUE:SHG (collagen);FD6_GREEN:dsRed2 (CTL);BD7_RED:Alexa750 (vessels, 70kDa-dextran);BD8_RED:mCherry(Histone-2B-mCherry, B16F10/OVA nuclei)" ],
+        [ :Key "Clinical Information" ;
+            :Value "OVA expressing tumor" ],
+        [ :Key "Age" ;
+            :Value "8 to 14 week old" ],
+        [ :Key "Treatment Timepoint" ;
+            :Value "3 days after tumor inoculation" ],
+        [ :Key "Sampling Timepoint" ;
+            :Value "3 days after treatment start" ],
+        [ :Key "Individual" ;
+            :Value "mouse 50" ],
+        [ :Key "Field" ;
+            :Value "1" ],
+        [ :Key "Strain" ;
+            :Value "C57BL/6J" ] .
+
+<https://idr.openmicroscopy.org/Dataset/601> a :Dataset ;
+    rdfs:label "TreatStartDay3_Control_Day3PostTreat_mouse50" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/3261651> ;
+    ns1:Organism "Mus musculus" .
+
+<https://idr.openmicroscopy.org/Image/3261651> a :Image ;
+    rdfs:label "3.50.6-3.140922_11-36-07.00.pattern" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/601> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/6598299>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7392964> ;
+    omero:series 0 .
+
+

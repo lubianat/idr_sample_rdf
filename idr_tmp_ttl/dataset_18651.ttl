@@ -1,0 +1,54 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35753081> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "D" ],
+        [ :Key "Gene Identifier" ;
+            :Value "FBgn0000411" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://flybase.org/reports/FBgn0000411" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38362853> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Image File Type" ;
+            :Value "maximum projection of rotated, masked and cropped image stack" ],
+        [ :Key "Stock" ;
+            :Value "FBsn0000277" ],
+        [ :Key "Strain" ;
+            :Value "Oregon R" ],
+        [ :Key "Genotype" ;
+            :Value "wild-type" ],
+        [ :Key "Targeted Protein 1" ;
+            :Value "Dichaete" ],
+        [ :Key "Treatment" ;
+            :Value "antibody stain" ],
+        [ :Key "Developmental Stage - Substage" ;
+            :Value "5.1" ],
+        [ :Key "Developmental Stage" ;
+            :Value "5" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6674618> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/18651> a :Dataset ;
+    rdfs:label "01 - wild-type - Dichaete antibody stain (1)" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/15176282> ;
+    ns1:Organism "Drosophila melanogaster" .
+
+<https://idr.openmicroscopy.org/Image/15176282> a :Image ;
+    rdfs:label "5-1a_01_wt_Dprotein555-TL_004_mp.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/18651> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/35753081>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38362853>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6674618> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

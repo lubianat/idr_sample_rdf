@@ -1,0 +1,41 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/33424235> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2054> ;
+    :Map [ :Key "Copyright" ;
+            :Value "Payne et al" ],
+        [ :Key "PubMed ID" ;
+            :Value "33384301 https://www.ncbi.nlm.nih.gov/pubmed/33384301" ],
+        [ :Key "Publication Authors" ;
+            :Value "Payne AC, Chiang ZD, Reginato PL, Mangiameli SM, Murray EM, Yao CC, Markoulaki S, Earl AS, Labade AS, Jaenisch R, Church GM, Boyden ES, Buenrostro JD, Chen F" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Release Date" ;
+            :Value "2021-09-21" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000169 https://doi.org/10.17867/10000169" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1126/science.aay3446 https://doi.org/10.1126/science.aay3446" ],
+        [ :Key "Publication Title" ;
+            :Value "In situ genome sequencing resolves DNA sequence and structure in intact biological samples" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC7962746 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7962746" ],
+        [ :Key "External URL" ;
+            :Value "https://buenrostrolab.shinyapps.io/insituseq/" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ] .
+
+<https://idr.openmicroscopy.org/Project/2054> a :Project ;
+    rdfs:label "idr0101-payne-insitugenomeseq" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/33424235> ;
+    schema:description """Publication Title
+In situ genome sequencing resolves DNA sequence and structure in intact biological samples
+
+Study Description
+Understanding genome organization requires integration of DNA sequence and 3D spatial context, however, existing genome-wide methods lack either base-pair sequence resolution or direct spatial localization. Here, we describe in situ genome sequencing (IGS), a method for simultaneously sequencing and imaging genomes within intact biological samples. We applied IGS to human fibroblasts and early mouse embryos, spatially localizing thousands of genomic loci in individual nuclei. Using these data, we characterized parent-specific changes in genome structure across embryonic stages, revealed single-cell chromatin domains in zygotes, and uncovered epigenetic memory of global chromosome positioning within individual embryos. These results demonstrate how in situ genome sequencing can directly connect sequence and structure across length scales from single base pairs to whole organisms.""" .
+
+

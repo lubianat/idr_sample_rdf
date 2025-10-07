@@ -1,0 +1,42 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38049643> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Organism Part" ;
+            :Value "Kidney" ],
+        [ :Key "Genotype" ;
+            :Value "wild type" ],
+        [ :Key "Strain" ;
+            :Value "C57BL/6J" ],
+        [ :Key "Image Description" ;
+            :Value "Synchrotron X-ray radiograph" ],
+        [ :Key "Age" ;
+            :Value "15 weeks" ],
+        [ :Key "Organism Part Comments" ;
+            :Value "Mature kidney" ],
+        [ :Key "Image File Type" ;
+            :Value "raw" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/18001> a :Dataset ;
+    rdfs:label "Kidney_1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/14788807> ;
+    ns1:Organism "Mus musculus" .
+
+<https://idr.openmicroscopy.org/Image/14788807> a :Image ;
+    rdfs:label "kidney1_D1_projections_height1.ome.tiff" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/18001> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38049643>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598299> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

@@ -1,0 +1,94 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/28281723> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line" ;
+    :Map [ :Key "Cell Line" ;
+            :Value "mouse embryonic stem cell" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/28281724> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier" ;
+            :Value "ENSMUSG00000041607" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSMUSG00000041607" ],
+        [ :Key "Gene Symbol" ;
+            :Value "Mbp" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/28281725> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "Tuj1" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSMUSG00000062380" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSMUSG00000062380" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/28281726> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Identifier" ;
+            :Value "AB_325004" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "http://antibodyregistry.org/AB_325004" ],
+        [ :Key "Antibody Name" ;
+            :Value "MBP" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/28281727> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "TUJ1" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "AB_2313773/AB_291637" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/28281728> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line/supplementary" ;
+    :Map [ :Key "Comment Cell Line" ;
+            :Value "Mouse D3 and E14 embryonic stem cells" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/28281729> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody/supplementary" ;
+    :Map [ :Key "Secondary Antibody 1 Dilution" ;
+            :Value "1:500" ],
+        [ :Key "Primary Antibody 1 Dilution" ;
+            :Value "1:50" ],
+        [ :Key "Secondary Antibody 1" ;
+            :Value "anti-rat-Alexa555" ],
+        [ :Key "Secondary Antibody 2" ;
+            :Value "anti-mouse-Alexa-647/anti-rabbit-Alexa-647" ],
+        [ :Key "Primary Antibody 1" ;
+            :Value "MBP" ],
+        [ :Key "Secondary Antibody 2 Dilution" ;
+            :Value "1:500" ],
+        [ :Key "Primary Antibody 2 Dilution" ;
+            :Value "1:1000" ],
+        [ :Key "Primary Antibody 2" ;
+            :Value "TUJ1" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/12051> a :Dataset ;
+    rdfs:label "Myelin Images" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/11576514> ;
+    ns1:Organism "Mus musculus" .
+
+<https://idr.openmicroscopy.org/Image/11576514> a :Image ;
+    rdfs:label "Myelin Image 1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/12051> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/28281723>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/28281724>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/28281725>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/28281726>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/28281727>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/28281728>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/28281729>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598299> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

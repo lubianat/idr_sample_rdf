@@ -1,0 +1,67 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25144955> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "Hba-a1" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSMUSG00000069919" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSMUSG00000069919" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25144957> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "RNA FISH Probe 2" ;
+            :Value "gagaagttgaggtcacagaaaagcatagtt" ],
+        [ :Key "Genomic Locations Probe 2" ;
+            :Value "chr11:32283877-32283906;chr11:32296694-32296724" ],
+        [ :Key "RNA FISH Probe 3" ;
+            :Value "cttcctaggggtcccagatgccgcctgcca" ],
+        [ :Key "Genomic Locations Probe 4" ;
+            :Value "chr11:32284184-32284213;chr11:32297001-32297031" ],
+        [ :Key "Gene Annotation Comments" ;
+            :Value "UCSC mouse genome build mm9" ],
+        [ :Key "Expt Date" ;
+            :Value "24/07/2017" ],
+        [ :Key "Cell Population" ;
+            :Value "Brain" ],
+        [ :Key "RNA FISH Probe 1" ;
+            :Value "agctgcccactgagcgagtgccaggtccat" ],
+        [ :Key "RNA FISH Probe 4" ;
+            :Value "ccactatgttccctgccttgggcacgagga" ],
+        [ :Key "Genomic Locations Probe 1" ;
+            :Value "chr11:32283844-32283873;chr11:32296661-32296691" ],
+        [ :Key "Genomic Locations Probe 3" ;
+            :Value "chr11:32284144-32284173;chr11:32296961-32296991" ],
+        [ :Key "Channels" ;
+            :Value "blue: DAPI nuclear stain; green: FITC alpha-globin nascent transcripts" ],
+        [ :Key "RNA FISH Probe" ;
+            :Value "pool of four oligos" ],
+        [ :Key "Cells in Image" ;
+            :Value "Total cells: 4; Positive cells: 0" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/10601> a :Dataset ;
+    rdfs:label "Brain" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/9842129> ;
+    ns1:Organism "Mus musculus" .
+
+<https://idr.openmicroscopy.org/Image/9842129> a :Image ;
+    rdfs:label "2017-07-24-Brain-01_01_R3D.dv" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/10601> ;
+    :AcquisitionDate 1502183118000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/25144955>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25144957>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598299> ;
+    omero:series 0 ;
+    schema:description "c1_adult_male_brain_01" .
+
+

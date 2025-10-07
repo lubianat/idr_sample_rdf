@@ -1,0 +1,45 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/15159261> .
+
+<https://idr.openmicroscopy.org/Image/15159261> a :Image ;
+    rdfs:label "TONIC_TMA10_R10C6" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/4594824>,
+        <https://idr.openmicroscopy.org/Pixels/15159261> ;
+    omero:series 0 ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Mask/14981501> a :Mask ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/ROI/8019251> ;
+    :FillColor -128 ;
+    :Height 8e+00 ;
+    :Text "nuclear 1" ;
+    :Width 1.1e+01 ;
+    :X 9.96e+02 ;
+    :Y 7e+00 .
+
+<https://idr.openmicroscopy.org/Pixels/15159261> a :Pixels ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/ROI/8019251> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/15159261> ;
+    :SignificantBits 32 ;
+    :SizeC 47 ;
+    :SizeT 1 ;
+    :SizeX 2048 ;
+    :SizeY 2048 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/8> ;
+    omero:sha1 "dc624fe4379a4913265359aa50acf5c537165b58" .
+
+<https://idr.openmicroscopy.org/ROI/8019251> a :ROI ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Mask/14981501> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Pixels/15159261> ;
+    :shapes <https://idr.openmicroscopy.org/Mask/14981501> .
+
+

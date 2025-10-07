@@ -1,0 +1,46 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534279> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line" ;
+    :Map [ :Key "Cell Line" ;
+            :Value "hTERT RPE-1" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534280> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Analysis Output" ;
+            :Value "16 loci in chromosome 2" ],
+        [ :Key "Image File Comments" ;
+            :Value "AF488 labelled 5 loci per allele; AT542 labelled 5 loci per allele; AF594 labelled 5 loci per allele; AT647N labelled 5 loci per allele; AF700 labelled 5 loci per allele; AF790 labelled 1 loci per allele" ],
+        [ :Key "Probe Design" ;
+            :Value "miFISH_chr2" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/FileAnnotation/35534251> a :FileAnnotation ;
+    rdfs:label "4dn_FOF-CT_core" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/16551> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/43412838> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Image/13965882> a :Image ;
+    rdfs:label "Dataset1.companion.ome [001]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/16551> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/35534279>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35534280>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 .
+
+<https://idr.openmicroscopy.org/Dataset/16551> a :Dataset ;
+    rdfs:label "1_miFISH chr2 Replicate 1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/35534251>,
+        <https://idr.openmicroscopy.org/Image/13965882> ;
+    ns1:Organism "Homo sapiens" .
+
+

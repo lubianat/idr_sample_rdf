@@ -1,0 +1,80 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13965882> .
+
+<https://idr.openmicroscopy.org/Image/13965882> a :Image ;
+    rdfs:label "Dataset1.companion.ome [001]" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/4594824>,
+        <https://idr.openmicroscopy.org/Pixels/13965882> ;
+    omero:series 0 ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Pixels/13965882> a :Pixels ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/ROI/2372651> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13965882> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 1.297801e-01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 1.297801e-01 ] ;
+    :PhysicalSizeZ [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 2e-01 ] ;
+    :SignificantBits 16 ;
+    :SizeC 7 ;
+    :SizeT 1 ;
+    :SizeX 1024 ;
+    :SizeY 1024 ;
+    :SizeZ 95 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "Pending..." .
+
+<https://idr.openmicroscopy.org/Point/7219651> a :Point ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/ROI/2372651> ;
+    :StrokeColor -1 ;
+    :Text "BED Nuclei: 1" ;
+    :TheZ 47 ;
+    :X 3.458716e+02 ;
+    :Y 6.423333e+01 .
+
+<https://idr.openmicroscopy.org/ROI/2372651> a :ROI ;
+    rdfs:label "Nuclei_1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Point/7219651> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Pixels/13965882> ;
+    :shapes <https://idr.openmicroscopy.org/Point/7219651>,
+        <https://idr.openmicroscopy.org/Point/7219652>,
+        <https://idr.openmicroscopy.org/Point/7219653>,
+        <https://idr.openmicroscopy.org/Point/7219654>,
+        <https://idr.openmicroscopy.org/Point/7219655>,
+        <https://idr.openmicroscopy.org/Point/7219656>,
+        <https://idr.openmicroscopy.org/Point/7219657>,
+        <https://idr.openmicroscopy.org/Point/7219658>,
+        <https://idr.openmicroscopy.org/Point/7219659>,
+        <https://idr.openmicroscopy.org/Point/7219660>,
+        <https://idr.openmicroscopy.org/Point/7219661>,
+        <https://idr.openmicroscopy.org/Point/7219662>,
+        <https://idr.openmicroscopy.org/Point/7219663>,
+        <https://idr.openmicroscopy.org/Point/7219664>,
+        <https://idr.openmicroscopy.org/Point/7219665>,
+        <https://idr.openmicroscopy.org/Point/7219666>,
+        <https://idr.openmicroscopy.org/Point/7219667>,
+        <https://idr.openmicroscopy.org/Point/7219668>,
+        <https://idr.openmicroscopy.org/Point/7219669>,
+        <https://idr.openmicroscopy.org/Point/7219670>,
+        <https://idr.openmicroscopy.org/Point/7219671>,
+        <https://idr.openmicroscopy.org/Point/7219672>,
+        <https://idr.openmicroscopy.org/Point/7219673>,
+        <https://idr.openmicroscopy.org/Point/7219674> .
+
+

@@ -1,0 +1,40 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13462398> .
+
+<https://idr.openmicroscopy.org/Pixels/13462398> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13462398> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 5e-01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 5e-01 ] ;
+    :SignificantBits 8 ;
+    :SizeC 3 ;
+    :SizeT 1 ;
+    :SizeX 26883 ;
+    :SizeY 17103 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/5> ;
+    omero:sha1 "Pending..." .
+
+<https://idr.openmicroscopy.org/Image/13462398> a :Image ;
+    rdfs:label "13168,6,ribs,10pcw,15_ALX4.ome.tiff" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/4594824>,
+        <https://idr.openmicroscopy.org/Pixels/13462398> ;
+    omero:series 0 ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description "Aperio Image Library v12.4.5" .
+
+

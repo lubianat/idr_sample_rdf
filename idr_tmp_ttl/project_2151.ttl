@@ -1,0 +1,60 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/15404> a :Dataset ;
+    rdfs:label "ALX4_10PCW" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2151> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/33518790> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2151> ;
+    :Map [ :Key "Publication Authors" ;
+            :Value "Gerrelli D, Lisgo S, Copp A, Lindsay S" ],
+        [ :Key "Publication Title" ;
+            :Value "Enabling research with human embryonic and fetal tissue resources" ],
+        [ :Key "Imaging Method" ;
+            :Value "bright-field microscopy" ],
+        [ :Key "Copyright" ;
+            :Value "Gerrelli et al" ],
+        [ :Key "Study Type" ;
+            :Value "protein localization" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0114-experimentA-annotation.csv https://github.com/IDR/idr0114-lindsay-hdbr/blob/HEAD/experimentA/idr0114-experimentA-annotation.csv" ],
+        [ :Key "Study Title" ;
+            :Value "HDBR Atlas: Gene Expression in Early Human Development" ],
+        [ :Key "PubMed ID" ;
+            :Value "26395135 https://www.ncbi.nlm.nih.gov/pubmed/26395135" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1242/dev.122820 https://doi.org/10.1242/dev.122820" ],
+        [ :Key "Sample Type" ;
+            :Value "tissue" ],
+        [ :Key "Release Date" ;
+            :Value "2021-12-07" ],
+        [ :Key "Study Type" ;
+            :Value "in-situ hybridization assay" ],
+        [ :Key "External URL" ;
+            :Value "http://hdbratlas.org" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000173 https://doi.org/10.17867/10000173" ],
+        [ :Key "Imaging Method" ;
+            :Value "fluorescence microscopy" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ] .
+
+<https://idr.openmicroscopy.org/Project/2151> a :Project ;
+    rdfs:label "idr0114-lindsay-hdbr/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/15404>,
+        <https://idr.openmicroscopy.org/MapAnnotation/33518790> ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description """Publication Title
+Enabling research with human embryonic and fetal tissue resources
+
+Experiment Description
+Immunohistochemistry, immunofluorescence and RNAscope analysis in early human development from 3 to 19 weeks post conception.""" .
+
+

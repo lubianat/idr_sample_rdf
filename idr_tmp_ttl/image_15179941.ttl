@@ -1,0 +1,30 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/15179941> .
+
+<https://idr.openmicroscopy.org/Pixels/15179941> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/15179941> ;
+    :SignificantBits 32 ;
+    :SizeC 37 ;
+    :SizeT 1 ;
+    :SizeX 771 ;
+    :SizeY 527 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/8> ;
+    omero:sha1 "498166a8ed61dff5add2ac6e4ca88679b8985783" .
+
+<https://idr.openmicroscopy.org/Image/15179941> a :Image ;
+    rdfs:label "RPM-TMA-1_ROI01_multichannel.zarr" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/6598299>,
+        <https://idr.openmicroscopy.org/Pixels/15179941> ;
+    omero:series 0 ;
+    ns1:Organism "Mus musculus" .
+
+

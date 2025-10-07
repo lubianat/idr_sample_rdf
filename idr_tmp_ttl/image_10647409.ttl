@@ -1,0 +1,40 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/23026169> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/10647409> .
+
+<https://idr.openmicroscopy.org/Pixels/10647409> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/10647409> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 6.5e-02 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 6.5e-02 ] ;
+    :SignificantBits 16 ;
+    :SizeC 2 ;
+    :SizeT 600 ;
+    :SizeX 1200 ;
+    :SizeY 2048 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "55c379cede8e6ac99897d22b6cbb1a34764249b9" .
+
+<https://idr.openmicroscopy.org/Image/10647409> a :Image ;
+    rdfs:label "20151204_switch6h_1_MMStack_Pos0.ome.tif" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/23026169>,
+        <https://idr.openmicroscopy.org/Pixels/10647409> ;
+    omero:series 0 ;
+    ns1:Organism "Escherichia coli" ;
+    schema:description "" .
+
+

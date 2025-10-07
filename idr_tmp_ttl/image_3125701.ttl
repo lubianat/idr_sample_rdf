@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/7326943> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/phenotype" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/3125701> ;
+    :Map [ :Key "Phenotype" ;
+            :Value "gene expressed in spots along with general signal in apex of shoot apical meristem" ] .
+
+<https://idr.openmicroscopy.org/Pixels/3125701> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/3125701> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 4.233333e+01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 4.233333e+01 ] ;
+    :SignificantBits 8 ;
+    :SizeC 3 ;
+    :SizeT 1 ;
+    :SizeX 1063 ;
+    :SizeY 1063 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/5> ;
+    omero:sha1 "1d9c72a78ff4f149688cad24cbd71ba6c4dbf69c" .
+
+<https://idr.openmicroscopy.org/Image/3125701> a :Image ;
+    rdfs:label "1.tif" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/7326943>,
+        <https://idr.openmicroscopy.org/Pixels/3125701> ;
+    :AcquisitionDate 1431081169000 ;
+    omero:series 0 .
+
+

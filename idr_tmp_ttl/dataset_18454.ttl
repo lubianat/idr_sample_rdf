@@ -1,0 +1,38 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38322807> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Source Name" ;
+            :Value "TONIC_TMA10_R10C6" ],
+        [ :Key "Timepoint" ;
+            :Value "on_nivo" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/FileAnnotation/38321186> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/18454> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/64271129> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Image/15159261> a :Image ;
+    rdfs:label "TONIC_TMA10_R10C6" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/18454> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38322807>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 .
+
+<https://idr.openmicroscopy.org/Dataset/18454> a :Dataset ;
+    rdfs:label "TONIC_TMA10" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/38321186>,
+        <https://idr.openmicroscopy.org/Image/15159261> ;
+    ns1:Organism "Homo sapiens" .
+
+

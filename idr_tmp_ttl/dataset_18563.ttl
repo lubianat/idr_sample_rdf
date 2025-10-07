@@ -1,0 +1,79 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38355977> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "ACE-2" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "NM_001371415.1" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "https://www.ncbi.nlm.nih.gov/nuccore/NM_001371415.1" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38355978> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/antibody" ;
+    :Map [ :Key "Antibody Name" ;
+            :Value "Anti-TMPRSS2" ],
+        [ :Key "Antibody Identifier" ;
+            :Value "NM_005656.4" ],
+        [ :Key "Antibody Identifier URL" ;
+            :Value "https://www.ncbi.nlm.nih.gov/nuccore/NM_005656.4" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38358553> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Expression Pattern Description" ;
+            :Value "ACE2 and TMPRSS2 - Kidney" ],
+        [ :Key "Developmental Stage" ;
+            :Value "20PCW" ],
+        [ :Key "Source Name" ;
+            :Value "20pcw fetus" ],
+        [ :Key "Visualisation Method" ;
+            :Value "ACE2 Fast Red, TMPRSS2 DAB" ],
+        [ :Key "Protocol REF" ;
+            :Value "Immunohistochemistry" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4570737> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier" ;
+            :Value "ENSG00000130234" ],
+        [ :Key "Gene Symbol" ;
+            :Value "ACE2" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000130234" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4618919> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "TMPRSS2" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000184012" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000184012" ] .
+
+<https://idr.openmicroscopy.org/Dataset/18563> a :Dataset ;
+    rdfs:label "ACE2-TMPRSS2" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/15170766> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/15170766> a :Image ;
+    rdfs:label "2021-06-22 16.36.34-2-20PCW-KIDNEY.ndpi [0]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/18563> ;
+    :AcquisitionDate 1624379931000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38355977>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38355978>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38358553>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4570737>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4618919> ;
+    omero:series 0 ;
+    schema:description "000094" .
+
+

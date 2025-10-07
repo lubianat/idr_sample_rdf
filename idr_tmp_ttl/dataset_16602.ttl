@@ -1,0 +1,60 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35535197> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line/supplementary" ;
+    :Map [ :Key "Cell Line Comment" ;
+            :Value "HeLa Kyoto" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35535198> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Image File Comments]" ;
+            :Value "anaphase onset at frame 6, one nucleus rotates and is removed from the analysis" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7121443> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "NUP107" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "https://www.ncbi.nlm.nih.gov/gene/57122" ],
+        [ :Key "Gene Identifier" ;
+            :Value "57122" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ncbi.nlm.nih.gov/gene/57122" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7396463> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line" ;
+    :Map [ :Key "Cell Line" ;
+            :Value "HeLa" ] .
+
+<https://idr.openmicroscopy.org/FileAnnotation/35535387> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/16602> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/43413951> .
+
+<https://idr.openmicroscopy.org/Image/13966271> a :Image ;
+    rdfs:label "160701-Nup107-cell-1-t6.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/16602> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/35535197>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35535198>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7121443>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7396463> ;
+    omero:series 0 ;
+    schema:description "" .
+
+<https://idr.openmicroscopy.org/Dataset/16602> a :Dataset ;
+    rdfs:label "NUP107" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/35535387>,
+        <https://idr.openmicroscopy.org/Image/13966271> ;
+    ns1:Organism "Homo sapiens" .
+
+

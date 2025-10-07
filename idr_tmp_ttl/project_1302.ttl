@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/11851> a :Dataset ;
+    rdfs:label "Breast Cancer" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1302> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/27257717> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1302> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/31686819> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/1302> a :Project ;
+    rdfs:label "idr0076-ali-metabric/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/11851>,
+        <https://idr.openmicroscopy.org/FileAnnotation/27257717> ;
+    schema:description """Publication Title
+Imaging mass cytometry and multiplatform genomics define the phenogenomic landscape of breast cancer
+
+Experiment Description
+Multiplexed imaging of breast cancer tissues for 37 proteins""" .
+
+

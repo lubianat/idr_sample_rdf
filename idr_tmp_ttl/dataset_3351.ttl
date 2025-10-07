@@ -1,0 +1,40 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/11698024> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Developmental Stage Description" ;
+            :Value "early-streak, bud stage, 8-10 somite" ],
+        [ :Key "Reporter" ;
+            :Value "CAG-tdTomato-2A-H2B-EGFP" ],
+        [ :Key "Material Type" ;
+            :Value "Whole embryo" ],
+        [ :Key "Growth Condition" ;
+            :Value "Embryo cultured for 2 days" ],
+        [ :Key "Strain" ;
+            :Value "129S&CD1" ],
+        [ :Key "Genotype" ;
+            :Value "Tg/+" ],
+        [ :Key "Developmental Stage" ;
+            :Value "E6.5 to E8.5" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/3351> a :Dataset ;
+    rdfs:label "Embryo1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/4007801> ;
+    ns1:Organism "Mus musculus" .
+
+<https://idr.openmicroscopy.org/Image/4007801> a :Image ;
+    rdfs:label "SPM00_TM000512_CM00_CM01_CHN01.klb" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/3351> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/11698024>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598299> ;
+    omero:series 0 .
+
+

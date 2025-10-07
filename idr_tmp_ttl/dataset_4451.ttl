@@ -1,0 +1,101 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13657096> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13657188> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13657200> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13657261> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13657422> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13657430> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13657462> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13658482> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line" ;
+    :Map [ :Key "Cell Line" ;
+            :Value "BY4741" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/16603221> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Comment" ;
+            :Value "this is an image stack containing stacks of 4 different channels" ],
+        [ :Key "Experimental Condition" ;
+            :Value "0 minutes after osmotic stress" ],
+        [ :Key "Protocol 1" ;
+            :Value "Treatment - 0.2M NaCl, step" ],
+        [ :Key "Processed image 2" ;
+            :Value "Exp1_rep1_0min_im1.companion.ome [Projection]" ],
+        [ :Key "Protocol 2" ;
+            :Value "Growth - CSM, 30C" ],
+        [ :Key "Processed image 1" ;
+            :Value "Exp1_rep1_0min_im1.companion.ome [3D]" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6625787> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7091882> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier" ;
+            :Value "YGR088W" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "https://www.yeastgenome.org/locus/YGR088W" ],
+        [ :Key "Gene Symbol" ;
+            :Value "CTT1" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7091890> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "STL1" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "https://www.yeastgenome.org/locus/YDR536W" ],
+        [ :Key "Gene Identifier" ;
+            :Value "YDR536W" ] .
+
+<https://idr.openmicroscopy.org/FileAnnotation/13657517> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/4451> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/18820312> .
+
+<https://idr.openmicroscopy.org/Image/4496763> a :Image ;
+    rdfs:label "Exp1_rep1_0min_im1.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/4451> ;
+    :AcquisitionDate 1384531336000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/13657096>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/13657188>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/13657200>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/13657261>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/13657422>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/13657430>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/13657462>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/13658482>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/16603221>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6625787>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7091882>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7091890> ;
+    omero:series 0 ;
+    schema:description "" .
+
+<https://idr.openmicroscopy.org/Dataset/4451> a :Dataset ;
+    rdfs:label "Exp1_rep1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/13657517>,
+        <https://idr.openmicroscopy.org/Image/4496763> ;
+    ns1:Organism "Saccharomyces cerevisiae" .
+
+

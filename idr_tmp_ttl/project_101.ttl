@@ -1,0 +1,23 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/369> a :Dataset ;
+    rdfs:label "Baz1a-14-100-brain" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/101> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/6598296> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/101> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/14209153> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/101> a :Project ;
+    rdfs:label "idr0018-neff-histopathology/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/369>,
+        <https://idr.openmicroscopy.org/FileAnnotation/6598296> ;
+    schema:description """Experiment Description
+Histopathology raw images and annotated tiff files of tissues from mice with 10 different single gene knockouts.""" .
+
+

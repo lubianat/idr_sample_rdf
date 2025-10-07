@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/10101> a :Dataset ;
+    rdfs:label "Bee_01" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/951> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/25020546> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/951> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/29407720> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/951> a :Project ;
+    rdfs:label "idr0075-cabirol-honeybee/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/10101>,
+        <https://idr.openmicroscopy.org/FileAnnotation/25020546> ;
+    schema:description """Publication Title
+Automated quantification of synaptic boutons reveals their 3D distribution in the honey bee mushroom body
+
+Experiment Description
+To study the spatial distribution of synaptic complexes called microglomeruli in the mushroom body neuropils of the honeybee brain, those structures where imaged by two-photon microscopy. A data analysis method was developed to automatically obtain the loci of those structures from large volume samples allowing to analyse their 3D density distribution.""" .
+
+

@@ -1,0 +1,81 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534603> a :TagAnnotation ;
+    :Value "Study Example Image" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7326943> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/phenotype" ;
+    :Map [ :Key "Phenotype" ;
+            :Value "gene expressed in spots along with general signal in apex of shoot apical meristem" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7326957> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7327044> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier URL" ;
+            :Value "http://arabidopsis.org/servlets/TairObject?type=locus&name=AT1G02720" ],
+        [ :Key "Gene Identifier" ;
+            :Value "AT1G02720" ],
+        [ :Key "Gene Symbol" ;
+            :Value "GATL5" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7327045> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene/supplementary" ;
+    :Map [ :Key "Analysis Gene Annotation Build" ;
+            :Value "TAIR10" ],
+        [ :Key "Reverse Primer Sequence (5' - 3')" ;
+            :Value "CGGAGGAAGAGAACCAAGCT" ],
+        [ :Key "Reagent Design Gene Annotation Build" ;
+            :Value "TAIR10" ],
+        [ :Key "Glycosyltransferase Family" ;
+            :Value "GT8" ],
+        [ :Key "Forward Primer Sequence (5' - 3')" ;
+            :Value "CATGCGAAATGTGCCTCTCA" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7327046> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Channels" ;
+            :Value "RGB" ],
+        [ :Key "Has Phenotype" ;
+            :Value "yes" ],
+        [ :Key "Image File Type" ;
+            :Value "raw" ],
+        [ :Key "Organism Part" ;
+            :Value "shoot apical meristem" ],
+        [ :Key "Phenotype Annotation Level" ;
+            :Value "gene" ],
+        [ :Key "In Situ Section" ;
+            :Value "serial section I" ],
+        [ :Key "Experimental Condition [Target Gene]" ;
+            :Value "AT1G02720" ],
+        [ :Key "Ecotype" ;
+            :Value "Col-0" ],
+        [ :Key "Expression Pattern" ;
+            :Value "Type 4, spots along with general signal in apex" ],
+        [ :Key "Genotype" ;
+            :Value "wild type genotype" ] .
+
+<https://idr.openmicroscopy.org/Dataset/451> a :Dataset ;
+    rdfs:label "AT1G02720" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/3125701> ;
+    ns1:Organism "Arabidopsis thaliana" .
+
+<https://idr.openmicroscopy.org/Image/3125701> a :Image ;
+    rdfs:label "1.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/451> ;
+    :AcquisitionDate 1431081169000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/35534603>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7326943>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7326957>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7327044>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7327045>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7327046> ;
+    omero:series 0 .
+
+

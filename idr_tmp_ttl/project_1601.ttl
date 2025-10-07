@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/31153423> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1601> ;
+    :Map [ :Key "PubMed ID" ;
+            :Value "33203764 https://www.ncbi.nlm.nih.gov/pubmed/33203764" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1101/gr.261503.120 https://doi.org/10.1101/gr.261503.120" ],
+        [ :Key "Copyright" ;
+            :Value "Reicher et al" ],
+        [ :Key "Publication Title" ;
+            :Value "Pooled protein tagging, cellular imaging, and in situ sequencing for monitoring drug action in real time" ],
+        [ :Key "Release Date" ;
+            :Value "2021-02-11" ],
+        [ :Key "Study Title" ;
+            :Value "Pooled protein tagging, cellular imaging and in situ sequencing for monitoring drug action in real time" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC7706735 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7706735" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Publication Authors" ;
+            :Value "Reicher A, Koren A, Kubicek S" ] .
+
+<https://idr.openmicroscopy.org/Project/1601> a :Project ;
+    rdfs:label "idr0097-reicher-proteintag" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/31153423> ;
+    schema:description """Publication Title
+Pooled protein tagging, cellular imaging, and in situ sequencing for monitoring drug action in real time
+
+Study Description
+The levels and subcellular localizations of proteins regulate critical aspects of many cellular processes and can become targets of therapeutic intervention. However, high-throughput methods for unbiased discovery of proteins that change localization either by shuttling between compartments, by binding larger complexes or by localizing to distinct membraneless organelles are not available. Here we describe a scalable strategy to characterize effects on protein localizations and levels in response to different perturbations. We use CRISPR-Cas9 based intron tagging to generate cell pools expressing hundreds of GFP-fusion proteins from their endogenous promoters and monitor localization changes by time-lapse microscopy followed by clone identification using in situ sequencing. We show that this strategy can characterize cellular responses to drug treatment and thus identify non-classical effects such as modulation of protein-protein interactions, condensate formation and chemical degradation.""" .
+
+

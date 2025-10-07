@@ -1,0 +1,51 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33418110> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33418111> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier URL" ;
+            :Value "https://www.ncbi.nlm.nih.gov/nuccore/AJ309216.1" ],
+        [ :Key "Gene Symbol" ;
+            :Value "Ske-T" ],
+        [ :Key "Gene Identifier" ;
+            :Value "AJ309216.1" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33418115> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Hybridization Probe" ;
+            :Value "Antisense" ],
+        [ :Key "Publication Figure" ;
+            :Value "Figure 4A" ],
+        [ :Key "Embryo Orientation" ;
+            :Value "Lateral view with the animal pole at the top" ],
+        [ :Key "Genotype" ;
+            :Value "Wild-type" ],
+        [ :Key "Developmental Stage" ;
+            :Value "16-cell stage" ],
+        [ :Key "Gene Expression Pattern" ;
+            :Value "Whole organism" ],
+        [ :Key "Image File Comments" ;
+            :Value "Spatial distribution of ske-T transcripts at the 16-cell stage. Embryos were hybridized with antisense probes derived from a 2.5 kb fragment extending from the first position of the cDNA (995 of the contig, codon 331) to the EcoRV site at position 3498 in the 3'-UTR. Original annotation: the maternal transcript did not display detectable localization in unfertilized eggs or restriction to particular lineages or areas in early embryos." ] .
+
+<https://idr.openmicroscopy.org/Dataset/15052> a :Dataset ;
+    rdfs:label "16-cell stage" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/13441308> ;
+    ns1:Organism "Paracentrotus lividus" .
+
+<https://idr.openmicroscopy.org/Image/13441308> a :Image ;
+    rdfs:label "SkeT 16c" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/15052> ;
+    :AcquisitionDate 1535714553000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/33418110>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/33418111>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/33418115> ;
+    omero:series 0 .
+
+

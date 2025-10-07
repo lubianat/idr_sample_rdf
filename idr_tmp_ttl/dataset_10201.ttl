@@ -1,0 +1,45 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25041064> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25041065> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line" ;
+    :Map [ :Key "Cell Line" ;
+            :Value "primary gut epithelial stem cells" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/25041066> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Comment" ;
+            :Value "Transmission electron microscopy analysis of SARS-CoV2 infected intestinal organoids (Figure 4)" ],
+        [ :Key "Assay Name" ;
+            :Value "Unsupervised transmission electron microscopy" ],
+        [ :Key "Infectious Agent" ;
+            :Value "SARS-CoV-2" ],
+        [ :Key "Source Name" ;
+            :Value "hSIOs 60hpi SARS-CoV-2" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/10201> a :Dataset ;
+    rdfs:label "Intestinal Organoids" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/9822151> ;
+    ns1:Organism "Homo sapiens",
+        "Severe acute respiratory syndrome coronavirus 2" .
+
+<https://idr.openmicroscopy.org/Image/9822151> a :Image ;
+    rdfs:label "hSIOs-1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/10201> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/25041064>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25041065>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/25041066>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 .
+
+

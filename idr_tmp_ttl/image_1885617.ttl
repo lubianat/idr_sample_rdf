@@ -1,0 +1,32 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/1885617> .
+
+<https://idr.openmicroscopy.org/Pixels/1885617> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/1885617> ;
+    :SignificantBits 8 ;
+    :SizeC 1 ;
+    :SizeT 1 ;
+    :SizeX 30 ;
+    :SizeY 30 ;
+    :SizeZ 571 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/5> ;
+    omero:sha1 "b99cc219b5687d50beff6f1be19fd72548c6f7c3" .
+
+<https://idr.openmicroscopy.org/Image/1885617> a :Image ;
+    rdfs:label "all_particles.tif" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/4594824>,
+        <https://idr.openmicroscopy.org/Pixels/1885617> ;
+    omero:series 0 ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description "" .
+
+

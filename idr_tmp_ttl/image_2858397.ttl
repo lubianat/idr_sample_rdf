@@ -1,0 +1,44 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/6625787> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/2858397> .
+
+<https://idr.openmicroscopy.org/Pixels/2858397> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/2858397> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 8e-02 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 8e-02 ] ;
+    :PhysicalSizeZ [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 2.5e-01 ] ;
+    :SignificantBits 32 ;
+    :SizeC 2 ;
+    :SizeT 100 ;
+    :SizeX 116 ;
+    :SizeY 116 ;
+    :SizeZ 16 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/8> ;
+    omero:sha1 "c4f6a5de8ee1722b6601955941b34c89abad400e" .
+
+<https://idr.openmicroscopy.org/Image/2858397> a :Image ;
+    rdfs:label "aaa_upper_rr_lower_ALX.dv" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/6625787>,
+        <https://idr.openmicroscopy.org/Pixels/2858397> ;
+    omero:series 0 ;
+    ns1:Organism "Saccharomyces cerevisiae" ;
+    schema:description "Chromatic Aberration Shifts: 528:0.0000 608:-0.2500" .
+
+

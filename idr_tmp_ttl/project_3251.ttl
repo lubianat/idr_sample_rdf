@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/18751> a :Dataset ;
+    rdfs:label "RPM-TMA-1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/3251> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/38366612> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/3251> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/64416402> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/3251> a :Project ;
+    rdfs:label "idr0170-rose-mibitof/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/18751>,
+        <https://idr.openmicroscopy.org/FileAnnotation/38366612> ;
+    schema:description """Publication Title
+Imaging Mass Cytometry Dataset of Small-Cell Lung Cancer tumors and tumor microenvironments
+
+Experiment Description
+Imaging Mass Cytometry multi-channel images.""" .
+
+

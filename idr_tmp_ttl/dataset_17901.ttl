@@ -1,0 +1,40 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38049243> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Strain" ;
+            :Value "C57BL/6 & CD1" ],
+        [ :Key "Genotype" ;
+            :Value "Cre/+, Reporter/+" ],
+        [ :Key "Growth Condition" ;
+            :Value "Embryo cultured during time-lapse LSFM" ],
+        [ :Key "Reporter" ;
+            :Value "Mesp1-Cre, CAG-LSL-H2B-mCherry" ],
+        [ :Key "Developmental Stage" ;
+            :Value "E6.5" ],
+        [ :Key "Developmental Stage Description" ;
+            :Value "mid streak" ],
+        [ :Key "Material Type" ;
+            :Value "Whole embryo" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/17901> a :Dataset ;
+    rdfs:label "Embryo 1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/14788623> ;
+    ns1:Organism "Mus musculus" .
+
+<https://idr.openmicroscopy.org/Image/14788623> a :Image ;
+    rdfs:label "front" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/17901> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38049243>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598299> ;
+    omero:series 0 .
+
+

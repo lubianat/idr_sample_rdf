@@ -1,0 +1,44 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/23026169> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/27263980> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Media" ;
+            :Value "A: M9 0.2% glucose + 1/100 PB | B: M9 0.2% lactose + 1/100 PB + 1/250 beads" ],
+        [ :Key "Preculture" ;
+            :Value "ASC662" ],
+        [ :Key "Steps" ;
+            :Value "6h: A | 4h: B | 6h: A | 4h: B | 6h: A | 4h: B" ],
+        [ :Key "Strain" ;
+            :Value "ASC662 (MG1655 lacZ-GFPmut2)" ],
+        [ :Key "Flow Control" ;
+            :Value "syringe 5mL" ],
+        [ :Key "Image File Type" ;
+            :Value "raw" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534603> a :TagAnnotation ;
+    :Value "Study Example Image" .
+
+<https://idr.openmicroscopy.org/Dataset/11901> a :Dataset ;
+    rdfs:label "switch_06h" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/10647409> ;
+    ns1:Organism "Escherichia coli" .
+
+<https://idr.openmicroscopy.org/Image/10647409> a :Image ;
+    rdfs:label "20151204_switch6h_1_MMStack_Pos0.ome.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/11901> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/23026169>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/27263980>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35534603> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

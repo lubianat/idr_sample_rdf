@@ -1,0 +1,40 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6625787> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7315278> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Cell Identifier" ;
+            :Value "DD1407_aaa_upper_rr_lower" ],
+        [ :Key "Strain" ;
+            :Value "DD1407" ],
+        [ :Key "Image File Type" ;
+            :Value "derived" ],
+        [ :Key "Genomic Separation Of Operators" ;
+            :Value "Colocalising" ],
+        [ :Key "Genotype" ;
+            :Value "TetO between UBP10 and MRPL19" ],
+        [ :Key "Channels" ;
+            :Value "mCherry: operator 1; GFP: operator 2" ] .
+
+<https://idr.openmicroscopy.org/Dataset/408> a :Dataset ;
+    rdfs:label "Colocalising" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/2858397> ;
+    ns1:Organism "Saccharomyces cerevisiae" .
+
+<https://idr.openmicroscopy.org/Image/2858397> a :Image ;
+    rdfs:label "aaa_upper_rr_lower_ALX.dv" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/408> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/6625787>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7315278> ;
+    omero:series 0 ;
+    schema:description "Chromatic Aberration Shifts: 528:0.0000 608:-0.2500" .
+
+

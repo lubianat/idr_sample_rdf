@@ -1,0 +1,35 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/35534727> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2252> ;
+    :Map [ :Key "Publication DOI" ;
+            :Value "10.1016/j.cmi.2022.01.021 https://doi.org/10.1016/j.cmi.2022.01.021" ],
+        [ :Key "PubMed ID" ;
+            :Value "35124264 https://www.ncbi.nlm.nih.gov/pubmed/35124264" ],
+        [ :Key "Publication Title" ;
+            :Value "Quantification of within patient Staphylococcus aureus phenotypic heterogeneity as a proxy for presence of persisters across clinical presentations" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Release Date" ;
+            :Value "2022-02-28" ],
+        [ :Key "Publication Authors" ;
+            :Value "Baer J, Boumasmoud M, Shambat SM, Vulin C, Huemer M, Schweizer TA, Gomez-Mejia A, Eberhard N, Achermann Y, Zingg PO, Mestres CA, Brugger SD, Schuepbach RA, Kouyos RD, Hasse B, Zinkernagel AS" ],
+        [ :Key "Copyright" ;
+            :Value "Baer et al" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ] .
+
+<https://idr.openmicroscopy.org/Project/2252> a :Project ;
+    rdfs:label "idr0127-baer-phenotypicheterogeneity" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/35534727> ;
+    schema:description """Publication Title
+Quantification of within patient Staphylococcus aureus phenotypic heterogeneity as a proxy for presence of persisters across clinical presentations
+
+Study Description
+Staphylococcus aureus was isolated from patients suffering cardiovascular, prosthetic joint or other infections and plated on Columbia sheep blood agar. Macroscopic time-lapse imaging was performed to quantify colony appearance-time and growth-rate. As a baseline reference, the same time-lapse imaging protocol was used after subculturing clinical isolates in tryptic soy broth until bacteria reached exponential growth phase.""" .
+
+

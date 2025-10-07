@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/14918> a :Dataset ;
+    rdfs:label "HEI10 +/- Heterozygous Mutant" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1854> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/33373447> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1854> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/41296581> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/1854> a :Project ;
+    rdfs:label "idr0107-morgan-hei10/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/14918>,
+        <https://idr.openmicroscopy.org/FileAnnotation/33373447> ;
+    schema:description """Publication Title
+Diffusion-mediated HEI10 coarsening explains meiotic crossover positioning in Arabidopsis
+
+Experiment Description
+Images used for HEI10 focus patterning and intensity measurements in Morgan et al., 2021. These are multichannel 3D-SIM reconstructed images of Arabidopsis pachytene cells labelled for ZYP1 and HEI10 and stained with DAPI. 3D skeleton traces of each of the 5 bivalent paths for each cell are also included to facilitate downstream image analysis.""" .
+
+

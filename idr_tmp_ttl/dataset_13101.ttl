@@ -1,0 +1,48 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/30314852> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line/supplementary" ;
+    :Map [ :Key "Cell Line Comment" ;
+            :Value "TZM-bl cells (HeLa derived cells stably expressing CD4, CCR5 and CXCR4 receptors)" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/30314853> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "2 Deoxyglucose Treatment" ;
+            :Value "100mM" ],
+        [ :Key "Channels" ;
+            :Value "Two channels (blue 440-480 nm and green 500-540 nm) CCF2" ],
+        [ :Key "Cholesterol Treatment" ;
+            :Value "100 ug/mL" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/30314888> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7396463> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line" ;
+    :Map [ :Key "Cell Line" ;
+            :Value "HeLa" ] .
+
+<https://idr.openmicroscopy.org/Dataset/13101> a :Dataset ;
+    rdfs:label "Rep1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/12074262> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/12074262> a :Image ;
+    rdfs:label "R1-100mM2DG_100ug_Chol_JRFL" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/13101> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/30314852>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/30314853>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/30314888>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7396463> ;
+    omero:series 0 .
+
+

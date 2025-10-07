@@ -1,0 +1,47 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/10501751> .
+
+<https://idr.openmicroscopy.org/Image/10501751> a :Image ;
+    rdfs:label "MB0000_1_527" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/4594824>,
+        <https://idr.openmicroscopy.org/Pixels/10501751> ;
+    :AcquisitionDate 1567857144000 ;
+    omero:series 0 ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description "" .
+
+<https://idr.openmicroscopy.org/Mask/2754451> a :Mask ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/ROI/1451901> ;
+    :FillColor -16777088 ;
+    :Height 3e+00 ;
+    :Width 3e+00 ;
+    :X 1.61e+02 ;
+    :Y 5e+00 .
+
+<https://idr.openmicroscopy.org/Pixels/10501751> a :Pixels ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/ROI/1451901> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/10501751> ;
+    :SignificantBits 32 ;
+    :SizeC 50 ;
+    :SizeT 1 ;
+    :SizeX 428 ;
+    :SizeY 378 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/8> ;
+    omero:sha1 "db5c670cbdb8bcf4b3b26a12f72a04fa21eddff8" .
+
+<https://idr.openmicroscopy.org/ROI/1451901> a :ROI ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Mask/2754451> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Pixels/10501751> ;
+    :shapes <https://idr.openmicroscopy.org/Mask/2754451> .
+
+

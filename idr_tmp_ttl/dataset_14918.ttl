@@ -1,0 +1,64 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33373448> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "HEI10" ],
+        [ :Key "Gene Identifier" ;
+            :Value "AT1G53490" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "https://plants.ensembl.org/Arabidopsis_thaliana/Gene/Summary?g=AT1G53490" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33373449> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "ZYP1A/ZYP1B" ],
+        [ :Key "Gene Identifier" ;
+            :Value "AT1G22260/AT1G22275" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33373978> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene/supplementary" ;
+    :Map [ :Key "Gene Annotation Comments" ;
+            :Value "Gene Identifiers and symbols from Ensembl Plants release 50 - Feb 2021" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33373979> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Organ" ;
+            :Value "Anther" ],
+        [ :Key "Cell Cycle Stage" ;
+            :Value "Pachytene" ],
+        [ :Key "Antibody Target 2" ;
+            :Value "ZYP1" ],
+        [ :Key "Antibody Target 1" ;
+            :Value "HEI10" ],
+        [ :Key "Image File Type" ;
+            :Value "3D-SIM reconstruction" ],
+        [ :Key "Cell Type" ;
+            :Value "Meiocyte" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7326957> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/14918> a :Dataset ;
+    rdfs:label "HEI10 +/- Heterozygous Mutant" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/13417006> ;
+    ns1:Organism "Arabidopsis thaliana" .
+
+<https://idr.openmicroscopy.org/Image/13417006> a :Image ;
+    rdfs:label "hei10+-_2.12.19_plant13_slide1_image1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/14918> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/33373448>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/33373449>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/33373978>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/33373979>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7326957> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

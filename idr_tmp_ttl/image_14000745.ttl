@@ -1,0 +1,41 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/14000745> .
+
+<https://idr.openmicroscopy.org/Pixels/14000745> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/14000745> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 2.531e-01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 2.531e-01 ] ;
+    :SignificantBits 8 ;
+    :SizeC 3 ;
+    :SizeT 1 ;
+    :SizeX 93624 ;
+    :SizeY 34673 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/5> ;
+    omero:sha1 "Pending..." .
+
+<https://idr.openmicroscopy.org/Image/14000745> a :Image ;
+    rdfs:label "EH-15740-001.svs [0]" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/6598299>,
+        <https://idr.openmicroscopy.org/Pixels/14000745> ;
+    :AcquisitionDate 1599859271000 ;
+    omero:series 0 ;
+    ns1:Organism "Mus musculus" ;
+    schema:description "Aperio Image Library v12.0.15" .
+
+

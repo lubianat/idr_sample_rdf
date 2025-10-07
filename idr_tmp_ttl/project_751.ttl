@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/20516232> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/751> ;
+    :Map [ :Key "Release Date" ;
+            :Value "2019-04-15" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Publication Authors" ;
+            :Value "Walther N, Hossain MJ, Politi AZ, Koch B, Kueblbeck M, Ødegård-Fougner Ø, Lampe M, Ellenberg J" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000123 https://doi.org/10.17867/10000123" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Publication Title" ;
+            :Value "A quantitative map of human Condensins provides new insights into mitotic chromosome architecture." ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1083/jcb.201801048 https://doi.org/10.1083/jcb.201801048" ],
+        [ :Key "PubMed ID" ;
+            :Value "29632028 https://www.ncbi.nlm.nih.gov/pubmed/29632028" ],
+        [ :Key "Copyright" ;
+            :Value "Walther et al." ],
+        [ :Key "PMC ID" ;
+            :Value "PMC6028534 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6028534" ] .
+
+<https://idr.openmicroscopy.org/Project/751> a :Project ;
+    rdfs:label "idr0052-walther-condensinmap" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/20516232> ;
+    schema:description """Publication Title
+A quantitative map of human Condensins provides new insights into mitotic chromosome architecture.
+
+Study Description
+Homozygous genome editing was used to fluorescently tag subunits of Condensin I and II in HeLa cells. Absolute abundance, spacing, and dynamic localization of the tagged proteins during mitosis was recorded by fluorescence correlation spectroscopy (FSC)-calibrated live-cell imaging and superresolution microscopy.""" .
+
+

@@ -1,0 +1,66 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/20516265> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line" ;
+    :Map [ :Key "Cell Line" ;
+            :Value "E14tg2a" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/20516271> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Segmented Image" ;
+            :Value "E14tg2a_d2.tif" ],
+        [ :Key "Genotype" ;
+            :Value "Wild-type" ],
+        [ :Key "Protocol 2" ;
+            :Value "Gamma-Tubulin antibody: ab11316 (dilution 1:250)" ],
+        [ :Key "Segmentation Method" ;
+            :Value "Manual (Nessys Editor)" ],
+        [ :Key "Segmented Channel" ;
+            :Value "LaminB1" ],
+        [ :Key "Protocol 2" ;
+            :Value "LaminB1 antibody: ab16048 (dilution 1:1000)." ],
+        [ :Key "Protocol 3" ;
+            :Value "Imaged with an Sp8 leica confocal microscope and HC PL APO 40x/1.30 Oil CS2  objective.  Nuclear features were extracted in PickCells using manually segmented nuclei in Nessys editor." ],
+        [ :Key "Genotype Comment" ;
+            :Value "Cells - day 2" ],
+        [ :Key "Protocol 1" ;
+            :Value "Mouse embryonic stem cells grown in Matrigel for 2 days in EpiLC conditions." ],
+        [ :Key "Experiment Comment" ;
+            :Value "Images are used for benchmarking segmentation methods." ],
+        [ :Key "Protocol 2" ;
+            :Value "Immunostaining: Oct6 antibody: sc-11661 (dilution 1:200)" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/20516292> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/FileAnnotation/20516312> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/7753> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/23455267> .
+
+<https://idr.openmicroscopy.org/Image/6001237> a :Image ;
+    rdfs:label "E14tg2a_d2.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/7753> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/20516265>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/20516271>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/20516292>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598299> ;
+    omero:series 0 ;
+    schema:description "" .
+
+<https://idr.openmicroscopy.org/Dataset/7753> a :Dataset ;
+    rdfs:label "Acini" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/20516312>,
+        <https://idr.openmicroscopy.org/Image/6001237> ;
+    ns1:Organism "Mus musculus" .
+
+

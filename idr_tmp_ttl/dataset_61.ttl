@@ -1,0 +1,80 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4627424> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Symbol" ;
+            :Value "NUP107" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/ENSG00000111581" ],
+        [ :Key "Gene Identifier" ;
+            :Value "ENSG00000111581" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7314228> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/phenotype" ;
+    :Map [ :Key "Phenotype" ;
+            :Value "protein localized in nuclear pore" ],
+        [ :Key "Phenotype Term Name" ;
+            :Value "protein localized in nuclear pore phenotype" ],
+        [ :Key "Phenotype Term Accession URL" ;
+            :Value "http://www.ebi.ac.uk/cmpo/CMPO_0000426" ],
+        [ :Key "Phenotype Term Accession" ;
+            :Value "CMPO_0000426" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7314229> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene/supplementary" ;
+    :Map [ :Key "Antibody" ;
+            :Value "Nup107-aa33-51 antibody" ],
+        [ :Key "Gene Symbol Synonyms" ;
+            :Value "NUP84" ],
+        [ :Key "Targeted Protein URL" ;
+            :Value "http://www.ebi.ac.uk/pdbe/entry/search/index?text:Nup107" ],
+        [ :Key "Targeted Protein" ;
+            :Value "Nup107" ],
+        [ :Key "Gene Annotation Comments" ;
+            :Value "Gene identifiers and symbols from GRCh38.p5, Ensembl release 84, Mar 2016. Added by IDR curators." ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/7907544> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line" ;
+    :Map [ :Key "Cell Line" ;
+            :Value "U2OS" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/8352239> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Image File Type" ;
+            :Value "derived" ],
+        [ :Key "Has Phenotype" ;
+            :Value "yes" ],
+        [ :Key "Channels" ;
+            :Value "greyscale" ],
+        [ :Key "Replicate Group" ;
+            :Value "Nup107-aa33-51_antibody_1" ],
+        [ :Key "Phenotype Annotation Level" ;
+            :Value "experimental condition and protein" ] .
+
+<https://idr.openmicroscopy.org/Dataset/61> a :Dataset ;
+    rdfs:label "Nup107-aa33-51_antibody_1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/1885617> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/1885617> a :Image ;
+    rdfs:label "all_particles.tif" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/61> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/4594824>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4627424>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7314228>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7314229>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/7907544>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/8352239> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/13853> a :Dataset ;
+    rdfs:label "Cell Line_A375" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1801> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/31393265> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1801> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/39806892> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/1801> a :Project ;
+    rdfs:label "idr0109-zaritsky-melanoma/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/13853>,
+        <https://idr.openmicroscopy.org/FileAnnotation/31393265> ;
+    schema:description """Publication Title
+Interpretable deep learning uncovers cellular properties in label-free live cell images that are predictive of highly metastatic melanoma
+
+Experiment Description
+Live melanoma single cell phase contrast imaging with multiple labels: cell category (PDX, cell line, melanocyte, clonal expansion), PDX metastatic efficiency (high, low, unknown), cell type (e.g. A375, MV3, m405).""" .
+
+

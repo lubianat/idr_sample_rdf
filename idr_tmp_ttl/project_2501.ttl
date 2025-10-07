@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/16851> a :Dataset ;
+    rdfs:label "Bone Part 1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2501> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/35992360> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2501> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/44583389> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/2501> a :Project ;
+    rdfs:label "idr0144-baskay-jawbone/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/16851>,
+        <https://idr.openmicroscopy.org/FileAnnotation/35992360> ;
+    schema:description """Publication Title
+Reconstructing 3D histological structures using machine learning (AI) algorithms
+
+Experiment Description
+Bright-field scans of histological sections of trabecular bone from homo sapiens jaw.""" .
+
+

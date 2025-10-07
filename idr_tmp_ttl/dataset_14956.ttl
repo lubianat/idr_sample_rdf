@@ -1,0 +1,75 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/28281723> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line" ;
+    :Map [ :Key "Cell Line" ;
+            :Value "mouse embryonic stem cell" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534603> a :TagAnnotation ;
+    :Value "Study Example Image" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35682756> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/cell_line/supplementary" ;
+    :Map [ :Key "Comment Cell Line" ;
+            :Value "XX mouse CIZ1 KO NPCs" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35682757> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Image File Type" ;
+            :Value "raw, fused" ],
+        [ :Key "Protocol" ;
+            :Value "TC NPC differentiation protocol" ],
+        [ :Key "Protocol" ;
+            :Value "RNA-SPLIT to assess turnover (t220)" ],
+        [ :Key "Protocol" ;
+            :Value "3D SIM OMX V3" ],
+        [ :Key "RNA Labelling" ;
+            :Value "Bgl-stem-loop labelling of Xist RNA with BglG-Halo" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35992249> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/MGP_129S1SvImJ_G0007554" ],
+        [ :Key "Gene Identifier" ;
+            :Value "MGP_129S1SvImJ_G0007554" ],
+        [ :Key "Gene Symbol" ;
+            :Value "Xist" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35992250> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/gene" ;
+    :Map [ :Key "Gene Identifier" ;
+            :Value "MGP_129S1SvImJ_G0025603" ],
+        [ :Key "Gene Identifier URL" ;
+            :Value "http://www.ensembl.org/id/MGP_129S1SvImJ_G0025603" ],
+        [ :Key "Gene Symbol" ;
+            :Value "Ciz1" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/14956> a :Dataset ;
+    rdfs:label "RNA-SPLIT CIZ1 KO NPCs" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/13422206> ;
+    ns1:Organism "Mus musculus" .
+
+<https://idr.openmicroscopy.org/Image/13422206> a :Image ;
+    rdfs:label "20200201_Pulse_Chase_turnover_on_chromatin_CIZ1KO_NPC_220min_01_FUS.dv" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/14956> ;
+    :AcquisitionDate 1580645805000 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/28281723>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35534603>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35682756>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35682757>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35992249>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35992250>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598299> ;
+    omero:series 0 ;
+    schema:description "X:(1 256) Y:(1 256) Z:(1 735 1) T:(1 1 1)" .
+
+

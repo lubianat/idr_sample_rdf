@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/10601> a :Dataset ;
+    rdfs:label "Brain" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1151> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/25144954> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1151> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/29677562> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/1151> a :Project ;
+    rdfs:label "idr0084-oudelaar-alphaglobin/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/10601>,
+        <https://idr.openmicroscopy.org/FileAnnotation/25144954> ;
+    schema:description """Publication Title
+Dynamics of the 4D genome during in vivo mouse erythroid lineage specification and differentiation
+
+Experiment Description
+We performed RNA-FISH assays to determine the proportion of cells at three different stages of early erythroid differentiation that display nascent transcription of alpha-globin genes.""" .
+
+

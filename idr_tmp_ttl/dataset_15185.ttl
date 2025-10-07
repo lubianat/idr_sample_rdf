@@ -1,0 +1,48 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/33423911> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "BioSample ID" ;
+            :Value "SAMN15879207" ],
+        [ :Key "Diagnosis" ;
+            :Value "No diabetes" ],
+        [ :Key "Age" ;
+            :Value "30" ],
+        [ :Key "Organism Part" ;
+            :Value "Pancreas" ],
+        [ :Key "Sex" ;
+            :Value "male" ],
+        [ :Key "BioSample URL" ;
+            :Value "https://www.ncbi.nlm.nih.gov/biosample/SAMN15879207" ],
+        [ :Key "Description" ;
+            :Value "npod Aab+" ],
+        [ :Key "Nanotomy URL" ;
+            :Value "http://www.nanotomy.org/OA/nPOD/6151-370a/3.html" ],
+        [ :Key "Ethnic or Racial Group" ;
+            :Value "Caucasian" ],
+        [ :Key "nPOD ID" ;
+            :Value "6151" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/15185> a :Dataset ;
+    rdfs:label "npod Aab+" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/13457655> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/13457655> a :Image ;
+    rdfs:label "6151-2012-370a.ome.tiff" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/15185> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/33423911>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

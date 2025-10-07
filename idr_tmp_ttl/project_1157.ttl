@@ -1,0 +1,24 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/10655> a :Dataset ;
+    rdfs:label "10_I53-47_18NLS" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1157> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/25149123> a :FileAnnotation ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1157> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/29683823> .
+
+<https://idr.openmicroscopy.org/Project/1157> a :Project ;
+    rdfs:label "idr0087-paci-nuclearimport/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/10655>,
+        <https://idr.openmicroscopy.org/FileAnnotation/25149123> ;
+    schema:description """Publication Title
+Molecular determinants of large cargo transport into the nucleus
+
+Experiment Description
+Confocal time-lapse images of nuclear import into permeabilised  cells. All experiments are labelled according to the different cargo used: capsid MS2_S37P, I53-47 and MS2, and number of NLSs on the capsid surface. For each experiment, 12 areas containing approximately 10 cells were imaged at the same time. Where independent biological replicates of the same sample are available, these are labelled as R1, R2 etc.""" .
+
+

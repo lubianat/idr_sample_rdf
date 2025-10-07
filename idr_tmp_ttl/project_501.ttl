@@ -1,0 +1,79 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/36506167> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Dataset/16909> a :Dataset ;
+    rdfs:label "CAB028364" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/501> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/36506167> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/20516223> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/501> ;
+    :Map [ :Key "Annotation File" ;
+            :Value "idr0043-experimentA-annotation.csv.gz https://github.com/IDR/idr0043-uhlen-humanproteinatlas/blob/HEAD/experimentA/hpa_run_02/idr0043-experimentA-annotation.csv.gz" ],
+        [ :Key "Imaging Method" ;
+            :Value "bright-field microscopy" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0043-experimentA-annotation.csv.gz https://github.com/IDR/idr0043-uhlen-humanproteinatlas/blob/HEAD/experimentA/hpa_run_07/idr0043-experimentA-annotation.csv.gz" ],
+        [ :Key "Publication Authors" ;
+            :Value "Uhlén M, Fagerberg L, Hallström BM, Lindskog C, Oksvold P, Mardinoglu A, Sivertsson Å, Kampf C, Sjöstedt E, Asplund A, Olsson I, Edlund K, Lundberg E, Navani S, Szigyarto CA, Odeberg J, Djureinovic D, Takanen JO, Hober S, Alm T, Edqvist PH, Berling H, Tegel H, Mulder J, Rockberg J, Nilsson P, Schwenk JM, Hamsten M, von Feilitzen K, Forsberg M, Persson L, Johansson F, Zwahlen M, von Heijne G, Nielsen J, Pontén F" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0043-experimentA-annotation.csv.gz https://github.com/IDR/idr0043-uhlen-humanproteinatlas/blob/HEAD/experimentA/hpa_run_01/idr0043-experimentA-annotation.csv.gz" ],
+        [ :Key "PubMed ID" ;
+            :Value "25613900 https://www.ncbi.nlm.nih.gov/pubmed/25613900" ],
+        [ :Key "Release Date" ;
+            :Value "2018-11-01" ],
+        [ :Key "License" ;
+            :Value "CC BY-SA 3.0 https://v18.proteinatlas.org/about/licence" ],
+        [ :Key "Copyright" ;
+            :Value "Uhlen et al" ],
+        [ :Key "Study Title" ;
+            :Value "Tissue-based map of the human proteome" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0043-experimentA-annotation.csv.gz https://github.com/IDR/idr0043-uhlen-humanproteinatlas/blob/HEAD/experimentA/hpa_run_10/idr0043-experimentA-annotation.csv.gz" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0043-experimentA-annotation.csv.gz https://github.com/IDR/idr0043-uhlen-humanproteinatlas/blob/HEAD/experimentA/hpa_run_03/idr0043-experimentA-annotation.csv.gz" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0043-experimentA-annotation.csv.gz https://github.com/IDR/idr0043-uhlen-humanproteinatlas/blob/HEAD/experimentA/hpa_run_06/idr0043-experimentA-annotation.csv.gz" ],
+        [ :Key "Publication Title" ;
+            :Value "Proteomics. Tissue-based map of the human proteome." ],
+        [ :Key "Sample Type" ;
+            :Value "tissue" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1126/science.1260419 https://doi.org/10.1126/science.1260419" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0043-experimentA-annotation.csv.gz https://github.com/IDR/idr0043-uhlen-humanproteinatlas/blob/HEAD/experimentA/hpa_run_04/idr0043-experimentA-annotation.csv.gz" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Study Type" ;
+            :Value "protein localization" ],
+        [ :Key "External URL" ;
+            :Value "https://www.proteinatlas.org" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0043-experimentA-annotation.csv.gz https://github.com/IDR/idr0043-uhlen-humanproteinatlas/blob/HEAD/experimentA/hpa_run_09/idr0043-experimentA-annotation.csv.gz" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0043-experimentA-annotation.csv.gz https://github.com/IDR/idr0043-uhlen-humanproteinatlas/blob/HEAD/experimentA/hpa_run_11/idr0043-experimentA-annotation.csv.gz" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0043-experimentA-annotation.csv.gz https://github.com/IDR/idr0043-uhlen-humanproteinatlas/blob/HEAD/experimentA/hpa_run_05/idr0043-experimentA-annotation.csv.gz" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0043-experimentA-annotation.csv.gz https://github.com/IDR/idr0043-uhlen-humanproteinatlas/blob/HEAD/experimentA/hpa_run_08/idr0043-experimentA-annotation.csv.gz" ] .
+
+<https://idr.openmicroscopy.org/Project/501> a :Project ;
+    rdfs:label "idr0043-uhlen-humanproteinatlas/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/16909>,
+        <https://idr.openmicroscopy.org/MapAnnotation/20516223> ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description """Publication Title
+Proteomics. Tissue-based map of the human proteome.
+
+Experiment Description
+Mapping of protein expression across all major tissues and organs in the human body""" .
+
+

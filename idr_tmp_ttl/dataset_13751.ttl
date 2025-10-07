@@ -1,0 +1,44 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/31297654> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Protocol" ;
+            :Value "Tissue clearing with CUBIC-P-/CUBIC-L/CUBIC-R+" ],
+        [ :Key "Strain" ;
+            :Value "BALB/c" ],
+        [ :Key "Material Type" ;
+            :Value "Whole lung" ],
+        [ :Key "Image File Comments" ;
+            :Value "Whole lung imaging of A549 cells, alpha-smooth muscle actin and VEGFR-3." ],
+        [ :Key "Intravenous Injection" ;
+            :Value "Human lung adenocarcinoma A549 cells" ],
+        [ :Key "Genotype" ;
+            :Value "nu/nu" ],
+        [ :Key "Organism Part" ;
+            :Value "Lung" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534603> a :TagAnnotation ;
+    :Value "Study Example Image" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/13751> a :Dataset ;
+    rdfs:label "Whole_Lung" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/12689244> ;
+    ns1:Organism "Mus musculus" .
+
+<https://idr.openmicroscopy.org/Image/12689244> a :Image ;
+    rdfs:label "Mosaic_Image" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/13751> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/31297654>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35534603>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598299> ;
+    omero:series 0 .
+
+

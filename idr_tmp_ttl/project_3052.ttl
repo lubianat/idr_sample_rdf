@@ -1,0 +1,350 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321186> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321187> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321188> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321189> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321190> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321191> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321193> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321194> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321196> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321197> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321198> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321200> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321201> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321203> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321204> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321206> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321207> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321209> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321210> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321212> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321213> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321215> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321216> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321217> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321219> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321220> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321222> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321223> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321225> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321226> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321228> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321229> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321231> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321232> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321234> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321235> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321236> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321238> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321239> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321241> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321242> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321244> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321245> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321247> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321248> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321250> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321251> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321253> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321254> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321255> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321257> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321258> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321260> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321261> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321263> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321264> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321266> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321267> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321269> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38321270> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Dataset/18454> a :Dataset ;
+    rdfs:label "TONIC_TMA10" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/3052> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/38321186>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321187>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321188>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321189>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321190>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321191>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321193>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321194>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321196>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321197>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321198>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321200>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321201>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321203>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321204>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321206>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321207>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321209>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321210>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321212>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321213>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321215>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321216>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321217>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321219>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321220>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321222>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321223>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321225>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321226>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321228>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321229>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321231>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321232>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321234>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321235>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321236>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321238>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321239>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321241>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321242>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321244>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321245>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321247>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321248>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321250>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321251>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321253>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321254>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321255>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321257>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321258>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321260>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321261>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321263>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321264>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321266>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321267>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321269>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38321270> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/38322491> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/3052> ;
+    :Map [ :Key "Data DOI" ;
+            :Value "10.17867/10000201 https://doi.org/10.17867/10000201" ],
+        [ :Key "Release Date" ;
+            :Value "2024-12-12" ],
+        [ :Key "Copyright" ;
+            :Value "Greenwald et al" ],
+        [ :Key "License" ;
+            :Value "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/" ],
+        [ :Key "Imaging Method" ;
+            :Value "Multiplexed Ion Beam Imaging (MIBI)" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Publication Authors" ;
+            :Value "Greenwald NF, Nederlof I, Sowers C, Ding D, Park S, Kong A, Houlahan K, Varra SR, de Graaf M, Geurts V, Liu CC, Ranek J, Voorwerk L, de Maaker M, Kagel A, McCaffrey E, Khan A, Yeh CY, Camacho C, Khair Z, Bai Y, Piyadasa H, Risom T, Delmastro A, Hartmann F, Mangiante L, Sotomayor C, Schumacher TN, Ma Z, Bosse M, van de Vijver MJ, Tibshirani R, Horlings HM, Curtis C, Kok M, Angelo M" ],
+        [ :Key "Sample Type" ;
+            :Value "tissue" ],
+        [ :Key "Study Type" ;
+            :Value "multiplexed ion beam imaging assay" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0163-experimentA-annotation.csv https://github.com/IDR/idr0163-greenwald-tnbc/blob/HEAD/experimentA/idr0163-experimentA-annotation.csv" ],
+        [ :Key "Publication Title" ;
+            :Value "Temporal and spatial composition of the tumor microenvironment predicts response to immune checkpoint inhibition" ],
+        [ :Key "BioStudies Accession" ;
+            :Value "S-BIAD1288 https://www.ebi.ac.uk/biostudies/studies/S-BIAD1288" ] .
+
+<https://idr.openmicroscopy.org/Project/3052> a :Project ;
+    rdfs:label "idr0163-greenwald-tnbc/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/18454>,
+        <https://idr.openmicroscopy.org/MapAnnotation/38322491> ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description """Publication Title
+Temporal and spatial composition of the tumor microenvironment predicts response to immune checkpoint inhibition
+
+Experiment Description
+Generated 678 FOVs across 111 patients, 294 tissues, and four timepoints (baseline, primary, pre_nivo, and on_nivo), imaged using multiplexed ion beam imaging. Images are either 1024x1024 or 2048x2048 in size.""" .
+
+

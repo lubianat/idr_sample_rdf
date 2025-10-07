@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/16801> a :Dataset ;
+    rdfs:label "Mucosa" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2451> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/35682362> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2451> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/44564847> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/2451> a :Project ;
+    rdfs:label "idr0141-sokol-skinmucosa/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/16801>,
+        <https://idr.openmicroscopy.org/FileAnnotation/35682362> ;
+    schema:description """Publication Title
+Large-Scale Electron Microscopy Maps of Patient Skin and Mucosa Provide Insight into Pathogenesis of Blistering Diseases
+
+Experiment Description
+Large-scale scanning electron microscopy maps of blistering disease patient skin and mucosa.""" .
+
+

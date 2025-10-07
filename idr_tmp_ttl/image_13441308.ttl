@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/33418110> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13441308> .
+
+<https://idr.openmicroscopy.org/Pixels/13441308> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13441308> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 3.628571e+01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 3.628571e+01 ] ;
+    :SignificantBits 8 ;
+    :SizeC 3 ;
+    :SizeT 1 ;
+    :SizeX 732 ;
+    :SizeY 732 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/5> ;
+    omero:sha1 "f75a1c108de35c14acb86cade3a45adfcb9210d5" .
+
+<https://idr.openmicroscopy.org/Image/13441308> a :Image ;
+    rdfs:label "SkeT 16c" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/33418110>,
+        <https://idr.openmicroscopy.org/Pixels/13441308> ;
+    :AcquisitionDate 1535714553000 ;
+    omero:series 0 ;
+    ns1:Organism "Paracentrotus lividus" .
+
+

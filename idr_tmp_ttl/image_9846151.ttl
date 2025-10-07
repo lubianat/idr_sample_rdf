@@ -1,0 +1,29 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/25152863> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/9846151> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/29688777> .
+
+<https://idr.openmicroscopy.org/Pixels/9846151> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/9846151> ;
+    :SignificantBits 16 ;
+    :SizeC 3 ;
+    :SizeT 1 ;
+    :SizeX 2947 ;
+    :SizeY 5192 ;
+    :SizeZ 1402 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "Pending..." .
+
+<https://idr.openmicroscopy.org/Image/9846151> a :Image ;
+    rdfs:label "Astrocytes" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/25152863>,
+        <https://idr.openmicroscopy.org/Pixels/9846151> ;
+    omero:series 0 .
+
+

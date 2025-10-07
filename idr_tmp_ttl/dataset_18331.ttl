@@ -1,0 +1,46 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534603> a :TagAnnotation ;
+    :Value "Study Example Image" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/38316234> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Material Type" ;
+            :Value "embryo" ],
+        [ :Key "Genotype" ;
+            :Value "WT" ],
+        [ :Key "Strain" ;
+            :Value "C57BL/6J" ],
+        [ :Key "Developmental Stage" ;
+            :Value "E8.5" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/6598299> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/FileAnnotation/38317748> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/18331> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/64234857> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Image/15157712> a :Image ;
+    rdfs:label "MMStack_Pos0.ome.zarr" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/18331> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/35534603>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/38316234>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/6598299> ;
+    omero:series 0 .
+
+<https://idr.openmicroscopy.org/Dataset/18331> a :Dataset ;
+    rdfs:label "TimEmbryos-102219-after_stripped_before_start" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/38317748>,
+        <https://idr.openmicroscopy.org/Image/15157712> ;
+    ns1:Organism "Mus musculus" .
+
+

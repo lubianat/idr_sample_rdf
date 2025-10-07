@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/13801> a :Dataset ;
+    rdfs:label "Het wild type" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1751> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/31392557> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1751> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/39806669> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/1751> a :Project ;
+    rdfs:label "idr0063-newman-chromosomalloci/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/13801>,
+        <https://idr.openmicroscopy.org/FileAnnotation/31392557> ;
+    schema:description """Publication Title
+Homologous locus pairing is a transient, diffusion-mediated process in meiotic prophase
+
+Experiment Description
+Live-cell imaging was used to measure the distance between two fluorescently-tagged chromosomal loci over time in yeast nuclei throughout prophase I of meiosis.""" .
+
+

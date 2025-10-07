@@ -1,0 +1,41 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/35997323> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/14276280> ;
+    :Map [ :Key "Alternative Organism Name" ;
+            :Value "Lunularia cruciata (L.) Dumort. ex Lindb." ] .
+
+<https://idr.openmicroscopy.org/Pixels/14276280> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/14276280> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 7.055556e+01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 7.055556e+01 ] ;
+    :SignificantBits 16 ;
+    :SizeC 3 ;
+    :SizeT 1 ;
+    :SizeX 4882 ;
+    :SizeY 2617 ;
+    :SizeZ 1 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "Pending..." .
+
+<https://idr.openmicroscopy.org/Image/14276280> a :Image ;
+    rdfs:label "IMG_0005 Lunularia cruciata voucher specimen.ome.tiff" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/35997323>,
+        <https://idr.openmicroscopy.org/Pixels/14276280> ;
+    :AcquisitionDate 1667829649000 ;
+    omero:series 0 ;
+    ns1:Organism "Lunularia cruciata" .
+
+

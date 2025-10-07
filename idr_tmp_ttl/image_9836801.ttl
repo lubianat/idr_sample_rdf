@@ -1,0 +1,41 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/Pixels/9836801> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/9836801> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 2.183237e-01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 2.183237e-01 ] ;
+    :PhysicalSizeZ [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 1.547004e+00 ] ;
+    :SignificantBits 16 ;
+    :SizeC 4 ;
+    :SizeT 1 ;
+    :SizeX 1920 ;
+    :SizeY 1920 ;
+    :SizeZ 123 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "Pending..." .
+
+<https://idr.openmicroscopy.org/XmlAnnotation/25122412> a :XmlAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/dimension/modulo" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/9836801> ;
+    :Value "<Modulo namespace=\"http://www.openmicroscopy.org/Schemas/Additions/2011-09\"><ModuloAlongC End=\"2.0\" Start=\"0.0\" Step=\"2.0\" Type=\"other\" TypeDescription=\"illumination\"/></Modulo>" .
+
+<https://idr.openmicroscopy.org/Image/9836801> a :Image ;
+    rdfs:label "2019-02-25  04bud 2tracks.czi [0]" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Pixels/9836801>,
+        <https://idr.openmicroscopy.org/XmlAnnotation/25122412> ;
+    omero:series 0 .
+
+

@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534251> a :FileAnnotation ;
+    rdfs:label "4dn_FOF-CT_core" ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534260> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/35534269> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/Dataset/16551> a :Dataset ;
+    rdfs:label "1_miFISH chr2 Replicate 1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2251> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/35534251>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35534260>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/35534269> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/35534278> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/2251> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/43412867> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/2251> a :Project ;
+    rdfs:label "idr0123-mota-mifish/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/16551>,
+        <https://idr.openmicroscopy.org/FileAnnotation/35534278> ;
+    schema:description """Publication Title
+Simultaneous visualization of DNA loci in single cells by combinatorial multi-color iFISH
+
+Experiment Description
+Datasets 1 and 2 are replicates of the same experimental design which consists of 16 probes targeting 16 consecutive loci on chromosome 2 using iFISH4U. The 16 probes targeting different loci are spaced with 3 or 20 Mb in order to study relatively small genomic distances and compare them with larger distances. Furthermore, 10 loci are made by a combination of two colours alternating within the locus and 6 loci have only one colour. Dataset 3 is a single colour experiment where one probe with alternated colours (AF488-AF594) was tested together with other two probes in different colours located in distinct genomic sites. There is 1 probe with AF488 dye, 1 probe with AT542, 1 probe with AF594 and 1 probe with AT647N. Dataset 4 is a single colour experiment where one probe with alternated colours (AT542-AT647N) was tested together with two other probes in different colours located in distinct genomic sites. There is 1 probe with AF488 dye, 1 probe with AT542, 1 probe with AF594 and 1 probe with AT647N. Dataset 5 consists of 23 probes targeting 23 consecutive loci on chromosome 1 using iFISH4U. The 23 loci are spaced with 10 Mb. There are 3 probes with AF488 dye, 4 probes with AT542, 4 probes with AF594, 4 probes with AT647N, 4 probes with AF700 and 4 probes with AF790. Datasets 6 and 7 are replicates of the same experimental design which consists of 21 probes targeting 21 consecutive loci on chromosome 2 using iFISH4U. The 23 loci are spaced with 10 Mb. There are 3 probes with AF488 dye, 3 probes with AT542, 3 probes with AF594, 3 probes with AT647N, 6 probes with AF700 and 3 probes with AF790. Datasets 8 and 9 are replicates of the same experimental design which consists of 13 probes targeting 13 consecutive loci on chromosome 10 using iFISH4U. The 23 loci are spaced with 10 Mb. There are 2 probes with AF488 dye, 2 probes with AT542, 3 probes with AF594, 2 probes with AT647N, 2 probes with AF700 and 2 probes with AF790.""" .
+
+

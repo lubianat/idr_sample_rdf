@@ -1,0 +1,62 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/20516312> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/Dataset/7753> a :Dataset ;
+    rdfs:label "Acini" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/801> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/20516312> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/20516239> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/801> ;
+    :Map [ :Key "Copyright" ;
+            :Value "Blin et al." ],
+        [ :Key "Release Date" ;
+            :Value "2019-06-17" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1371/journal.pbio.3000388 https://doi.org/10.1371/journal.pbio.3000388" ],
+        [ :Key "Publication Title" ;
+            :Value "NesSys: a novel method for accurate nuclear segmentation in 3D" ],
+        [ :Key "External URL" ;
+            :Value "https://framagit.org/pickcellslab/nessys" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC6703695 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6703695" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0062-experimentA-annotation.csv https://github.com/IDR/idr0062-blin-nuclearsegmentation/blob/HEAD/experimentA/idr0062-experimentA-annotation.csv" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000125 https://doi.org/10.17867/10000125" ],
+        [ :Key "Sample Type" ;
+            :Value "cell" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Imaging Method" ;
+            :Value "confocal microscopy" ],
+        [ :Key "Study Title" ;
+            :Value "NesSys: a new set of tools for the automated detection of nuclei within intact tissues and dense 3D cultures" ],
+        [ :Key "Study Type" ;
+            :Value "image segmentation" ],
+        [ :Key "PubMed ID" ;
+            :Value "31398189 https://www.ncbi.nlm.nih.gov/pubmed/31398189" ],
+        [ :Key "Publication Authors" ;
+            :Value "Blin G, Sadurska D, Migueles RP, Chen N, Watson JA, Lowell S" ] .
+
+<https://idr.openmicroscopy.org/Project/801> a :Project ;
+    rdfs:label "idr0062-blin-nuclearsegmentation/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/7753>,
+        <https://idr.openmicroscopy.org/MapAnnotation/20516239> ;
+    ns1:Organism "Mus musculus" ;
+    schema:description """Publication Title
+NesSys: a novel method for accurate nuclear segmentation in 3D
+
+Experiment Description
+We provide a user-friendly 3D editing tool to rapidly correct segmentation errors.  We test our method alongside other previously-published user-friendly methods, with focus on mid-gestation embryos, 3D cultures of pluripotent stem cells and pluripotent stem cell-derived neural rosettes.""" .
+
+

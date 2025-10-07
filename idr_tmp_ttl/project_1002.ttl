@@ -1,0 +1,54 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/10151> a :Dataset ;
+    rdfs:label "Breast Cancer" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1002> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/25031691> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1002> ;
+    :Map [ :Key "PubMed ID" ;
+            :Value "32084130 https://www.ncbi.nlm.nih.gov/pubmed/32084130" ],
+        [ :Key "Release Date" ;
+            :Value "2020-03-03" ],
+        [ :Key "Imaging Method" ;
+            :Value "bright-field microscopy" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000134 https://doi.org/10.17867/10000134" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Study Type" ;
+            :Value "histology" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1371/journal.pcbi.1007385 https://doi.org/10.1371/journal.pcbi.1007385" ],
+        [ :Key "Copyright" ;
+            :Value "Schaadt et al." ],
+        [ :Key "Annotation File" ;
+            :Value "idr0073-experimentA-annotation.csv https://github.com/IDR/idr0073-schaadt-immuneinfiltrates/blob/HEAD/experimentA/idr0073-experimentA-annotation.csv" ],
+        [ :Key "Study Title" ;
+            :Value "Graph-based description of tertiary lymphoid organs (TLOs)  at single-cell level" ],
+        [ :Key "Publication Authors" ;
+            :Value "Schaadt NS, Schoenmeyer R, Forestier G, Brieu N, Braubach P, Nekolla K, Meyer-Hermann M, Feuerhake F" ],
+        [ :Key "Publication Title" ;
+            :Value "Graph-based description of tertiary lymphoid organs at single-cell level" ],
+        [ :Key "Sample Type" ;
+            :Value "tissue" ] .
+
+<https://idr.openmicroscopy.org/Project/1002> a :Project ;
+    rdfs:label "idr0073-schaadt-immuneinfiltrates/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/10151>,
+        <https://idr.openmicroscopy.org/MapAnnotation/25031691> ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description """Publication Title
+Graph-based description of tertiary lymphoid organs at single-cell level
+
+Experiment Description
+Based on cell coordinates detected in the full image, a Delaunay triangulation and distance criteria were used to build neighborhood graphs. The composition of nodes and edges are used for classification, e.g. using a support vector machine.""" .
+
+

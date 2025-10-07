@@ -1,0 +1,69 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/7326957> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13417006> .
+
+<https://idr.openmicroscopy.org/Image/13417006> a :Image ;
+    rdfs:label "hei10+-_2.12.19_plant13_slide1_image1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/7326957>,
+        <https://idr.openmicroscopy.org/Pixels/13417006> ;
+    omero:series 0 ;
+    ns1:Organism "Arabidopsis thaliana" ;
+    schema:description "" .
+
+<https://idr.openmicroscopy.org/Mask/6574895> a :Mask ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/ROI/2355430> ;
+    :FillColor -65408 ;
+    :Height 2.72e+02 ;
+    :Text "Path1" ;
+    :TheZ 23 ;
+    :Width 2.75e+02 ;
+    :X 1.42e+02 ;
+    :Y 2.1e+02 .
+
+<https://idr.openmicroscopy.org/Pixels/13417006> a :Pixels ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/ROI/2355430> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/13417006> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 3.968254e-02 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 3.968254e-02 ] ;
+    :PhysicalSizeZ [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 9.091837e-02 ] ;
+    :SignificantBits 16 ;
+    :SizeC 3 ;
+    :SizeT 1 ;
+    :SizeX 568 ;
+    :SizeY 568 ;
+    :SizeZ 62 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "Pending..." .
+
+<https://idr.openmicroscopy.org/ROI/2355430> a :ROI ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Mask/6574895> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Pixels/13417006> ;
+    :shapes <https://idr.openmicroscopy.org/Mask/6574895>,
+        <https://idr.openmicroscopy.org/Mask/6574896>,
+        <https://idr.openmicroscopy.org/Mask/6574897>,
+        <https://idr.openmicroscopy.org/Mask/6574898>,
+        <https://idr.openmicroscopy.org/Mask/6574899>,
+        <https://idr.openmicroscopy.org/Mask/6574900>,
+        <https://idr.openmicroscopy.org/Mask/6574901>,
+        <https://idr.openmicroscopy.org/Mask/6574902>,
+        <https://idr.openmicroscopy.org/Mask/6574903>,
+        <https://idr.openmicroscopy.org/Mask/6574904> .
+
+

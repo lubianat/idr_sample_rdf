@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/13705> a :Dataset ;
+    rdfs:label "Histone-eGFP" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1651> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/31155904> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1651> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/38598585> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/1651> a :Project ;
+    rdfs:label "idr0099-jain-beetlelightsheet/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/13705>,
+        <https://idr.openmicroscopy.org/FileAnnotation/31155904> ;
+    schema:description """Publication Title
+Regionalized tissue fluidization is required for epithelial gap closure during insect gastrulation
+
+Experiment Description
+This dataset contains multiview fused images of Tribolium castaneum embryos labelled with a uniform nuclear localized eGFP signal, a uniform Histone-eGFP signal, a uniform LifeAct-eGFP signal, a uniform Tc-Squash-eGFP signal and a Gap43-eYFP signal. Selective Plane Illumination Microscopy (SPIM), was carried out on a Zeiss Lightsheet Z.1 microscope equipped with a 20x/1.0 NA Plan Apochromat water-immersion detection objective and two 10x/0.2 NA dry illumination objectives. Individual views were registered using bead-based registration and then fused to form combined 3D Tiff stacks using the Multiview reconstruction plugin in Fiji.""" .
+
+

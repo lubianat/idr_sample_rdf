@@ -1,0 +1,30 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/13653966> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Comments" ;
+            :Value "An immunogold-labeled section of reovirus-infected human dendritic cells showing the localization of  reovirus _3 pseudocolored in green.  Shown is an immunogold-labeled, ultrathin cyro-section of reovirus-infected human dendritic cells using an anti-reovirus _3 antibody, a bridging rabbit anti-mouse IgG antibody, and protein A-gold particles 10 nm in diameter. The 10 nm gold particles were automatically detected and highlighted by green Gaussian profiles with 235 nm FWHM so that their locations show up at all magnifications. The underlying TEM image is a virtual slide derived by stitching together 441 individual images." ],
+        [ :Key "Material Type" ;
+            :Value "human dendritic cells" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/4594824> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/Dataset/4405> a :Dataset ;
+    rdfs:label "Human Dendritic" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/4495405> ;
+    ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/Image/4495405> a :Image ;
+    rdfs:label "Immunogold" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/4405> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/13653966>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/4594824> ;
+    omero:series 0 .
+
+

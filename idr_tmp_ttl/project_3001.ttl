@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/18401> a :Dataset ;
+    rdfs:label "CellDIVE_IBEX" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/3001> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/38318033> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/3001> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/64235573> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/3001> a :Project ;
+    rdfs:label "idr0158-radtke-lymphoma/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/18401>,
+        <https://idr.openmicroscopy.org/FileAnnotation/38318033> ;
+    schema:description """Publication Title
+Multi-omic profiling of follicular lymphoma reveals changes in tissue architecture and enhanced stromal remodeling in high-risk patients
+
+Experiment Description
+40-plex iterative bleaching extends multiplexity (IBEX) imaging was performed on fixed frozen tissues from normal human lymph nodes and follicular lymphoma lymph nodes. Multiplexed immunofluorescence (MxIF) imaging was performed on serial FFPE tissue sections from follicular lymphoma lymph nodes. Four distinct antibody panels were applied to each tissue section referred to as MxIF Panel 1 (MxIF_P1), MxIF Panel 2 (MxIF_P2),  MxIF Panel 3 (MxIF_P3), and MxIF Panel 4 (MxIF_P4). Multiplexed imaging was performed on serial FFPE tissue sections from normal and follicular lymphoma lymph nodes using the Cell DIVE imager and IBEX dye inactivation protocol (Cell DIVE-IBEX). Two panels of antibodies, immune (CellDIVE_IBEX_Immune) or stromal (CellDIVE_IBEX_Stromal), were applied to serial sections. IBEX and MxIF imaging were performed on a discovery cohort of 10 samples. Key spatial findings were extended to a larger validation cohort of 29 samples using the Cell DIVE-IBEX method.""" .
+
+

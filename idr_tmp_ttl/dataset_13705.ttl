@@ -1,0 +1,46 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/31155905> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/31155907> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    :Map [ :Key "Processed Data File" ;
+            :Value "https://doi.org/10.6084/m9.figshare.12782504" ],
+        [ :Key "Reporter" ;
+            :Value "Histone-eGFP" ],
+        [ :Key "Voxel Dimensions" ;
+            :Value "0.38 µm x 0.38 µm x 2.0 µm" ],
+        [ :Key "Strain" ;
+            :Value "Vermillion white" ],
+        [ :Key "Time Interval" ;
+            :Value "90 seconds" ],
+        [ :Key "Genotype" ;
+            :Value "Wildtype" ],
+        [ :Key "Labelled Cellular Structure" ;
+            :Value "Nucleus" ],
+        [ :Key "Views Imaged for Multiview Reconstruction" ;
+            :Value "3 overlapping views every 120°" ],
+        [ :Key "Transgenic Line" ;
+            :Value "Wildtype transgenic line αTub-H2A-eGFP" ] .
+
+<https://idr.openmicroscopy.org/Dataset/13705> a :Dataset ;
+    rdfs:label "Histone-eGFP" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/12557113> ;
+    ns1:Organism "Tribolium castaneum" .
+
+<https://idr.openmicroscopy.org/Image/12557113> a :Image ;
+    rdfs:label "TP_Chgreen" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Dataset/13705> ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/31155905>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/31155907> ;
+    omero:series 0 ;
+    schema:description "" .
+
+

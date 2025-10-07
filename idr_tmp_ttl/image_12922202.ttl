@@ -1,0 +1,40 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/6625787> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/12922202> .
+
+<https://idr.openmicroscopy.org/Pixels/12922202> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/12922202> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 1.333328e-01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 1.333328e-01 ] ;
+    :SignificantBits 16 ;
+    :SizeC 1 ;
+    :SizeT 50 ;
+    :SizeX 512 ;
+    :SizeY 512 ;
+    :SizeZ 45 ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "Pending..." .
+
+<https://idr.openmicroscopy.org/Image/12922202> a :Image ;
+    rdfs:label "HET5WT1_t0.tif" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/6625787>,
+        <https://idr.openmicroscopy.org/Pixels/12922202> ;
+    omero:series 0 ;
+    ns1:Organism "Saccharomyces cerevisiae" ;
+    schema:description "" .
+
+

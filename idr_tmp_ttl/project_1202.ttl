@@ -1,0 +1,27 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/10754> a :Dataset ;
+    rdfs:label "Brain" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1202> ;
+    schema:description "" .
+
+<https://idr.openmicroscopy.org/FileAnnotation/25152999> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1202> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/29688935> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/1202> a :Project ;
+    rdfs:label "idr0085-walsh-mfhrem/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/10754>,
+        <https://idr.openmicroscopy.org/FileAnnotation/25152999> ;
+    schema:description """Publication Title
+Multi-fluorescence high-resolution episcopic microscopy (MF-HREM) for three dimensional imaging of adult murine organs
+
+Experiment Description
+Application of MF-HREM to imaging and analysis of adult mouse: kidney glomeruli, xenograft tumour vasculature and cell migration, brain microsvasculature and white matter orientation, brain white matter orientation and cell nuclei distribution""" .
+
+

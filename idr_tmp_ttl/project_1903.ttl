@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/14971> a :Dataset ;
+    rdfs:label "bf3092" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1903> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/33385149> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/1903> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/41316011> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/1903> a :Project ;
+    rdfs:label "idr0113-bottes-opcclones/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/14971>,
+        <https://idr.openmicroscopy.org/FileAnnotation/33385149> ;
+    schema:description """Publication Title
+Live imaging of remyelination in the adult mouse corpus callosum
+
+Experiment Description
+We genetically targeted OPCs using mice expressing a tamoxifen (Tam)-inducible Cre recombinase under the control of the endogenous Achaete-scute homolog 1 (Ascl1) promoter crossed with a tdTomato reporter mouse line (Ascl1-tdTomato mice). To induce focal demyelination in the CC, mice were injected with LPC in the posterior CC. Mice were implanted with a transcortical window allowing for optical access using 2-photon microscopy. Tamoxifen (TAM) was injected 2 and 3 days after LPC injection to induce sparse labeling of Ascl1-targeted OPCs. Labeled OPC clones were imaged every day up to two months.""" .
+
+

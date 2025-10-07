@@ -1,0 +1,26 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/Dataset/5601> a :Dataset ;
+    rdfs:label "Tonsil" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/701> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/16603215> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Project/701> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/20508265> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Project/701> a :Project ;
+    rdfs:label "idr0054-segura-tonsilhyperion/experimentA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Dataset/5601>,
+        <https://idr.openmicroscopy.org/FileAnnotation/16603215> ;
+    schema:description """Publication Title
+Human lymphoid organ cDC2 and macrophages play complementary roles in T follicular helper responses.
+
+Experiment Description
+Imaging mass cytometry of tonsil sections""" .
+
+

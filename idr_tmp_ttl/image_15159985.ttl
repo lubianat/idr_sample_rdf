@@ -1,0 +1,46 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/31155905> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/mapr/organism" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/15159985> .
+
+<https://idr.openmicroscopy.org/Pixels/15159985> a :Pixels ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Image/15159985> ;
+    :PhysicalSizeX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 6.45e-01 ] ;
+    :PhysicalSizeY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 6.45e-01 ] ;
+    :PhysicalSizeZ [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 2.58e+00 ] ;
+    :SignificantBits 16 ;
+    :SizeC 1 ;
+    :SizeT 101 ;
+    :SizeX 600 ;
+    :SizeY 1000 ;
+    :SizeZ 150 ;
+    :TimeIncrement [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:TimeI> ;
+            :Symbol "s" ;
+            :Unit "SECOND" ;
+            :Value 0e+00 ] ;
+    :Type <https://idr.openmicroscopy.org/PixelType/6> ;
+    omero:sha1 "15e41aa19db3a64cd99a544cc4a9e9ff21f5259b" .
+
+<https://idr.openmicroscopy.org/Image/15159985> a :Image ;
+    rdfs:label "B1-Strobl2014A-DS0001TP(TS)DR0001CH0001PL(ZS).ome.tif" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/31155905>,
+        <https://idr.openmicroscopy.org/Pixels/15159985> ;
+    omero:series 0 ;
+    ns1:Organism "Tribolium castaneum" .
+
+
