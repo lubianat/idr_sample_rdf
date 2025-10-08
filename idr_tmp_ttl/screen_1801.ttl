@@ -1,0 +1,32 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/8703816> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1801> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/15389933> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/5951> a :Plate ;
+    rdfs:label "200972726[5176]_kinome_YAP_TAZ" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1801> ;
+    :Columns 24 ;
+    :Rows 16 .
+
+<https://idr.openmicroscopy.org/Screen/1801> a :Screen ;
+    rdfs:label "idr0030-sero-yap/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/8703816>,
+        <https://idr.openmicroscopy.org/Plate/5951> ;
+    schema:description """Publication Title
+Multiparametric Analysis of Cell Shape Demonstrates that β-PIX Directly Couples YAP Activation to Extracellular Matrix Adhesion.
+
+Screen Description
+Pooled siRNA targeting human kinome and Rho family GTPases/GEFs/GAPs in MCF10A breast myoepithelial cells stained for YAP/TAZ, F-actin, CD44
+
+Version History
+August 2017 - updates to phenotype ontology mappings.""" .
+
+

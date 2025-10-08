@@ -1,0 +1,38 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/Image/3191232> a :Image ;
+    rdfs:label "41744 [Well N3, Field 1]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Well/1312457> ;
+    :AcquisitionDate 1375951668000 ;
+    omero:series 2826 ;
+    schema:description "" .
+
+<https://idr.openmicroscopy.org/Plate/5958> a :Plate ;
+    rdfs:label "41744" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Well/1312457> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 24 ;
+    :RowNamingConvention "letter" ;
+    :Rows 16 .
+
+<https://idr.openmicroscopy.org/Well/1312457> a :Well ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/3191232> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/5958> ;
+    :Column 2 ;
+    :Row 13 ;
+    :WellSamples <https://idr.openmicroscopy.org/WellSample/2994131>,
+        <https://idr.openmicroscopy.org/WellSample/2994132>,
+        <https://idr.openmicroscopy.org/WellSample/2994133>,
+        <https://idr.openmicroscopy.org/WellSample/2994134>,
+        <https://idr.openmicroscopy.org/WellSample/2994135>,
+        <https://idr.openmicroscopy.org/WellSample/2994136>,
+        <https://idr.openmicroscopy.org/WellSample/2994137>,
+        <https://idr.openmicroscopy.org/WellSample/2994138>,
+        <https://idr.openmicroscopy.org/WellSample/2994139> .
+
+

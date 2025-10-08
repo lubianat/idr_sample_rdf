@@ -1,0 +1,31 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/4563512> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/251> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/14209150> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/408> a :Plate ;
+    rdfs:label "0001-03--2005-08-01" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/251> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 24 ;
+    :RowNamingConvention "letter" ;
+    :Rows 16 .
+
+<https://idr.openmicroscopy.org/Screen/251> a :Screen ;
+    rdfs:label "idr0009-simpson-secretion/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/4563512>,
+        <https://idr.openmicroscopy.org/Plate/408> ;
+    schema:description """Publication Title
+Genome-wide RNAi screening identifies human proteins with a regulatory function in the early secretory pathway.
+
+Screen Description
+This screen uses a genome-wide library of over 51,000 small interfering RNAs (siRNAs) targeting approximately 22,000 human genes for interference with ER-to-plasma membrane transport of the well-characterized secretory cargo membrane protein tsO45G.""" .
+
+

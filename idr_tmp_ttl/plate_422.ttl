@@ -1,0 +1,27 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/Image/179694> a :Image ;
+    rdfs:label "plate1_1_013 [Well 59, Field 1 (Spot 59)]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Well/67063> ;
+    omero:series 58 .
+
+<https://idr.openmicroscopy.org/Plate/422> a :Plate ;
+    rdfs:label "plate1_1_013" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Well/67063> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 12 ;
+    :RowNamingConvention "letter" ;
+    :Rows 8 .
+
+<https://idr.openmicroscopy.org/Well/67063> a :Well ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/179694> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/422> ;
+    :Column 10 ;
+    :Row 4 ;
+    :WellSamples <https://idr.openmicroscopy.org/WellSample/165893> .
+
+

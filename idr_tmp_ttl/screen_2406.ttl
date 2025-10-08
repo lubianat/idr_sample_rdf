@@ -1,0 +1,37 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/25070175> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2406> ;
+    :Map [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000136 https://doi.org/10.17867/10000136" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Copyright" ;
+            :Value "Georgi et al" ],
+        [ :Key "Publication Authors" ;
+            :Value "Georgi F, Kuttler F, Murer L, Andriasyan V, Witte R, Yakimovich A, Turcatti G, Greber UF" ],
+        [ :Key "Publication Title" ;
+            :Value "High-content image-based drug screen identifies a clinical compound against cell transmission of adenovirus" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1038/s41597-020-00604-0 https://doi.org/10.1038/s41597-020-00604-0" ],
+        [ :Key "Release Date" ;
+            :Value "2020-05-19" ],
+        [ :Key "PubMed ID" ;
+            :Value "32788590 https://www.ncbi.nlm.nih.gov/pubmed/32788590" ] .
+
+<https://idr.openmicroscopy.org/Screen/2406> a :Screen ;
+    rdfs:label "idr0081-georgi-adenovirus" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/25070175> ;
+    schema:description """Publication Title
+High-content image-based drug screen identifies a clinical compound against cell transmission of adenovirus
+
+Study Description
+Human adenoviruses (HAdVs) are fatal to immune-suppressed people, but no effective anti-HAdV therapy is available. Here, we present a novel image-based high-throughput screening (HTS) platform, which scores the full viral replication cycle from virus entry to dissemination of progeny. We analysed 1,280 small molecular compounds of the Prestwick Chemical Library (PCL) for interference with HAdV-C2 infection in a quadruplicate blinded format, followed by robust image analyses, and hit identification. We identified Nelfinavir mesylate as an inhibitor of HAdV plaque formation, in agreement with the previous notion that Nelfinavir is ineffective in single round HAdV infection assays. Nelfinavir has been FDA-approved for anti-retroviral therapy in humans. Our results underscore the power of image-based multi-round infection assays in identifying viral inhibitors with clinical potential.""" .
+
+

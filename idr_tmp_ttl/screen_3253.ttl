@@ -1,0 +1,31 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/35704023> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3253> ;
+    :Map [ :Key "Copyright" ;
+            :Value "Ho et al" ],
+        [ :Key "Release Date" ;
+            :Value "2022-10-31" ],
+        [ :Key "Publication Authors" ;
+            :Value "Ho B, Loll-Krippleber R, Torres NP, Cuny A, Rudolf F, Brown GW" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Publication Title" ;
+            :Value "Phenotypic Heterogeneity in the DNA Replication Stress Response Revealed by Quantitative Protein Dynamics Measurements" ] .
+
+<https://idr.openmicroscopy.org/Screen/3253> a :Screen ;
+    rdfs:label "idr0140-ho-stressresponse" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/35704023> ;
+    schema:description """Publication Title
+Phenotypic Heterogeneity in the DNA Replication Stress Response Revealed by Quantitative Protein Dynamics Measurements
+
+Study Description
+Cells respond to environmental stressors by activating programs that result in protein abundance and localization changes. The DNA damage and DNA replication stress responses have been heavily studied and provide exemplars of the roles of protein localization and abundance regulation in proper cellular stress response. While vast amounts of data have been collected to describe the dynamics of yeast proteins in response to numerous external stresses, few have assessed and compared both protein localization kinetics and phenotypic heterogeneity in the same context, particularly during DNA replication stress. We developed a robust yet simple quantification scheme to identify and measure protein localization change events (re-localization) and applied it to the 314 yeast proteins whose subcellular distribution changes following DNA replication stress. We captured different kinetics of protein re-localization, identified proteins with localization changes that were not detected in previous analyses, and defined the extent of heterogeneity in stress-induced protein re-localization. Our imaging platforms and analysis pipeline enables efficient measurements of protein localization phenotypes for single cells over time and will guide future work in elucidating the biological parameters that govern cellular heterogeneity.""" .
+
+

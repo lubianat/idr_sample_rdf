@@ -1,0 +1,20 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/Plate/6101> a :Plate ;
+    rdfs:label "experiment_10" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Well/1318301> ;
+    :Columns 12 ;
+    :ExternalIdentifier "HipSci Experiment 10 Plate 1" ;
+    :Rows 8 ;
+    schema:description "96 Greiner uClear" .
+
+<https://idr.openmicroscopy.org/Well/1318301> a :Well ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/6101> ;
+    :Column 8 ;
+    :Row 2 .
+
+

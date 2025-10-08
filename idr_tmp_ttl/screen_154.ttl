@@ -1,0 +1,59 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/20516160> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/154> ;
+    :Map [ :Key "Publication DOI" ;
+            :Value "10.1083/jcb.201103168 https://doi.org/10.1083/jcb.201103168" ],
+        [ :Key "Imaging Method" ;
+            :Value "fluorescence microscopy" ],
+        [ :Key "License" ;
+            :Value "CC BY-NC-SA 3.0 https://creativecommons.org/licenses/by-nc-sa/3.0/" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0008-screenA-annotation.csv https://github.com/IDR/idr0008-rohn-actinome/blob/HEAD/screenA/idr0008-screenA-annotation.csv" ],
+        [ :Key "PubMed ID" ;
+            :Value "21893601 https://www.ncbi.nlm.nih.gov/pubmed/21893601" ],
+        [ :Key "Release Date" ;
+            :Value "2016-04-27" ],
+        [ :Key "Screen Type" ;
+            :Value "primary screen" ],
+        [ :Key "Copyright" ;
+            :Value "Rohn et al" ],
+        [ :Key "Publication Title" ;
+            :Value "Comparative RNAi screening identifies a conserved core metazoan actinome by phenotype." ],
+        [ :Key "Publication Authors" ;
+            :Value "Rohn JL, Sims D, Liu T, Fedorova M, Schöck F, Dopie J, Vartiainen MK, Kiger AA, Perrimon N, Baum B" ],
+        [ :Key "Screen Technology Type" ;
+            :Value "RNAi screen" ],
+        [ :Key "Sample Type" ;
+            :Value "cell" ],
+        [ :Key "Study Type" ;
+            :Value "high content screen" ],
+        [ :Key "Study Title" ;
+            :Value "Comparative RNAi screening identifies a conserved core metazoan actinome by phenotype" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC3171124 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3171124" ] .
+
+<https://idr.openmicroscopy.org/Plate/214> a :Plate ;
+    rdfs:label "001B30_S2R" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/154> ;
+    :Columns 24 ;
+    :Rows 16 .
+
+<https://idr.openmicroscopy.org/Screen/154> a :Screen ;
+    rdfs:label "idr0008-rohn-actinome/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/20516160>,
+        <https://idr.openmicroscopy.org/Plate/214> ;
+    ns1:Organism "Drosophila melanogaster" ;
+    schema:description """Publication Title
+Comparative RNAi screening identifies a conserved core metazoan actinome by phenotype.
+
+Screen Description
+A genome-wide, high-content RNAi screen in the hemocyte-derived adherent Drosophila cell line S2R+  whose read-out was a visual inspection of images of fixed cells stained with alpha-tubulin, F-actin, and DNA. After filtering and annotating hits with a controlled vocabulary, we identified a number of broad phenotypic categories.""" .
+
+

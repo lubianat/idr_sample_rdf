@@ -1,0 +1,31 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/6971980> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1351> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/14209182> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/4503> a :Plate ;
+    rdfs:label "100-27" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1351> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 32 ;
+    :RowNamingConvention "letter" ;
+    :Rows 12 .
+
+<https://idr.openmicroscopy.org/Screen/1351> a :Screen ;
+    rdfs:label "idr0010-doil-dnadamage/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/6971980>,
+        <https://idr.openmicroscopy.org/Plate/4503> ;
+    schema:description """Publication Title
+RNF168 binds and amplifies ubiquitin conjugates on damaged chromosomes to allow accumulation of repair proteins.
+
+Screen Description
+A high-content microscopy screen for genes whose downregulation by RNA interference (RNAi) prevents accumulation of 53BP1 at the sites of DSBs.""" .
+
+

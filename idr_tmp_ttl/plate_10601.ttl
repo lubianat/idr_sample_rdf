@@ -1,0 +1,50 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/38359078> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/10601> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/64404959> .
+
+<https://idr.openmicroscopy.org/Image/15171331> a :Image ;
+    rdfs:label "Index.idx.xml [Well F05, Field 1]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Well/2304451> ;
+    :AcquisitionDate 1679500484283 ;
+    omero:series 1456 .
+
+<https://idr.openmicroscopy.org/Plate/10601> a :Plate ;
+    rdfs:label "*70117_20230210MM1_Gasdermin514_CP_BC430856" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/38359078>,
+        <https://idr.openmicroscopy.org/Well/2304451> ;
+    :Columns 24 ;
+    :ExternalIdentifier "*70117_20230210MM1_Gasdermin514_CP_BC430856" ;
+    :Rows 16 ;
+    schema:description "384 PerkinElmer CellCarrier Ultra" .
+
+<https://idr.openmicroscopy.org/Well/2304451> a :Well ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/15171331> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/10601> ;
+    :Column 4 ;
+    :Row 5 ;
+    :WellSamples <https://idr.openmicroscopy.org/WellSample/8523251>,
+        <https://idr.openmicroscopy.org/WellSample/8523252>,
+        <https://idr.openmicroscopy.org/WellSample/8523253>,
+        <https://idr.openmicroscopy.org/WellSample/8523254>,
+        <https://idr.openmicroscopy.org/WellSample/8523255>,
+        <https://idr.openmicroscopy.org/WellSample/8523256>,
+        <https://idr.openmicroscopy.org/WellSample/8523257>,
+        <https://idr.openmicroscopy.org/WellSample/8523258>,
+        <https://idr.openmicroscopy.org/WellSample/8523259>,
+        <https://idr.openmicroscopy.org/WellSample/8523260>,
+        <https://idr.openmicroscopy.org/WellSample/8523261>,
+        <https://idr.openmicroscopy.org/WellSample/8523262>,
+        <https://idr.openmicroscopy.org/WellSample/8523263>,
+        <https://idr.openmicroscopy.org/WellSample/8523264>,
+        <https://idr.openmicroscopy.org/WellSample/8523265>,
+        <https://idr.openmicroscopy.org/WellSample/8523266> .
+
+

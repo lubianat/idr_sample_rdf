@@ -1,0 +1,59 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/20516158> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/253> ;
+    :Map [ :Key "Screen Type" ;
+            :Value "primary screen" ],
+        [ :Key "License" ;
+            :Value "CC BY-NC-SA 3.0 https://creativecommons.org/licenses/by-nc-sa/3.0/" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1083/jcb.201303145 https://doi.org/10.1083/jcb.201303145" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0006-screenA-annotation.csv https://github.com/IDR/idr0006-fong-nuclearbodies/blob/HEAD/screenA/idr0006-screenA-annotation.csv" ],
+        [ :Key "Study Title" ;
+            :Value "Whole-genome screening identifies proteins localized to distinct nuclear bodies" ],
+        [ :Key "Publication Authors" ;
+            :Value "Fong KW, Li Y, Wang W, Ma W, Li K, Qi RZ, Liu D, Songyang Z, Chen J" ],
+        [ :Key "Release Date" ;
+            :Value "2016-04-27" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC3798253 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3798253" ],
+        [ :Key "Screen Technology Type" ;
+            :Value "protein screen" ],
+        [ :Key "Publication Title" ;
+            :Value "Whole-genome screening identifies proteins localized to distinct nuclear bodies." ],
+        [ :Key "Sample Type" ;
+            :Value "cell" ],
+        [ :Key "Imaging Method" ;
+            :Value "fluorescence microscopy" ],
+        [ :Key "Study Type" ;
+            :Value "high content screen" ],
+        [ :Key "PubMed ID" ;
+            :Value "24127217 https://www.ncbi.nlm.nih.gov/pubmed/24127217" ],
+        [ :Key "Copyright" ;
+            :Value "Fong et al" ] .
+
+<https://idr.openmicroscopy.org/Plate/829> a :Plate ;
+    rdfs:label "11001" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/253> ;
+    :Columns 12 ;
+    :Rows 8 .
+
+<https://idr.openmicroscopy.org/Screen/253> a :Screen ;
+    rdfs:label "idr0006-fong-nuclearbodies/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/20516158>,
+        <https://idr.openmicroscopy.org/Plate/829> ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description """Publication Title
+Whole-genome screening identifies proteins localized to distinct nuclear bodies.
+
+Screen Description
+A whole-genome screening for proteins localized to distinct nuclear bodies using 15,483 ORFs in the Human ORFeome Library.  A total of 325 proteins were identified in various nuclear bodies, which include 148 nucleolar proteins, 38 proteins in PML bodies, 27 proteins in nuclear speckles, 24 proteins in paraspeckles, 17 proteins in Cajal bodies, 5 proteins in Sam68 nuclear bodies, 2 proteins in Polycomb bodies, and 64 proteins in uncharacterized nuclear subcompartments. An additional 48 proteins were identified that are targeted to the nuclear envelope.""" .
+
+

@@ -1,0 +1,31 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/16593431> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2051> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/20508117> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/6351> a :Plate ;
+    rdfs:label "experiment_01" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2051> ;
+    :Columns 12 ;
+    :ExternalIdentifier "20140424_HipSci + BJ 3000c/well_OC" ;
+    :Rows 8 ;
+    schema:description "96 Greiner uClear" .
+
+<https://idr.openmicroscopy.org/Screen/2051> a :Screen ;
+    rdfs:label "idr0037-vigilante-hipsci/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/16593431>,
+        <https://idr.openmicroscopy.org/Plate/6351> ;
+    schema:description """Publication Title
+Identifying Extrinsic versus Intrinsic Drivers of Variation in Cell Behavior in Human iPSC Lines from Healthy Donors.
+
+Screen Description
+Cellular phenotyping of 115 human induced pluripotent stem cell lines from 67 donors within the framework of the HipSci project. Cells are plated sparsely, 3000 per 96 well for 24 hours on wells coated with three diverse concentrations of Fibronectin. This screen is an extension of a previous screen and includes all data from idr0034.""" .
+
+

@@ -1,0 +1,59 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/20516154> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/597> ;
+    :Map [ :Key "Publication Title" ;
+            :Value "A genome-wide screen identifies conserved protein hubs required for cadherin-mediated cell-cell adhesion." ],
+        [ :Key "PubMed ID" ;
+            :Value "24446484 https://www.ncbi.nlm.nih.gov/pubmed/24446484" ],
+        [ :Key "Publication Authors" ;
+            :Value "Toret CP, D'Ambrosio MV, Vale RD, Simon MA, Nelson WJ" ],
+        [ :Key "Copyright" ;
+            :Value "Toret et al" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC3897182 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3897182" ],
+        [ :Key "Screen Technology Type" ;
+            :Value "RNAi screen" ],
+        [ :Key "Release Date" ;
+            :Value "2016-04-27" ],
+        [ :Key "Sample Type" ;
+            :Value "cell" ],
+        [ :Key "Study Type" ;
+            :Value "high content screen" ],
+        [ :Key "Imaging Method" ;
+            :Value "fluorescence microscopy" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0005-screenA-annotation.csv https://github.com/IDR/idr0005-toret-adhesion/blob/HEAD/screenA/idr0005-screenA-annotation.csv" ],
+        [ :Key "License" ;
+            :Value "CC BY-NC-SA 3.0 https://creativecommons.org/licenses/by-nc-sa/3.0/" ],
+        [ :Key "Screen Type" ;
+            :Value "primary screen" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1083/jcb.201306082 https://doi.org/10.1083/jcb.201306082" ],
+        [ :Key "Study Title" ;
+            :Value "A genome-wide screen identifies conserved protein hubs required for cadherin-mediated cell-cell adhesion" ] .
+
+<https://idr.openmicroscopy.org/Plate/2285> a :Plate ;
+    rdfs:label "Primary_001" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/597> ;
+    :Columns 12 ;
+    :Rows 8 .
+
+<https://idr.openmicroscopy.org/Screen/597> a :Screen ;
+    rdfs:label "idr0005-toret-adhesion/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/20516154>,
+        <https://idr.openmicroscopy.org/Plate/2285> ;
+    ns1:Organism "Drosophila melanogaster" ;
+    schema:description """Publication Title
+A genome-wide screen identifies conserved protein hubs required for cadherin-mediated cell-cell adhesion.
+
+Screen Description
+A genome-wide RNAi screen for loss of DE- cadherin-mediated, Ca2+-dependent cell-cell adhesion in DECAD-S2 cells . This initial screen yielded 1,201 RNAi's that produced defective cell-cell aggregation in DECAD-S2 cells.""" .
+
+

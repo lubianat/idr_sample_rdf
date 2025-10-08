@@ -1,0 +1,59 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/25041020> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2351> ;
+    :Map [ :Key "Publication Title" ;
+            :Value "A live-cell screen for altered Erk dynamics reveals principles of proliferative control" ],
+        [ :Key "PubMed ID" ;
+            :Value "32191874 https://www.ncbi.nlm.nih.gov/pubmed/32191874" ],
+        [ :Key "Publication Authors" ;
+            :Value "Goglia AG, Wilson MZ, Silbert J, Jena S, Devenport D, Toettcher JE" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Screen Type" ;
+            :Value "primary screen" ],
+        [ :Key "Release Date" ;
+            :Value "2020-04-27" ],
+        [ :Key "Sample Type" ;
+            :Value "cell" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1016/j.cels.2020.02.005 https://doi.org/10.1016/j.cels.2020.02.005" ],
+        [ :Key "Imaging Method" ;
+            :Value "spinning disk confocal microscopy" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0064-screenA-annotation.csv https://github.com/IDR/idr0064-goglia-erkdynamics/blob/HEAD/screenA/idr0064-screenA-annotation.csv" ],
+        [ :Key "Copyright" ;
+            :Value "Goglia et al" ],
+        [ :Key "Study Type" ;
+            :Value "high content screen" ],
+        [ :Key "Screen Technology Type" ;
+            :Value "compound screen" ] .
+
+<https://idr.openmicroscopy.org/Plate/7401> a :Plate ;
+    rdfs:label "1.1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2351> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 17 ;
+    :RowNamingConvention "letter" ;
+    :Rows 7 .
+
+<https://idr.openmicroscopy.org/Screen/2351> a :Screen ;
+    rdfs:label "idr0064-goglia-erkdynamics/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/25041020>,
+        <https://idr.openmicroscopy.org/Plate/7401> ;
+    ns1:Organism "Mus musculus" ;
+    schema:description """Publication Title
+A live-cell screen for altered Erk dynamics reveals principles of proliferative control
+
+Screen Description
+We screened a library of 429 kinase inhibitors in primary mouse keratinocytes, monitoring Erk activity over 5 h in more than 80,000 single live cells.""" .
+
+

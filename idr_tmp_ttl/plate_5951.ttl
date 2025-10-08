@@ -1,0 +1,55 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/Image/3126552> a :Image ;
+    rdfs:label "200972726[5176]_kinome_YAP_TAZ [200972726 Well N4 Field #1]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Well/1310301> ;
+    :AcquisitionDate 1411157841000 ;
+    omero:series 7980 .
+
+<https://idr.openmicroscopy.org/Plate/5951> a :Plate ;
+    rdfs:label "200972726[5176]_kinome_YAP_TAZ" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Well/1310301> ;
+    :Columns 24 ;
+    :Rows 16 .
+
+<https://idr.openmicroscopy.org/Well/1310301> a :Well ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/3126552> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/5951> ;
+    :Column 3 ;
+    :Row 13 ;
+    :WellSamples <https://idr.openmicroscopy.org/WellSample/2929451>,
+        <https://idr.openmicroscopy.org/WellSample/2929452>,
+        <https://idr.openmicroscopy.org/WellSample/2929453>,
+        <https://idr.openmicroscopy.org/WellSample/2929454>,
+        <https://idr.openmicroscopy.org/WellSample/2929455>,
+        <https://idr.openmicroscopy.org/WellSample/2929456>,
+        <https://idr.openmicroscopy.org/WellSample/2929457>,
+        <https://idr.openmicroscopy.org/WellSample/2929458>,
+        <https://idr.openmicroscopy.org/WellSample/2929459>,
+        <https://idr.openmicroscopy.org/WellSample/2929460>,
+        <https://idr.openmicroscopy.org/WellSample/2929461>,
+        <https://idr.openmicroscopy.org/WellSample/2929462>,
+        <https://idr.openmicroscopy.org/WellSample/2929463>,
+        <https://idr.openmicroscopy.org/WellSample/2929464>,
+        <https://idr.openmicroscopy.org/WellSample/2929465>,
+        <https://idr.openmicroscopy.org/WellSample/2929466>,
+        <https://idr.openmicroscopy.org/WellSample/2929467>,
+        <https://idr.openmicroscopy.org/WellSample/2929468>,
+        <https://idr.openmicroscopy.org/WellSample/2929469>,
+        <https://idr.openmicroscopy.org/WellSample/2929470>,
+        <https://idr.openmicroscopy.org/WellSample/2929471>,
+        <https://idr.openmicroscopy.org/WellSample/2929472>,
+        <https://idr.openmicroscopy.org/WellSample/2929473>,
+        <https://idr.openmicroscopy.org/WellSample/2929474>,
+        <https://idr.openmicroscopy.org/WellSample/2929475>,
+        <https://idr.openmicroscopy.org/WellSample/2929476>,
+        <https://idr.openmicroscopy.org/WellSample/2929477>,
+        <https://idr.openmicroscopy.org/WellSample/2929478>,
+        <https://idr.openmicroscopy.org/WellSample/2929479>,
+        <https://idr.openmicroscopy.org/WellSample/2929480> .
+
+

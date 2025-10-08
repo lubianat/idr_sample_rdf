@@ -1,0 +1,34 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/8368983> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1952> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/15280163> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/4403> a :Plate ;
+    rdfs:label "20585" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1952> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 24 ;
+    :RowNamingConvention "letter" ;
+    :Rows 16 .
+
+<https://idr.openmicroscopy.org/Screen/1952> a :Screen ;
+    rdfs:label "idr0036-gustafsdottir-cellpainting/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/8368983>,
+        <https://idr.openmicroscopy.org/Plate/4403> ;
+    schema:description """Publication Title
+Multiplex cytological profiling assay to measure diverse cellular states.
+
+Screen Description
+The images are of U2OS cells treated with each of 1600 known bioactive compounds and labeled with six labels that characterize seven organelles (the "Cell Painting" assay). This pilot experiment consists of 20 plates. Each plate has 384 wells and each well has 9 fields of view for a total of 69,120 fields of view. Each field was imaged in five channels (detection wavelengths), and each channel is stored as a separate, grayscale image file, so there are 345,600 image files in 16-bit TIFF format. The plates in this screen were originally included as part of idr0016/screenA but were moved to idr0036/screenA in August 2017 to make it clearer that they correspond to the Broad BioImaging Benchmark Collection dataset BBBC022 (https://www.broadinstitute.org/bbbc/BBBC022/).
+
+Version History
+The plates in this screen were originally included as part of idr0016/screenA but were moved to idr0036/screenA in August 2017 to make it clearer that they correspond to the Broad BioImaging Benchmark Collection BBBC022 (https://www.broadinstitute.org/bbbc/BBBC022/).""" .
+
+

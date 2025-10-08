@@ -1,0 +1,41 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/31393130> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2951> ;
+    :Map [ :Key "PubMed ID" ;
+            :Value "31968357 https://www.ncbi.nlm.nih.gov/pubmed/31968357" ],
+        [ :Key "Release Date" ;
+            :Value "2021-04-29" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000160 https://doi.org/10.17867/10000160" ],
+        [ :Key "Publication Authors" ;
+            :Value "Schormann W, Hariharan S, Andrews DW" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC7055006 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7055006" ],
+        [ :Key "Study Title" ;
+            :Value "A Reference Library for Characterizing Protein Subcellular Localizations by Image-Based Machine Learning" ],
+        [ :Key "Publication Title" ;
+            :Value "A reference library for assigning protein subcellular localizations by image-based machine learning" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1083/jcb.201904090 https://doi.org/10.1083/jcb.201904090" ],
+        [ :Key "Copyright" ;
+            :Value "Schormann et al" ] .
+
+<https://idr.openmicroscopy.org/Screen/2951> a :Screen ;
+    rdfs:label "idr0072-schormann-subcellref" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/31393130> ;
+    schema:description """Publication Title
+A reference library for assigning protein subcellular localizations by image-based machine learning
+
+Study Description
+Libraries composed of 789,011 and 523,319 optically validated reference confocal micrographs of 17 and 20 EGFP fusion proteins localized at key cell organelles as landmarks in murine and human cells were generated for assignment of subcellular localization in mammalian cells. For each image of individual cells, 160 morphology and statistical features were used to train a random forests classifier to automatically assign the localization of proteins and dyes in both cell types and to analyze the sequence requirements that specify subcellular localization of a model tail-anchor (TA) protein. Automated assignment of subcellular localizations for a library of TA proteins with randomly mutated C-terminal targeting sequences enabled the discovery of motifs responsible for targeting TA proteins to mitochondria, endoplasmic reticulum and the late secretory pathway. Analysis of directed mutants enabled refinement of subcellular localization motifs that characterize cellular sub-compartments.""" .
+
+

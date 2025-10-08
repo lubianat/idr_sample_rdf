@@ -1,0 +1,31 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/6624781> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/51> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/14209156> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/101> a :Plate ;
+    rdfs:label "DTT p1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/51> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 24 ;
+    :RowNamingConvention "letter" ;
+    :Rows 16 .
+
+<https://idr.openmicroscopy.org/Screen/51> a :Screen ;
+    rdfs:label "idr0003-breker-plasticity/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/6624781>,
+        <https://idr.openmicroscopy.org/Plate/101> ;
+    schema:description """Publication Title
+A novel single-cell screening platform reveals proteome plasticity during yeast stress responses.
+
+Screen Description
+Screen to characterize yeast stress responses at the protein level, focusing on two key properties: protein localization and abundance, at a single-cell resolution. It measures the levels of 5,330 yeast proteins and manually assign their localization using strains from a GFP fusion library.""" .
+
+

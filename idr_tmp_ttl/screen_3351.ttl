@@ -1,0 +1,29 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/38051365> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3351> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/48010420> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/10113> a :Plate ;
+    rdfs:label "2101001" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3351> ;
+    :Columns 4 ;
+    :Rows 4 .
+
+<https://idr.openmicroscopy.org/Screen/3351> a :Screen ;
+    rdfs:label "idr0119-gross-cellresponse/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/38051365>,
+        <https://idr.openmicroscopy.org/Plate/10113> ;
+    schema:description """Publication Title
+Analysis and modeling of cancer drug responses using cell cycle phase-specific rate effects
+
+Screen Description
+Time series phase and fluorescent microscopy of AU565, HCC1143, 21MT1 and MDAMB157 breast cancer cells response to single drugs and AU565 breast cancer cells response to drug combinations. Fluorescent reporters show nuclei and cell cycle state.""" .
+
+

@@ -1,0 +1,31 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/Image/96564> a :Image ;
+    rdfs:label "pro-smt3allR plate1 [Well M-21; Field #1]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Well/37353> ;
+    :AcquisitionDate 1289994682000 ;
+    omero:series 246 .
+
+<https://idr.openmicroscopy.org/Plate/313> a :Plate ;
+    rdfs:label "pro-smt3allR_plate1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Well/37353> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 23 ;
+    :ExternalIdentifier "10_11_17_C31t1" ;
+    :RowNamingConvention "letter" ;
+    :Rows 15 .
+
+<https://idr.openmicroscopy.org/Well/37353> a :Well ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/96564> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/313> ;
+    :Column 20 ;
+    :Row 12 ;
+    :WellSamples <https://idr.openmicroscopy.org/WellSample/88313>,
+        <https://idr.openmicroscopy.org/WellSample/88314>,
+        <https://idr.openmicroscopy.org/WellSample/88315> .
+
+

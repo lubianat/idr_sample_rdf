@@ -1,0 +1,294 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/Image/1816624> a :Image ;
+    rdfs:label "TARA_HCS1_H5_G100001472_G100001473--2013_09_28_19_45_25_chamber--U00--V01 [Well E14, Field 1]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Well/1003547> ;
+    omero:series 85 ;
+    schema:description "</SemanticTypeDefinitions>; <!-- No CustomAttributes added because \"<CustomAttributes>NONE</CustomAttributes>\" was set in LIF2OME.xml. --> ; </CustomAttributes>;" .
+
+<https://idr.openmicroscopy.org/MapAnnotation/8368834> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/4295> ;
+    :Map [ :Key "HTM_ACQUISITION_Sample_MosaicDim" ;
+            :Value "X18Y22" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads1_Intensity" ;
+            :Value "0.32" ],
+        [ :Key "EVENT_DATETIME_Start" ;
+            :Value "2010-05-17T04:10Z" ],
+        [ :Key "HTM_ACQUISITION_Plate_CommercialRef" ;
+            :Value "(Nunc, Lab-Tek-II- 8Well-Chambered-Coverglass,  155409)" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads7_Intensity" ;
+            :Value "100" ],
+        [ :Key "HTM_ACQUISITION_Sample_Channel4" ;
+            :Value "DNA-Hoechst blue" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads7_Color" ;
+            :Value "4 colors (blue,green,orange, dark red)" ],
+        [ :Key "SAMPLE_COMMENT_Sample_Status" ;
+            :Value "nan" ],
+        [ :Key "HTM_ACQUISITION_Sample_MosaicArea" ;
+            :Value "48.7061828125" ],
+        [ :Key "HTM_ACQUISITION_Date" ;
+            :Value "2013-09-28T19:45:25" ],
+        [ :Key "SAMPLE_PROTOCOL_LABEL_Level2" ;
+            :Value "ORGANISMS" ],
+        [ :Key "HTM_ACQUISITION_Sample_FramesperFOV" ;
+            :Value "100" ],
+        [ :Key "HTM_STATION_LABEL" ;
+            :Value "S052" ],
+        [ :Key "HTM_ACQUISITION_Comment_Sample" ;
+            :Value "Few objects, GPSS" ],
+        [ :Key "SAMPLE_PROTOCOL_Size-Fraction_Lower-Threshold_(µm)" ;
+            :Value "5" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads5_Diameter" ;
+            :Value "2700" ],
+        [ :Key "SAMPLE_DEPTH_Intented_Nominal" ;
+            :Value "S" ],
+        [ :Key "HTM_ACQUISITION_Sample_Channel5" ;
+            :Value "surface staining-ALEXA546 purple" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads4_Diameter" ;
+            :Value "5700" ],
+        [ :Key "HTM_ACQUISITION_Sample_MosaicFov" ;
+            :Value "396" ],
+        [ :Key "EVENT_LABEL_Complementary" ;
+            :Value "nan" ],
+        [ :Key "SAMPLE_OPERATOR_Name" ;
+            :Value "Dimier" ],
+        [ :Key "HTM_ACQUISITION_Run_Magnification" ;
+            :Value "40" ],
+        [ :Key "HTM_ACQUISITION_Sample_FrameTransform" ;
+            :Value "(rotation 90°LEFT, FLIP X)" ],
+        [ :Key "HTM_ACQUISITION_Sample_Channel1" ;
+            :Value "Membranes-DiOC6 green" ],
+        [ :Key "HTM_ACQUISITION_Comment_Run" ;
+            :Value "nan" ],
+        [ :Key "HTM_ACQUISITION_Sample_Channel3" ;
+            :Value "Transmitted Light gray" ],
+        [ :Key "SAMPLE_DEPTH_Intended_min_(m)" ;
+            :Value "3" ],
+        [ :Key "SAMPLE_PROTOCOL_LABEL_Level1" ;
+            :Value "PROT" ],
+        [ :Key "EVENT_DEVICE_LABEL" ;
+            :Value "PUMP,High Volume Peristaltic Pump" ],
+        [ :Key "EVENT_URI_Event_Logsheet" ;
+            :Value "http://store.pangaea.de/Projects/TARA-OCEANS/Logsheets_Event/TARA_20100517T0410Z_052_EVENT_PUMP.pdf" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads3_Diameter" ;
+            :Value "2700" ],
+        [ :Key "SAMPLE_LABEL_Complementary_Roscoff" ;
+            :Value "Roscoff:2558" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads8_CommercialRef" ;
+            :Value "(LifeScience, FocalCheck, F-7236, lot873774)" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads8_Intensity" ;
+            :Value "100" ],
+        [ :Key "HTM_ACQUISITION_Sample_Channel6" ;
+            :Value "none" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads6_WellCoordinates" ;
+            :Value "U00V02" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads5_Intensity" ;
+            :Value "4.1" ],
+        [ :Key "EVENT_LONGITUDE_Start" ;
+            :Value "53.9801" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads7_Diameter" ;
+            :Value "4000" ],
+        [ :Key "SAMPLE_PROTOCOL_Size-Fraction_Upper-Threshold_(µm)" ;
+            :Value "20" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads8_WellCoordinates" ;
+            :Value "U01V02" ],
+        [ :Key "SAMPLE_COMMENT_Storage_Temperature" ;
+            :Value "4" ],
+        [ :Key "EVENT_INVESTIGATOR" ;
+            :Value "(Dimier)" ],
+        [ :Key "SAMPLE_COMMENT_Sample_Quality" ;
+            :Value "nan" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads2_Intensity" ;
+            :Value "0.47" ],
+        [ :Key "HTM_ACQUISITION_Operator" ;
+            :Value "Sebastien Colin" ],
+        [ :Key "HTM_ACQUISITION_Run_Protocol" ;
+            :Value "BASIC" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads5_CommercialRef" ;
+            :Value "(LifeScience, InSpeck-deep-red, I-7225, lot1267301 )" ],
+        [ :Key "EVENT_LABEL" ;
+            :Value "TARA_20100517T0410Z_052_EVENT_PUMP" ],
+        [ :Key "HTM_ACQUISITION_Project_Label" ;
+            :Value "TARA_HCS1_H5" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads4_Color" ;
+            :Value "green" ],
+        [ :Key "HTM_ACQUISITION_Sample_FovWidth" ;
+            :Value "0.3875" ],
+        [ :Key "HTM_SAMPLE_PROTOCOL_Concentration_Factor" ;
+            :Value "n/a" ],
+        [ :Key "HTM_ACQUISITION_Run_Label" ;
+            :Value "TARA_HCS1_H5_G100001472_G100001473--2013_09_28_19_45_25" ],
+        [ :Key "EVENT_COMMENTS" ;
+            :Value "COMMENT_on_Logsheet=n/a,COMMENT_by_Engineer=n/a,COMMENT_by_Curator=n/a" ],
+        [ :Key "SAMPLE_LABEL_Replicates" ;
+            :Value "n/a" ],
+        [ :Key "Plate" ;
+            :Value "TARA_HCS1_H5_G100001472_G100001473--2013_09_28_19_45_25" ],
+        [ :Key "HTM_SAMPLE_LABEL_aggregated" ;
+            :Value "S052--D0--R27--G100001472" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads8_Diameter" ;
+            :Value "15400" ],
+        [ :Key "HTM_ACQUISITION_Sample_VolumeImaged" ;
+            :Value "56.4251422758" ],
+        [ :Key "SAMPLE_COMMENT_Sample_Identification" ;
+            :Value "nan" ],
+        [ :Key "HTM_ACQUISITION_Sample_ZSlices" ;
+            :Value "20" ],
+        [ :Key "HTM_EVENT_WATER_VOLUME_computed_m3" ;
+            :Value "n/a" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads3_Intensity" ;
+            :Value "1.41" ],
+        [ :Key "HTM_ACQUISITION_Comment_Mounting" ;
+            :Value "Acquistion started 2h00 after the mounting" ],
+        [ :Key "HTM_ACQUISITION_Sample_Channel2" ;
+            :Value "Chlorophyll red" ],
+        [ :Key "HTM_ACQUISITION_Sample_RunnningTime" ;
+            :Value "08:15:00" ],
+        [ :Key "EVENT_LATITUDE_End" ;
+            :Value "-17.2387" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads6_CommercialRef" ;
+            :Value "(LifeScience, InSpeck-green, I-14785, lot118968 )" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads2_CommercialRef" ;
+            :Value "(LifeScience, InSpeck-green, I-14785, lot118968 )" ],
+        [ :Key "SAMPLE_PROTOCOL_Concatenated" ;
+            :Value "PROT_HTM_W5-20" ],
+        [ :Key "Well" ;
+            :Value "U00V01" ],
+        [ :Key "SAMPLE_Material" ;
+            :Value "W" ],
+        [ :Key "HTM_SAMPLE_DEPTH_Intented_Nominal" ;
+            :Value "D0" ],
+        [ :Key "SAMPLE_PROTOCOL_LABEL_Abbreviation" ;
+            :Value "HTM" ],
+        [ :Key "HTM_ACQUISITION_Plate_WellWidth" ;
+            :Value "8.3" ],
+        [ :Key "HTM_ACQUISITION_Plate_WellDesign" ;
+            :Value "U02V03" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads6_Diameter" ;
+            :Value "5700" ],
+        [ :Key "HTM_ACQUISITION_Plate_WellHeight" ;
+            :Value "10.4" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads5_Color" ;
+            :Value "red" ],
+        [ :Key "SAMPLE_BARCODE_URI_Wetlab_Logsheet" ;
+            :Value "http://store.pangaea.de/Projects/TARA-OCEANS/Logsheets_Wetlab/TARA_20100517Z_052_WETLAB_PROT.pdf" ],
+        [ :Key "HTM_ACQUISITION_Run_Duration" ;
+            :Value "17:30:00" ],
+        [ :Key "HTM_ACQUISITION_Sample_MosaicOverlap" ;
+            :Value "10" ],
+        [ :Key "HTM_SAMPLE_TYPE" ;
+            :Value "R27" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads5_WellCoordinates" ;
+            :Value "U00V02" ],
+        [ :Key "SAMPLE_PROTOCOL_LABEL_Level3" ;
+            :Value "DIVERSITY" ],
+        [ :Key "SAMPLE_PROTOCOL_LABEL_Level5" ;
+            :Value "fluorescent staining" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads6_Intensity" ;
+            :Value "2.6" ],
+        [ :Key "EVENT_DATETIME_End" ;
+            :Value "2010-05-17T07:40Z" ],
+        [ :Key "HTM_ACQUISITION_Sample_Channels" ;
+            :Value "5" ],
+        [ :Key "HTM_ACQUISITION_Plate_WellArea" ;
+            :Value "86.32" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads1_Color" ;
+            :Value "red" ],
+        [ :Key "HTM_ACQUISITION_Run_System" ;
+            :Value "Leica_SP8" ],
+        [ :Key "SAMPLE_LABEL" ;
+            :Value "TARA_G100001472" ],
+        [ :Key "HTM_ACQUISITION_Sample_FramePIX" ;
+            :Value "X2048Y2048" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads7_WellCoordinates" ;
+            :Value "U01V02" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads7_CommercialRef" ;
+            :Value "(LifeScience, TetraSpeck, T-7283, lot1109825 )" ],
+        [ :Key "SAMPLE_DEPTH_Intented_Complementary" ;
+            :Value "nan" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads8_Color" ;
+            :Value "2 colors (orange ring, blue throughout)" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads2_WellCoordinates" ;
+            :Value "U00V00" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads1_WellCoordinates" ;
+            :Value "U00V00" ],
+        [ :Key "SAMPLE_PROTOCOL_LABEL_Level4" ;
+            :Value "MICROSCOPY" ],
+        [ :Key "HTM_ACQUISITION_Sample_VolumeNormalised" ;
+            :Value "n/a" ],
+        [ :Key "HTM_ACQUISITION_Mounting_End" ;
+            :Value "19:30:00" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads1_Diameter" ;
+            :Value "2700" ],
+        [ :Key "HTM_ACQUISITION_LABEL_aggregated" ;
+            :Value "S052--D0--R27--G100001472--A130928" ],
+        [ :Key "SAMPLE_DEPTH_Sampling_Container" ;
+            :Value "P" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads3_WellCoordinates" ;
+            :Value "U01V00" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads2_Diameter" ;
+            :Value "5700" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads3_CommercialRef" ;
+            :Value "(LifeScience, InSpeck-deep-red, I-7225, lot1267301 )" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads4_Intensity" ;
+            :Value "1.37" ],
+        [ :Key "HTM_ACQUISITION_Mounting_Protocol" ;
+            :Value "Protocol_TARA_HCS1_H5_V1" ],
+        [ :Key "SAMPLE_DEPTH_Intended_max_(m)" ;
+            :Value "0" ],
+        [ :Key "HTM_ACQUISITION_Run_VoxelSize" ;
+            :Value "X189Y189Z1000" ],
+        [ :Key "HTM_ACQUISITION_Sample_WellCoordinates" ;
+            :Value "U00V01" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads4_WellCoordinates" ;
+            :Value "U01V00" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads2_Color" ;
+            :Value "green" ],
+        [ :Key "EVENT_LATITUDE_Start" ;
+            :Value "-16.957" ],
+        [ :Key "SAMPLE_COMMENT_Storage_Fixative" ;
+            :Value "PFA 1% and glutaraldehyde 0,25%" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads6_Color" ;
+            :Value "green" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads3_Color" ;
+            :Value "red" ],
+        [ :Key "HTM_ACQUISITION_Sample_VolumeLoad" ;
+            :Value "2.4" ],
+        [ :Key "SAMPLE_BARCODE" ;
+            :Value "G100001472" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads1_CommercialRef" ;
+            :Value "(LifeScience, InSpeck-deep-red, I-7225, lot1267301 )" ],
+        [ :Key "SAMPLE_COMMENT_General" ;
+            :Value "nan" ],
+        [ :Key "STATION_LABEL" ;
+            :Value "TARA_052" ],
+        [ :Key "HTM_ACQUISITION_Run_Template" ;
+            :Value "TARA_HCS1_5-20_MATRIX4_template.xml" ],
+        [ :Key "HTM_ACQUISITION_CalibrationBeads4_CommercialRef" ;
+            :Value "(LifeScience, InSpeck-green, I-14785, lot118968 )" ],
+        [ :Key "EVENT_LONGITUDE_End" ;
+            :Value "53.9775" ] .
+
+<https://idr.openmicroscopy.org/Plate/4295> a :Plate ;
+    rdfs:label "TARA_HCS1_H5_G100001472_G100001473--2013_09_28_19_45_25_chamber--U00--V01" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/8368834>,
+        <https://idr.openmicroscopy.org/Well/1003547> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 18 ;
+    :RowNamingConvention "letter" ;
+    :Rows 22 .
+
+<https://idr.openmicroscopy.org/Well/1003547> a :Well ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/1816624> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/4295> ;
+    :Column 13 ;
+    :Row 4 ;
+    :WellSamples <https://idr.openmicroscopy.org/WellSample/1622423> .
+
+

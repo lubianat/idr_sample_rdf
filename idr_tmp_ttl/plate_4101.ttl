@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/Image/1674502> a :Image ;
+    rdfs:label "AKT1-/-_&_AKT2-/-_LOPAC_Plate_1_Replicate_1 [Well I-9, Field #1]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Well/966201> ;
+    :AcquisitionDate 1321581823000 ;
+    omero:series 800 .
+
+<https://idr.openmicroscopy.org/Plate/4101> a :Plate ;
+    rdfs:label "AKT1-/-_&_AKT2-/-_LOPAC_Plate_1_Replicate_1" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Well/966201> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 24 ;
+    :RowNamingConvention "letter" ;
+    :Rows 16 ;
+    :WellOriginX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 5e-01 ] ;
+    :WellOriginY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 5e-01 ] .
+
+<https://idr.openmicroscopy.org/Well/966201> a :Well ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/1674502> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/4101> ;
+    :Column 8 ;
+    :Row 8 ;
+    :WellSamples <https://idr.openmicroscopy.org/WellSample/1480301>,
+        <https://idr.openmicroscopy.org/WellSample/1480302>,
+        <https://idr.openmicroscopy.org/WellSample/1480303>,
+        <https://idr.openmicroscopy.org/WellSample/1480304> .
+
+

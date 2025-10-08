@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/35997648> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3303> ;
+    :Map [ :Key "Release Date" ;
+            :Value "2023-01-17" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.7554/eLife.82483 https://doi.org/10.7554/eLife.82483" ],
+        [ :Key "Publication Authors" ;
+            :Value "Ho B, Sanford EJ, Loll-Krippleber R, Torres NP, Smolka MB, Brown GW" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Publication Title" ;
+            :Value "Mec1-Independent Activation of the Rad53 Checkpoint Kinase Revealed by Quantitative Analysis of Protein Localization Dynamics" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC10259420 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10259420" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000186 https://doi.org/10.17867/10000186" ],
+        [ :Key "Copyright" ;
+            :Value "Ho et al" ],
+        [ :Key "PubMed ID" ;
+            :Value "37278514 https://www.ncbi.nlm.nih.gov/pubmed/37278514" ] .
+
+<https://idr.openmicroscopy.org/Screen/3303> a :Screen ;
+    rdfs:label "idr0145-ho-replicationstress" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/35997648> ;
+    schema:description """Publication Title
+Mec1-Independent Activation of the Rad53 Checkpoint Kinase Revealed by Quantitative Analysis of Protein Localization Dynamics
+
+Study Description
+The replication checkpoint is essential for accurate DNA replication and repair, and maintenance of genomic integrity when a cell is challenged with genotoxic stress. Several studies have defined the complement of proteins that change subcellular location in the budding yeast Saccharomyces cerevisiae following chemically-induced DNA replication stress using methyl methanesulfonate (MMS) or hydroxyurea (HU). How these protein movements are regulated remains largely unexplored. We find that the essential checkpoint kinases Mec1 and Rad53 are responsible for regulating the subcellular localization of 159 proteins during MMS-induced replication stress. Unexpectedly, Rad53 regulation of the localization of 52 proteins is independent of its known kinase activators, Mec1, and in some scenarios independent of Tel1, or mediator components, Rad9 and Mrc1. We demonstrate that Rad53 is phosphorylated and active following MMS exposure in cells lacking Mec1 and Tel1. This non-canonical mode of Rad53 activation depends partly on the retrograde signaling transcription factor Rtg3, which also facilitates proper DNA replication dynamics. We conclude that there are biologically important modes of Rad53 protein kinase activation that respond to replication stress and operate in parallel to Mec1 and Tel1.""" .
+
+

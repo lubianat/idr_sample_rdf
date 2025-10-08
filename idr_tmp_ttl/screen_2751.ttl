@@ -1,0 +1,46 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/31297655> a :MapAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/notebook" ;
+    :Map [ :Key "Study Notebook URL" ;
+            :Value "https://binder.bioimagearchive.org/v2/gh/IDR/idr0093-mueller-perturbation/master?urlpath=notebooks%2Fnotebooks%2Fidr0093_explore.ipynb%3FplateId%3D9351" ],
+        [ :Key "Study Notebook" ;
+            :Value "idr0093_explore.ipynb" ] .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/31297738> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/31297821> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/FileAnnotation/31156547> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2751> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/39782904> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/9351> a :Plate ;
+    rdfs:label "001" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2751> ;
+    :Columns 24 ;
+    :ExternalIdentifier "1038402001" ;
+    :Rows 16 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/31297655>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/31297738>,
+        <https://idr.openmicroscopy.org/AnnotationTBD/31297821> .
+
+<https://idr.openmicroscopy.org/Screen/2751> a :Screen ;
+    rdfs:label "idr0093-mueller-perturbation/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/31156547>,
+        <https://idr.openmicroscopy.org/Plate/9351> ;
+    schema:description """Publication Title
+High content genome-wide siRNA screen to investigate the coordination of cell size and RNA production
+
+Screen Description
+Genome-wide siRNA screen to investigate the coordination of cell size and RNA production.""" .
+
+

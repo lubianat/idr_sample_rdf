@@ -1,0 +1,63 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/20516179> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1202> ;
+    :Map [ :Key "External URL" ;
+            :Value "http://www.cellmorph.org" ],
+        [ :Key "Screen Type" ;
+            :Value "primary screen" ],
+        [ :Key "Publication Title" ;
+            :Value "Clustering phenotype populations by genome-wide RNAi and multiparametric imaging." ],
+        [ :Key "Release Date" ;
+            :Value "2016-12-16" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0012-screenA-annotation.csv https://github.com/IDR/idr0012-fuchs-cellmorph/blob/HEAD/screenA/idr0012-screenA-annotation.csv" ],
+        [ :Key "Study Type" ;
+            :Value "high content screen" ],
+        [ :Key "Imaging Method" ;
+            :Value "fluorescence microscopy" ],
+        [ :Key "Copyright" ;
+            :Value "Fuchs et al" ],
+        [ :Key "Publication Authors" ;
+            :Value "Fuchs F, Pau G, Kranz D, Sklyar O, Budjan C, Steinbrink S, Horn T, Pedal A, Huber W, Boutros M" ],
+        [ :Key "Study Title" ;
+            :Value "Clustering phenotype populations by genome-wide RNAi and multiparametric imaging" ],
+        [ :Key "PubMed ID" ;
+            :Value "20531400 https://www.ncbi.nlm.nih.gov/pubmed/20531400" ],
+        [ :Key "Sample Type" ;
+            :Value "cell" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1038/msb.2010.25 https://doi.org/10.1038/msb.2010.25" ],
+        [ :Key "Screen Technology Type" ;
+            :Value "RNAi screen" ],
+        [ :Key "License" ;
+            :Value "CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC2913390 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2913390" ] .
+
+<https://idr.openmicroscopy.org/Plate/4287> a :Plate ;
+    rdfs:label "HT01" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1202> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 24 ;
+    :RowNamingConvention "letter" ;
+    :Rows 16 .
+
+<https://idr.openmicroscopy.org/Screen/1202> a :Screen ;
+    rdfs:label "idr0012-fuchs-cellmorph/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/20516179>,
+        <https://idr.openmicroscopy.org/Plate/4287> ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description """Publication Title
+Clustering phenotype populations by genome-wide RNAi and multiparametric imaging.
+
+Screen Description
+To cluster genes and predict function on a genome-wide scale, we measured the effects of 22 839 siRNA-mediated knockdowns on HeLa cells. Each siRNA effect was summarized by a phenotypic profile.""" .
+
+

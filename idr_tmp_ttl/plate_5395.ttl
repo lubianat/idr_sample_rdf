@@ -1,0 +1,30 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/Image/2850325> a :Image ;
+    rdfs:label "Plate10-Blue-A [Well A5, Field 1]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Well/1227765> ;
+    :AcquisitionDate 1365710930000 ;
+    omero:series 4 ;
+    schema:description "" .
+
+<https://idr.openmicroscopy.org/Plate/5395> a :Plate ;
+    rdfs:label "Plate10-Blue-A" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Well/1227765> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 8 ;
+    :RowNamingConvention "letter" ;
+    :Rows 6 .
+
+<https://idr.openmicroscopy.org/Well/1227765> a :Well ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/2850325> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/5395> ;
+    :Column 4 ;
+    :Row 0 ;
+    :WellSamples <https://idr.openmicroscopy.org/WellSample/2654323> .
+
+

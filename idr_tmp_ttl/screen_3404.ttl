@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/38076270> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3404> ;
+    :Map [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "PubMed ID" ;
+            :Value "36039640 https://www.ncbi.nlm.nih.gov/pubmed/36039640" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC9427113 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427113" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000190 https://doi.org/10.17867/10000190" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Copyright" ;
+            :Value "Lawson et al" ],
+        [ :Key "Release Date" ;
+            :Value "2023-08-17" ],
+        [ :Key "Publication Authors" ;
+            :Value "Lawson CD, Peel S, Jayo A, Corrigan A, Iyer P, Baxter Dalrymple M, Marsh RJ, Cox S, Van Audenhove I, Gettemans J, Parsons M" ],
+        [ :Key "Publication Title" ;
+            :Value "Nuclear fascin regulates cancer cell survival" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.7554/eLife.79283 https://doi.org/10.7554/eLife.79283" ] .
+
+<https://idr.openmicroscopy.org/Screen/3404> a :Screen ;
+    rdfs:label "idr0139-lawson-fascin" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/38076270> ;
+    schema:description """Publication Title
+Nuclear fascin regulates cancer cell survival
+
+Study Description
+Fascin is an important regulator of F-actin bundling leading to enhanced filopodia assembly. Fascin is also overexpressed in most solid tumours where it supports invasion through control of F-actin structures at the periphery and nuclear envelope. Recently fascin has been identified in the nucleus of a broad range of cell types but the contributions of nuclear fascin to cancer cell behaviour remain unknown. Here we demonstrate that fascin bundles F-actin within the nucleus to support chromatin organisation and efficient DNA damage response. Fascin associates directly with phosphorylated Histone H3 leading to regulated levels of nuclear fascin to support these phenotypes. Forcing nuclear fascin accumulation through the expression of nuclear-targeted fascin-specific nanobodies or inhibition of Histone H3 kinases results in enhanced and sustained nuclear F-actin bundling leading to reduced invasion, viability and nuclear fascin-specific/driven apoptosis. These findings represent an additional important route through which fascin can support tumorigenesis and provide insight into potential pathways for targeted fascin-dependent cancer cell killing.""" .
+
+

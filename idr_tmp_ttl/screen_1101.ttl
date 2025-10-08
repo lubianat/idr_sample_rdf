@@ -1,0 +1,31 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/5727894> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1101> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/14209151> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/3451> a :Plate ;
+    rdfs:label "LT0001_02" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1101> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 24 ;
+    :RowNamingConvention "letter" ;
+    :Rows 16 .
+
+<https://idr.openmicroscopy.org/Screen/1101> a :Screen ;
+    rdfs:label "idr0013-neumann-mitocheck/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/5727894>,
+        <https://idr.openmicroscopy.org/Plate/3451> ;
+    schema:description """Publication Title
+Phenotypic profiling of the human genome by time-lapse microscopy reveals cell division genes.
+
+Screen Description
+A genome-wide phenotypic profiling of each of the ~21,000 human protein-coding genes by two-day live imaging of fluorescently labelled chromosomes.""" .
+
+

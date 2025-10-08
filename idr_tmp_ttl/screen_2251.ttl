@@ -1,0 +1,67 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/22762918> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2251> ;
+    :Map [ :Key "Study Type" ;
+            :Value "high content screen" ],
+        [ :Key "Release Date" ;
+            :Value "2019-11-05" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0069-screenA-annotation.csv.gz https://github.com/IDR/idr0069-caldera-perturbome/blob/HEAD/screenA/idr0069-screenA-annotation.csv.gz" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC6853941 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6853941" ],
+        [ :Key "External URL" ;
+            :Value "https://tinyurl.com/y22ep2em" ],
+        [ :Key "Screen Technology Type" ;
+            :Value "compound screen" ],
+        [ :Key "Publication Title" ;
+            :Value "Mapping the perturbome network of cellular perturbations" ],
+        [ :Key "Screen Type" ;
+            :Value "primary screen" ],
+        [ :Key "Sample Type" ;
+            :Value "cell" ],
+        [ :Key "External URL" ;
+            :Value "https://github.com/mcaldera/Perturbome" ],
+        [ :Key "License" ;
+            :Value "CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/" ],
+        [ :Key "PubMed ID" ;
+            :Value "31723137 https://www.ncbi.nlm.nih.gov/pubmed/31723137" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000129 https://doi.org/10.17867/10000129" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1038/s41467-019-13058-9 https://doi.org/10.1038/s41467-019-13058-9" ],
+        [ :Key "Publication Authors" ;
+            :Value "Caldera M, Müller F, Kaltenbrunner I, Licciardello MP, Lardeau C, Kubicek S, Menche J" ],
+        [ :Key "Imaging Method" ;
+            :Value "fluorescence microscopy" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Copyright" ;
+            :Value "Caldera et al." ] .
+
+<https://idr.openmicroscopy.org/Plate/7201> a :Plate ;
+    rdfs:label "1315001" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2251> ;
+    :Columns 24 ;
+    :ExternalIdentifier "1315001" ;
+    :Rows 16 ;
+    schema:description "384 Corning Flat Bottom plateworks" .
+
+<https://idr.openmicroscopy.org/Screen/2251> a :Screen ;
+    rdfs:label "idr0069-caldera-perturbome/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/22762918>,
+        <https://idr.openmicroscopy.org/Plate/7201> ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description """Publication Title
+Mapping the perturbome network of cellular perturbations
+
+Screen Description
+We used high-content screening and image analysis to measure the effect of 267 well described drugs as well as all possible 35,511 pairwise combinations. We applied a novel mathematical framework that uses the complex high-dimensional morphological space of drug induced phenotypes, to detect 1832 interactions between two drug perturbations. In contrast to previous methodologies our novel framework not only detects the type of interaction (e.g. positive/negative) but also its directionality. Subsequent analysis of the chemical and biological features of the drug compounds reveals distinct molecular fingerprints for each interaction type.""" .
+
+

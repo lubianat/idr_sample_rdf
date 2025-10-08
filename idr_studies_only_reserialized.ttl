@@ -2,8 +2,314 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+<https://idr.openmicroscopy.org/study/idr.ope> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr/ana> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0001> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0002> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0003> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0004> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Bringing Rad52 foci into focus.",
+        "Genome-wide analysis of Rad52 foci reveals diverse mechanisms impacting recombination." ;
+    ns1:AnnotationFile "idr0004-screenA-annotation.csv https://github.com/IDR/idr-metadata/blob/HEAD/idr0004-thorpe-rad52/screenA/idr0004-screenA-annotation.csv" ;
+    ns1:Copyright "Thorpe et al" ;
+    ns1:ImagingMethod "fluorescence microscopy" ;
+    ns1:License "CC BY-NC-SA 3.0 https://creativecommons.org/licenses/by-nc-sa/3.0/" ;
+    ns1:Organism "Saccharomyces cerevisiae" ;
+    ns1:PMCID "PMC2134942",
+        "PMC3171117" ;
+    ns1:PubMedID "18085829",
+        "21893595" ;
+    ns1:PublicationAuthors "Alvaro D, Lisby M, Rothstein R",
+        "Thorpe PH, Alvaro D, Lisby M, Rothstein R" ;
+    ns1:PublicationDOI "10.1083/jcb.201108095 https://doi.org/10.1083/jcb.201108095",
+        "10.1371/journal.pgen.0030228 https://doi.org/10.1371/journal.pgen.0030228" ;
+    ns1:PublicationTitle "Bringing Rad52 foci into focus.",
+        "Genome-wide analysis of Rad52 foci reveals diverse mechanisms impacting recombination." ;
+    ns1:ReleaseDate "2016-04-27"^^xsd:date ;
+    ns1:SampleType "cell" ;
+    ns1:ScreenTechnologyType "gene deletion screen" ;
+    ns1:ScreenType "primary screen" ;
+    ns1:StudyType "high content screen" .
+
+<https://idr.openmicroscopy.org/study/idr0005> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "A genome-wide screen identifies conserved protein hubs required for cadherin-mediated cell-cell adhesion." ;
+    ns1:AnnotationFile "idr0005-screenA-annotation.csv https://github.com/IDR/idr0005-toret-adhesion/blob/HEAD/screenA/idr0005-screenA-annotation.csv" ;
+    ns1:Copyright "Toret et al" ;
+    ns1:ImagingMethod "fluorescence microscopy" ;
+    ns1:License "CC BY-NC-SA 3.0 https://creativecommons.org/licenses/by-nc-sa/3.0/" ;
+    ns1:Organism "Drosophila melanogaster" ;
+    ns1:PMCID "PMC3897182" ;
+    ns1:PubMedID "24446484" ;
+    ns1:PublicationAuthors "Toret CP, D'Ambrosio MV, Vale RD, Simon MA, Nelson WJ" ;
+    ns1:PublicationDOI "10.1083/jcb.201306082 https://doi.org/10.1083/jcb.201306082" ;
+    ns1:PublicationTitle "A genome-wide screen identifies conserved protein hubs required for cadherin-mediated cell-cell adhesion." ;
+    ns1:ReleaseDate "2016-04-27"^^xsd:date ;
+    ns1:SampleType "cell" ;
+    ns1:ScreenTechnologyType "RNAi screen" ;
+    ns1:ScreenType "primary screen" ;
+    ns1:StudyTitle "A genome-wide screen identifies conserved protein hubs required for cadherin-mediated cell-cell adhesion" ;
+    ns1:StudyType "high content screen" .
+
+<https://idr.openmicroscopy.org/study/idr0006> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Whole-genome screening identifies proteins localized to distinct nuclear bodies." ;
+    ns1:AnnotationFile "idr0006-screenA-annotation.csv https://github.com/IDR/idr0006-fong-nuclearbodies/blob/HEAD/screenA/idr0006-screenA-annotation.csv" ;
+    ns1:Copyright "Fong et al" ;
+    ns1:ImagingMethod "fluorescence microscopy" ;
+    ns1:License "CC BY-NC-SA 3.0 https://creativecommons.org/licenses/by-nc-sa/3.0/" ;
+    ns1:Organism "Homo sapiens" ;
+    ns1:PMCID "PMC3798253" ;
+    ns1:PubMedID "24127217" ;
+    ns1:PublicationAuthors "Fong KW, Li Y, Wang W, Ma W, Li K, Qi RZ, Liu D, Songyang Z, Chen J" ;
+    ns1:PublicationDOI "10.1083/jcb.201303145 https://doi.org/10.1083/jcb.201303145" ;
+    ns1:PublicationTitle "Whole-genome screening identifies proteins localized to distinct nuclear bodies." ;
+    ns1:ReleaseDate "2016-04-27"^^xsd:date ;
+    ns1:SampleType "cell" ;
+    ns1:ScreenTechnologyType "protein screen" ;
+    ns1:ScreenType "primary screen" ;
+    ns1:StudyTitle "Whole-genome screening identifies proteins localized to distinct nuclear bodies" ;
+    ns1:StudyType "high content screen" .
+
+<https://idr.openmicroscopy.org/study/idr0007> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0008> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Comparative RNAi screening identifies a conserved core metazoan actinome by phenotype." ;
+    ns1:AnnotationFile "idr0008-screenA-annotation.csv https://github.com/IDR/idr0008-rohn-actinome/blob/HEAD/screenA/idr0008-screenA-annotation.csv" ;
+    ns1:Copyright "Rohn et al" ;
+    ns1:ImagingMethod "fluorescence microscopy" ;
+    ns1:License "CC BY-NC-SA 3.0 https://creativecommons.org/licenses/by-nc-sa/3.0/" ;
+    ns1:Organism "Drosophila melanogaster" ;
+    ns1:PMCID "PMC3171124" ;
+    ns1:PubMedID "21893601" ;
+    ns1:PublicationAuthors "Rohn JL, Sims D, Liu T, Fedorova M, Schöck F, Dopie J, Vartiainen MK, Kiger AA, Perrimon N, Baum B" ;
+    ns1:PublicationDOI "10.1083/jcb.201103168 https://doi.org/10.1083/jcb.201103168" ;
+    ns1:PublicationTitle "Comparative RNAi screening identifies a conserved core metazoan actinome by phenotype." ;
+    ns1:ReleaseDate "2016-04-27"^^xsd:date ;
+    ns1:SampleType "cell" ;
+    ns1:ScreenTechnologyType "RNAi screen" ;
+    ns1:ScreenType "primary screen" ;
+    ns1:StudyTitle "Comparative RNAi screening identifies a conserved core metazoan actinome by phenotype" ;
+    ns1:StudyType "high content screen" .
+
+<https://idr.openmicroscopy.org/study/idr0009> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0010> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0011> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0012> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Clustering phenotype populations by genome-wide RNAi and multiparametric imaging." ;
+    ns1:AnnotationFile "idr0012-screenA-annotation.csv https://github.com/IDR/idr0012-fuchs-cellmorph/blob/HEAD/screenA/idr0012-screenA-annotation.csv" ;
+    ns1:Copyright "Fuchs et al" ;
+    ns1:ExternalURL "http://www.cellmorph.org" ;
+    ns1:ImagingMethod "fluorescence microscopy" ;
+    ns1:License "CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/" ;
+    ns1:Organism "Homo sapiens" ;
+    ns1:PMCID "PMC2913390" ;
+    ns1:PubMedID "20531400" ;
+    ns1:PublicationAuthors "Fuchs F, Pau G, Kranz D, Sklyar O, Budjan C, Steinbrink S, Horn T, Pedal A, Huber W, Boutros M" ;
+    ns1:PublicationDOI "10.1038/msb.2010.25 https://doi.org/10.1038/msb.2010.25" ;
+    ns1:PublicationTitle "Clustering phenotype populations by genome-wide RNAi and multiparametric imaging." ;
+    ns1:ReleaseDate "2016-12-16"^^xsd:date ;
+    ns1:SampleType "cell" ;
+    ns1:ScreenTechnologyType "RNAi screen" ;
+    ns1:ScreenType "primary screen" ;
+    ns1:StudyTitle "Clustering phenotype populations by genome-wide RNAi and multiparametric imaging" ;
+    ns1:StudyType "high content screen" .
+
+<https://idr.openmicroscopy.org/study/idr0013> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0015> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Quantitative 3D-imaging for cell biology and ecology of environmental microbial eukaryotes." ;
+    ns1:Copyright "Colin et al" ;
+    ns1:DataDOI "10.17867/10000108 https://doi.org/10.17867/10000108" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:EVENT_COMMENTS "COMMENT_on_Logsheet=n/a,COMMENT_by_Engineer=n/a,COMMENT_by_Curator=n/a" ;
+    ns1:EVENT_DATETIME_End "2010-05-17T07:40Z" ;
+    ns1:EVENT_DATETIME_Start "2010-05-17T04:10Z" ;
+    ns1:EVENT_DEVICE_LABEL "PUMP,High Volume Peristaltic Pump" ;
+    ns1:EVENT_INVESTIGATOR "(Dimier)" ;
+    ns1:EVENT_LABEL "TARA_20100517T0410Z_052_EVENT_PUMP" ;
+    ns1:EVENT_LABEL_Complementary "nan" ;
+    ns1:EVENT_LATITUDE_End "-17.2387" ;
+    ns1:EVENT_LATITUDE_Start "-16.957" ;
+    ns1:EVENT_LONGITUDE_End "53.9775" ;
+    ns1:EVENT_LONGITUDE_Start "53.9801" ;
+    ns1:EVENT_URI_Event_Logsheet "http://store.pangaea.de/Projects/TARA-OCEANS/Logsheets_Event/TARA_20100517T0410Z_052_EVENT_PUMP.pdf" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads1_Color "red" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads1_CommercialRef "(LifeScience, InSpeck-deep-red, I-7225, lot1267301 )" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads1_Diameter "2700" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads1_Intensity "0.32" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads1_WellCoordinates "U00V00" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads2_Color "green" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads2_CommercialRef "(LifeScience, InSpeck-green, I-14785, lot118968 )" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads2_Diameter "5700" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads2_Intensity "0.47" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads2_WellCoordinates "U00V00" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads3_Color "red" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads3_CommercialRef "(LifeScience, InSpeck-deep-red, I-7225, lot1267301 )" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads3_Diameter "2700" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads3_Intensity "1.41" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads3_WellCoordinates "U01V00" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads4_Color "green" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads4_CommercialRef "(LifeScience, InSpeck-green, I-14785, lot118968 )" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads4_Diameter "5700" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads4_Intensity "1.37" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads4_WellCoordinates "U01V00" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads5_Color "red" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads5_CommercialRef "(LifeScience, InSpeck-deep-red, I-7225, lot1267301 )" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads5_Diameter "2700" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads5_Intensity "4.1" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads5_WellCoordinates "U00V02" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads6_Color "green" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads6_CommercialRef "(LifeScience, InSpeck-green, I-14785, lot118968 )" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads6_Diameter "5700" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads6_Intensity "2.6" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads6_WellCoordinates "U00V02" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads7_Color "4 colors (blue,green,orange, dark red)" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads7_CommercialRef "(LifeScience, TetraSpeck, T-7283, lot1109825 )" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads7_Diameter "4000" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads7_Intensity "100" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads7_WellCoordinates "U01V02" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads8_Color "2 colors (orange ring, blue throughout)" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads8_CommercialRef "(LifeScience, FocalCheck, F-7236, lot873774)" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads8_Diameter "15400" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads8_Intensity "100" ;
+    ns1:HTM_ACQUISITION_CalibrationBeads8_WellCoordinates "U01V02" ;
+    ns1:HTM_ACQUISITION_Comment_Mounting "Acquistion started 2h00 after the mounting" ;
+    ns1:HTM_ACQUISITION_Comment_Run "nan" ;
+    ns1:HTM_ACQUISITION_Comment_Sample "Few objects, GPSS" ;
+    ns1:HTM_ACQUISITION_Date "2013-09-28T19:45:25" ;
+    ns1:HTM_ACQUISITION_LABEL_aggregated "S052--D0--R27--G100001472--A130928" ;
+    ns1:HTM_ACQUISITION_Mounting_End "19:30:00" ;
+    ns1:HTM_ACQUISITION_Mounting_Protocol "Protocol_TARA_HCS1_H5_V1" ;
+    ns1:HTM_ACQUISITION_Operator "Sebastien Colin" ;
+    ns1:HTM_ACQUISITION_Plate_CommercialRef "(Nunc, Lab-Tek-II- 8Well-Chambered-Coverglass,  155409)" ;
+    ns1:HTM_ACQUISITION_Plate_WellArea "86.32" ;
+    ns1:HTM_ACQUISITION_Plate_WellDesign "U02V03" ;
+    ns1:HTM_ACQUISITION_Plate_WellHeight "10.4" ;
+    ns1:HTM_ACQUISITION_Plate_WellWidth "8.3" ;
+    ns1:HTM_ACQUISITION_Project_Label "TARA_HCS1_H5" ;
+    ns1:HTM_ACQUISITION_Run_Duration "17:30:00" ;
+    ns1:HTM_ACQUISITION_Run_Label "TARA_HCS1_H5_G100001472_G100001473--2013_09_28_19_45_25" ;
+    ns1:HTM_ACQUISITION_Run_Magnification "40" ;
+    ns1:HTM_ACQUISITION_Run_Protocol "BASIC" ;
+    ns1:HTM_ACQUISITION_Run_System "Leica_SP8" ;
+    ns1:HTM_ACQUISITION_Run_Template "TARA_HCS1_5-20_MATRIX4_template.xml" ;
+    ns1:HTM_ACQUISITION_Run_VoxelSize "X189Y189Z1000" ;
+    ns1:HTM_ACQUISITION_Sample_Channel1 "Membranes-DiOC6 green" ;
+    ns1:HTM_ACQUISITION_Sample_Channel2 "Chlorophyll red" ;
+    ns1:HTM_ACQUISITION_Sample_Channel3 "Transmitted Light gray" ;
+    ns1:HTM_ACQUISITION_Sample_Channel4 "DNA-Hoechst blue" ;
+    ns1:HTM_ACQUISITION_Sample_Channel5 "surface staining-ALEXA546 purple" ;
+    ns1:HTM_ACQUISITION_Sample_Channel6 "none" ;
+    ns1:HTM_ACQUISITION_Sample_Channels "5" ;
+    ns1:HTM_ACQUISITION_Sample_FovWidth "0.3875" ;
+    ns1:HTM_ACQUISITION_Sample_FramePIX "X2048Y2048" ;
+    ns1:HTM_ACQUISITION_Sample_FrameTransform "(rotation 90°LEFT, FLIP X)" ;
+    ns1:HTM_ACQUISITION_Sample_FramesperFOV "100" ;
+    ns1:HTM_ACQUISITION_Sample_MosaicArea "48.7061828125" ;
+    ns1:HTM_ACQUISITION_Sample_MosaicDim "X18Y22" ;
+    ns1:HTM_ACQUISITION_Sample_MosaicFov "396" ;
+    ns1:HTM_ACQUISITION_Sample_MosaicOverlap "10" ;
+    ns1:HTM_ACQUISITION_Sample_RunnningTime "08:15:00" ;
+    ns1:HTM_ACQUISITION_Sample_VolumeImaged "56.4251422758" ;
+    ns1:HTM_ACQUISITION_Sample_VolumeLoad "2.4" ;
+    ns1:HTM_ACQUISITION_Sample_VolumeNormalised "n/a" ;
+    ns1:HTM_ACQUISITION_Sample_WellCoordinates "U00V01" ;
+    ns1:HTM_ACQUISITION_Sample_ZSlices "20" ;
+    ns1:HTM_EVENT_WATER_VOLUME_computed_m3 "n/a" ;
+    ns1:HTM_SAMPLE_DEPTH_Intented_Nominal "D0" ;
+    ns1:HTM_SAMPLE_LABEL_aggregated "S052--D0--R27--G100001472" ;
+    ns1:HTM_SAMPLE_PROTOCOL_Concentration_Factor "n/a" ;
+    ns1:HTM_SAMPLE_TYPE "R27" ;
+    ns1:HTM_STATION_LABEL "S052" ;
+    ns1:ImagingMethod "confocal microscopy" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:Organism "mixed sample" ;
+    ns1:PMCID "PMC5663481" ;
+    ns1:Plate "TARA_HCS1_H5_G100001472_G100001473--2013_09_28_19_45_25" ;
+    ns1:PubMedID "29087936" ;
+    ns1:PublicationAuthors "Colin S, Coelho LP, Sunagawa S, Bowler C, Karsenti E, Bork P, Pepperkok R, de Vargas C" ;
+    ns1:PublicationDOI "10.7554/eLife.26066 https://doi.org/10.7554/eLife.26066" ;
+    ns1:PublicationTitle "Quantitative 3D-imaging for cell biology and ecology of environmental microbial eukaryotes." ;
+    ns1:ReleaseDate "2016-04-27"^^xsd:date ;
+    ns1:SAMPLE_BARCODE "G100001472" ;
+    ns1:SAMPLE_BARCODE_URI_Wetlab_Logsheet "http://store.pangaea.de/Projects/TARA-OCEANS/Logsheets_Wetlab/TARA_20100517Z_052_WETLAB_PROT.pdf" ;
+    ns1:SAMPLE_COMMENT_General "nan" ;
+    ns1:SAMPLE_COMMENT_Sample_Identification "nan" ;
+    ns1:SAMPLE_COMMENT_Sample_Quality "nan" ;
+    ns1:SAMPLE_COMMENT_Sample_Status "nan" ;
+    ns1:SAMPLE_COMMENT_Storage_Fixative "PFA 1% and glutaraldehyde 0,25%" ;
+    ns1:SAMPLE_COMMENT_Storage_Temperature "4" ;
+    ns1:SAMPLE_DEPTH_Intended_max_\(m\) "0" ;
+    ns1:SAMPLE_DEPTH_Intended_min_\(m\) "3" ;
+    ns1:SAMPLE_DEPTH_Intented_Complementary "nan" ;
+    ns1:SAMPLE_DEPTH_Intented_Nominal "S" ;
+    ns1:SAMPLE_DEPTH_Sampling_Container "P" ;
+    ns1:SAMPLE_LABEL "TARA_G100001472" ;
+    ns1:SAMPLE_LABEL_Complementary_Roscoff "Roscoff:2558" ;
+    ns1:SAMPLE_LABEL_Replicates "n/a" ;
+    ns1:SAMPLE_Material "W" ;
+    ns1:SAMPLE_OPERATOR_Name "Dimier" ;
+    ns1:SAMPLE_PROTOCOL_Concatenated "PROT_HTM_W5-20" ;
+    ns1:SAMPLE_PROTOCOL_LABEL_Abbreviation "HTM" ;
+    ns1:SAMPLE_PROTOCOL_LABEL_Level1 "PROT" ;
+    ns1:SAMPLE_PROTOCOL_LABEL_Level2 "ORGANISMS" ;
+    ns1:SAMPLE_PROTOCOL_LABEL_Level3 "DIVERSITY" ;
+    ns1:SAMPLE_PROTOCOL_LABEL_Level4 "MICROSCOPY" ;
+    ns1:SAMPLE_PROTOCOL_LABEL_Level5 "fluorescent staining" ;
+    ns1:SAMPLE_PROTOCOL_Size-Fraction_Lower-Threshold_\(µm\) "5" ;
+    ns1:SAMPLE_PROTOCOL_Size-Fraction_Upper-Threshold_\(µm\) "20" ;
+    ns1:STATION_LABEL "TARA_052" ;
+    ns1:SampleType "cell" ;
+    ns1:ScreenTechnologyType "geographic screen" ;
+    ns1:ScreenType "" ;
+    ns1:StudyTitle "Quantitative 3D-imaging for cell biology and ecology of environmental microbial eukaryotes" ;
+    ns1:StudyType "high content screen" ;
+    ns1:Well "U00V01" .
+
+<https://idr.openmicroscopy.org/study/idr0016> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "A dataset of images and morphological profiles of 30 000 small-molecule treatments using the Cell Painting assay.",
+        "Toward performance-diverse small-molecule libraries for cell-based phenotypic screening using multiplexed high-dimensional profiling." ;
+    ns1:AnnotationFile "idr0016-screenA-annotation.csv https://github.com/IDR/idr0016-wawer-bioactivecompoundprofiling/blob/HEAD/screenA/idr0016-screenA-annotation.csv" ;
+    ns1:Copyright "Wawer et al" ;
+    ns1:ExternalURL "http://gigadb.org/dataset/100200",
+        "http://www.cellimagelibrary.org/pages/project_20269",
+        "https://bbbc.broadinstitute.org/BBBC036/",
+        "https://bbbc.broadinstitute.org/BBBC047/" ;
+    ns1:ImagingMethod "fluorescence microscopy" ;
+    ns1:License "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/" ;
+    ns1:Organism "Homo sapiens" ;
+    ns1:PMCID "PMC4121832",
+        "PMC5721342" ;
+    ns1:PubMedID "25024206",
+        "28327978" ;
+    ns1:PublicationAuthors "Bray MA, Gustafsdottir SM, Rohban MH, Singh S, Ljosa V, Sokolnicki KL, Bittker JA, Bodycombe NE, Dancík V, Hasaka TP, Hon CS, Kemp MM, Li K, Walpita D, Wawer MJ, Golub TR, Schreiber SL, Clemons PA, Shamji AF, Carpenter AE",
+        "Wawer MJ, Li K, Gustafsdottir SM, Ljosa V, Bodycombe NE, Marton MA, Sokolnicki KL, Bray MA, Kemp MM, Winchester E, Taylor B, Grant GB, Hon CS, Duvall JR, Wilson JA, Bittker JA, Dančík V, Narayan R, Subramanian A, Winckler W, Golub TR, Carpenter AE, Shamji AF, Schreiber SL, Clemons PA" ;
+    ns1:PublicationDOI "10.1073/pnas.1410933111 https://doi.org/10.1073/pnas.1410933111",
+        "10.1093/gigascience/giw014 https://doi.org/10.1093/gigascience/giw014" ;
+    ns1:PublicationTitle "A dataset of images and morphological profiles of 30 000 small-molecule treatments using the Cell Painting assay.",
+        "Toward performance-diverse small-molecule libraries for cell-based phenotypic screening using multiplexed high-dimensional profiling." ;
+    ns1:ReleaseDate "2016-12-16"^^xsd:date ;
+    ns1:SampleType "cell" ;
+    ns1:ScreenTechnologyType "compound screen" ;
+    ns1:ScreenType "primary screen" ;
+    ns1:StudyTitle "Human U2OS cells - compound cell-painting experiment" ;
+    ns1:StudyType "high content screen" .
+
+<https://idr.openmicroscopy.org/study/idr0017> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
 <https://idr.openmicroscopy.org/study/idr0018> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Mus musculus" .
+
+<https://idr.openmicroscopy.org/study/idr0019> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0020> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
 
 <https://idr.openmicroscopy.org/study/idr0021> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Homo sapiens" ;
@@ -12,8 +318,23 @@
     ns1:PhenotypeTermAccessionURL "http://www.ebi.ac.uk/cmpo/CMPO_0000425" ;
     ns1:PhenotypeTermName "protein localized in centrosome phenotype" .
 
+<https://idr.openmicroscopy.org/study/idr0022> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Uncovering the signaling landscape controlling breast cancer cell migration identifies novel metastasis driver genes." ;
+    ns1:Copyright "Koedoot et al." ;
+    ns1:DataDOI "10.17867/10000128 https://doi.org/10.17867/10000128" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:PMCID "PMC6611796" ;
+    ns1:PubMedID "31278301" ;
+    ns1:PublicationAuthors "Koedoot E, Fokkelman M, Rogkoti VM, Smid M, van de Sandt I, de Bont H, Pont C, Klip JE, Wink S, Timmermans MA, Wiemer EAC, Stoilov P, Foekens JA, Le Dévédec SE, Martens JWM, van de Water B" ;
+    ns1:PublicationDOI "10.1038/s41467-019-11020-3 https://doi.org/10.1038/s41467-019-11020-3" ;
+    ns1:PublicationTitle "Uncovering the signaling landscape controlling breast cancer cell migration identifies novel metastasis driver genes." ;
+    ns1:ReleaseDate "2019-09-17"^^xsd:date .
+
 <https://idr.openmicroscopy.org/study/idr0023> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/study/idr0025> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
 
 <https://idr.openmicroscopy.org/study/idr0026> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Mus musculus" .
@@ -21,9 +342,34 @@
 <https://idr.openmicroscopy.org/study/idr0027> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Saccharomyces cerevisiae" .
 
+<https://idr.openmicroscopy.org/study/idr0028> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "RNAi screens for Rho GTPase regulators of cell shape and YAP/TAZ localisation in triple negative breast cancer." ;
+    ns1:Copyright "Pascual Vargas et al" ;
+    ns1:DataDOI "10.17867/10000104 https://doi.org/10.17867/10000104" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:PMCID "PMC5332010" ;
+    ns1:PubMedID "28248929" ;
+    ns1:PublicationAuthors "Pascual-Vargas P, Cooper S, Sero J, Bousgouni V, Arias-Garcia M, Bakal C" ;
+    ns1:PublicationDOI "10.1038/sdata.2017.18 https://doi.org/10.1038/sdata.2017.18" ;
+    ns1:PublicationTitle "RNAi screens for Rho GTPase regulators of cell shape and YAP/TAZ localisation in triple negative breast cancer." ;
+    ns1:ReleaseDate "2016-11-01"^^xsd:date .
+
+<https://idr.openmicroscopy.org/study/idr0030> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
 <https://idr.openmicroscopy.org/study/idr0032> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Arabidopsis thaliana" ;
     ns1:Phenotype "gene expressed in spots along with general signal in apex of shoot apical meristem" .
+
+<https://idr.openmicroscopy.org/study/idr0033> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0034> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0035> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0036> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0037> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
 
 <https://idr.openmicroscopy.org/study/idr0038> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     rdfs:label "Ex vivo live cell tracking in kidney organoids using light sheet fluorescence microscopy." ;
@@ -131,6 +477,23 @@
 <https://idr.openmicroscopy.org/study/idr0054> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Homo sapiens" .
 
+<https://idr.openmicroscopy.org/study/idr0056> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "A long noncoding RNA regulates microtubule behaviour during mitosis" ;
+    ns1:BioStudiesAccession "S-BIAD3 https://www.ebi.ac.uk/biostudies/studies/S-BIAD3" ;
+    ns1:Copyright "Stojic et al" ;
+    ns1:DataDOI "10.17867/10000133 https://doi.org/10.17867/10000133" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:PMCID "PMC7160116" ;
+    ns1:PubMedID "32296040" ;
+    ns1:PublicationAuthors "Stojic L, Lun ATL, Mascalchi P, Ernst C, Redmond AM, Mangei J, Cooper S, Barr AR, Taylor C, Franklin VNR, Bakal C, Marioni JC, Odom DT, Gergely F" ;
+    ns1:PublicationDOI "10.1038/s41467-020-14978-7 https://doi.org/10.1038/s41467-020-14978-7" ;
+    ns1:PublicationTitle "A long noncoding RNA regulates microtubule behaviour during mitosis" ;
+    ns1:ReleaseDate "2020-03-03"^^xsd:date ;
+    ns1:StudyTitle "Identification of long noncoding RNAs in regulation of cell division" .
+
+<https://idr.openmicroscopy.org/study/idr0061> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
 <https://idr.openmicroscopy.org/study/idr0062> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     rdfs:label "NesSys: a novel method for accurate nuclear segmentation in 3D" ;
     ns1:AnnotationFile "idr0062-experimentA-annotation.csv https://github.com/IDR/idr0062-blin-nuclearsegmentation/blob/HEAD/experimentA/idr0062-experimentA-annotation.csv" ;
@@ -153,6 +516,24 @@
 
 <https://idr.openmicroscopy.org/study/idr0063> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Saccharomyces cerevisiae" .
+
+<https://idr.openmicroscopy.org/study/idr0064> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "A live-cell screen for altered Erk dynamics reveals principles of proliferative control" ;
+    ns1:AnnotationFile "idr0064-screenA-annotation.csv https://github.com/IDR/idr0064-goglia-erkdynamics/blob/HEAD/screenA/idr0064-screenA-annotation.csv" ;
+    ns1:Copyright "Goglia et al" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:ImagingMethod "spinning disk confocal microscopy" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:Organism "Mus musculus" ;
+    ns1:PubMedID "32191874" ;
+    ns1:PublicationAuthors "Goglia AG, Wilson MZ, Silbert J, Jena S, Devenport D, Toettcher JE" ;
+    ns1:PublicationDOI "10.1016/j.cels.2020.02.005 https://doi.org/10.1016/j.cels.2020.02.005" ;
+    ns1:PublicationTitle "A live-cell screen for altered Erk dynamics reveals principles of proliferative control" ;
+    ns1:ReleaseDate "2020-04-27"^^xsd:date ;
+    ns1:SampleType "cell" ;
+    ns1:ScreenTechnologyType "compound screen" ;
+    ns1:ScreenType "primary screen" ;
+    ns1:StudyType "high content screen" .
 
 <https://idr.openmicroscopy.org/study/idr0065> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     rdfs:label "Time-resolved imaging-based CRISPRi screening" ;
@@ -204,6 +585,28 @@
 <https://idr.openmicroscopy.org/study/idr0068> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Danio rerio" .
 
+<https://idr.openmicroscopy.org/study/idr0069> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Mapping the perturbome network of cellular perturbations" ;
+    ns1:AnnotationFile "idr0069-screenA-annotation.csv.gz https://github.com/IDR/idr0069-caldera-perturbome/blob/HEAD/screenA/idr0069-screenA-annotation.csv.gz" ;
+    ns1:Copyright "Caldera et al." ;
+    ns1:DataDOI "10.17867/10000129 https://doi.org/10.17867/10000129" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:ExternalURL "https://github.com/mcaldera/Perturbome",
+        "https://tinyurl.com/y22ep2em" ;
+    ns1:ImagingMethod "fluorescence microscopy" ;
+    ns1:License "CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/" ;
+    ns1:Organism "Homo sapiens" ;
+    ns1:PMCID "PMC6853941" ;
+    ns1:PubMedID "31723137" ;
+    ns1:PublicationAuthors "Caldera M, Müller F, Kaltenbrunner I, Licciardello MP, Lardeau C, Kubicek S, Menche J" ;
+    ns1:PublicationDOI "10.1038/s41467-019-13058-9 https://doi.org/10.1038/s41467-019-13058-9" ;
+    ns1:PublicationTitle "Mapping the perturbome network of cellular perturbations" ;
+    ns1:ReleaseDate "2019-11-05"^^xsd:date ;
+    ns1:SampleType "cell" ;
+    ns1:ScreenTechnologyType "compound screen" ;
+    ns1:ScreenType "primary screen" ;
+    ns1:StudyType "high content screen" .
+
 <https://idr.openmicroscopy.org/study/idr0070> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     rdfs:label "The HUDSEN Atlas: a three-dimensional (3D) spatial framework for studying gene expression in the developing human brain." ;
     ns1:AnnotationFile "idr0070-experimentA-annotation.csv https://github.com/IDR/idr0070-kerwin-hdbr/blob/HEAD/experimentA/idr0070-experimentA-annotation.csv" ;
@@ -237,6 +640,20 @@
     ns1:PublicationTitle "Optical pooled screens in human cells" ;
     ns1:ReleaseDate "2021-01-27"^^xsd:date .
 
+<https://idr.openmicroscopy.org/study/idr0072> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "A reference library for assigning protein subcellular localizations by image-based machine learning" ;
+    ns1:Copyright "Schormann et al" ;
+    ns1:DataDOI "10.17867/10000160 https://doi.org/10.17867/10000160" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:PMCID "PMC7055006" ;
+    ns1:PubMedID "31968357" ;
+    ns1:PublicationAuthors "Schormann W, Hariharan S, Andrews DW" ;
+    ns1:PublicationDOI "10.1083/jcb.201904090 https://doi.org/10.1083/jcb.201904090" ;
+    ns1:PublicationTitle "A reference library for assigning protein subcellular localizations by image-based machine learning" ;
+    ns1:ReleaseDate "2021-04-29"^^xsd:date ;
+    ns1:StudyTitle "A Reference Library for Characterizing Protein Subcellular Localizations by Image-Based Machine Learning" .
+
 <https://idr.openmicroscopy.org/study/idr0073> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     rdfs:label "Graph-based description of tertiary lymphoid organs at single-cell level" ;
     ns1:AnnotationFile "idr0073-experimentA-annotation.csv https://github.com/IDR/idr0073-schaadt-immuneinfiltrates/blob/HEAD/experimentA/idr0073-experimentA-annotation.csv" ;
@@ -264,6 +681,20 @@
 <https://idr.openmicroscopy.org/study/idr0077> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Arabidopsis thaliana" .
 
+<https://idr.openmicroscopy.org/study/idr0078> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Systematic genetics and single-cell imaging reveal widespread morphological pleiotropy and cell-to-cell variability" ;
+    ns1:Copyright "Mattiazzi Usaj et al" ;
+    ns1:DataDOI "10.17867/10000147 https://doi.org/10.17867/10000147" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:ExternalURL "https://thecellvision.org/endocytosis/" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:PMCID "PMC7025093" ;
+    ns1:PubMedID "32064787" ;
+    ns1:PublicationAuthors "Mattiazzi Usaj M, Sahin N, Friesen H, Pons C, Usaj M, Paz Masinas M, Shuteriqi E, Shkurin A, Aloy P, Morris Q, Boone C, Andrews BJ" ;
+    ns1:PublicationDOI "10.15252/msb.20199243 https://doi.org/10.15252/msb.20199243" ;
+    ns1:PublicationTitle "Systematic genetics and single-cell imaging reveal widespread morphological pleiotropy and cell-to-cell variability" ;
+    ns1:ReleaseDate "2020-09-29"^^xsd:date .
+
 <https://idr.openmicroscopy.org/study/idr0079> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     rdfs:label "An Image-Based Data-Driven Analysis of Cellular Architecture in a Developing Tissue" ;
     ns1:Copyright "Hartmann et al" ;
@@ -277,6 +708,20 @@
     ns1:PublicationDOI "10.7554/eLife.55913 https://doi.org/10.7554/eLife.55913" ;
     ns1:PublicationTitle "An Image-Based Data-Driven Analysis of Cellular Architecture in a Developing Tissue" ;
     ns1:ReleaseDate "2020-06-30"^^xsd:date .
+
+<https://idr.openmicroscopy.org/study/idr0080> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0081> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "High-content image-based drug screen identifies a clinical compound against cell transmission of adenovirus" ;
+    ns1:Copyright "Georgi et al" ;
+    ns1:DataDOI "10.17867/10000136 https://doi.org/10.17867/10000136" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:PubMedID "32788590" ;
+    ns1:PublicationAuthors "Georgi F, Kuttler F, Murer L, Andriasyan V, Witte R, Yakimovich A, Turcatti G, Greber UF" ;
+    ns1:PublicationDOI "10.1038/s41597-020-00604-0 https://doi.org/10.1038/s41597-020-00604-0" ;
+    ns1:PublicationTitle "High-content image-based drug screen identifies a clinical compound against cell transmission of adenovirus" ;
+    ns1:ReleaseDate "2020-05-19"^^xsd:date .
 
 <https://idr.openmicroscopy.org/study/idr0082> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Homo sapiens" .
@@ -307,6 +752,26 @@
 <https://idr.openmicroscopy.org/study/idr0087> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Homo sapiens" .
 
+<https://idr.openmicroscopy.org/study/idr0088> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Tales of 1,008 Small Molecules: Phenomic Profiling through Live-cell Imaging in a Panel of Reporter Cell Lines" ;
+    ns1:AnnotationFile "idr0088-screenA-annotation.csv.gz https://github.com/IDR/idr0088-cox-phenomicprofiling/blob/HEAD/screenA/idr0088-screenA-annotation.csv.gz" ;
+    ns1:Copyright "Cox et al" ;
+    ns1:DataDOI "10.17867/10000150 https://doi.org/10.17867/10000150" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:ImagingMethod "spinning disk confocal microscopy" ;
+    ns1:License "CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/" ;
+    ns1:Organism "Homo sapiens" ;
+    ns1:PMCID "PMC7411054" ;
+    ns1:PubMedID "32764586" ;
+    ns1:PublicationAuthors "Cox MJ, Jaensch S, Van de Waeter J, Cougnaud L, Seynaeve D, Benalla S, Koo SJ, Van Den Wyngaert I, Neefs JM, Malkov D, Bittremieux M, Steemans M, Peeters PJ, Wegner JK, Ceulemans H, Gustin E, Chong YT, Ghlmann HWH" ;
+    ns1:PublicationDOI "10.1038/s41598-020-69354-8 https://doi.org/10.1038/s41598-020-69354-8" ;
+    ns1:PublicationTitle "Tales of 1,008 Small Molecules: Phenomic Profiling through Live-cell Imaging in a Panel of Reporter Cell Lines" ;
+    ns1:ReleaseDate "2020-11-19"^^xsd:date ;
+    ns1:SampleType "cell" ;
+    ns1:ScreenTechnologyType "compound screen" ;
+    ns1:ScreenType "primary screen" ;
+    ns1:StudyType "high content screen" .
+
 <https://idr.openmicroscopy.org/study/idr0089> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     rdfs:label "Cold-induced chromatin compaction and nuclear retention of clock mRNAs resets the circadian rhythm" ;
     ns1:Copyright "Harry Fischl, Andre Furger" ;
@@ -318,8 +783,49 @@
     ns1:PublicationTitle "Cold-induced chromatin compaction and nuclear retention of clock mRNAs resets the circadian rhythm" ;
     ns1:ReleaseDate "2020-09-29"^^xsd:date .
 
+<https://idr.openmicroscopy.org/study/idr0090> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "A machine learning approach to define antimalarial drug action from heterogeneous cell-based screens" ;
+    ns1:AnnotationFile "idr0090-screenA-annotation.csv https://github.com/IDR/idr0090-ashdown-malaria/blob/HEAD/screenA/idr0090-screenA-annotation.csv" ;
+    ns1:Copyright "Imperial College London" ;
+    ns1:DataDOI "10.17867/10000156 https://doi.org/10.17867/10000156" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:ImagingMethod "fluorescence microscopy" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:Organism "Plasmodium falciparum 3D7" ;
+    ns1:PMCID "PMC7518791" ;
+    ns1:PubMedID "32978158" ;
+    ns1:PublicationAuthors "Ashdown GW, Dimon M, Fan M, Terán FS, Witmer K, Gaboriau DCA, Armstrong Z, Ando DM, Baum J" ;
+    ns1:PublicationDOI "10.1126/sciadv.aba9338 https://doi.org/10.1126/sciadv.aba9338" ;
+    ns1:PublicationTitle "A machine learning approach to define antimalarial drug action from heterogeneous cell-based screens" ;
+    ns1:ReleaseDate "2021-03-02"^^xsd:date ;
+    ns1:SampleType "cell" ;
+    ns1:ScreenTechnologyType "compound screen" ;
+    ns1:ScreenType "primary screen" ;
+    ns1:StudyType "high content screen" .
+
 <https://idr.openmicroscopy.org/study/idr0091> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Escherichia coli" .
+
+<https://idr.openmicroscopy.org/study/idr0092> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0093> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    ns1:StudyNotebook "idr0093_explore.ipynb" ;
+    ns1:StudyNotebookURL "https://binder.bioimagearchive.org/v2/gh/IDR/idr0093-mueller-perturbation/master?urlpath=notebooks%2Fnotebooks%2Fidr0093_explore.ipynb%3FplateId%3D9351" .
+
+<https://idr.openmicroscopy.org/study/idr0094> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "A SARS-CoV-2 cytopathicity dataset generated by high-content screening of a large drug repurposing collection" ;
+    ns1:BioStudiesAccession "S-BIAD29 https://www.ebi.ac.uk/biostudies/studies/S-BIAD29" ;
+    ns1:Copyright "Ellinger et al." ;
+    ns1:DataDOI "10.17867/10000148 https://doi.org/10.17867/10000148" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:License "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/" ;
+    ns1:PMCID "PMC7910569" ;
+    ns1:PubMedID "33637768" ;
+    ns1:PublicationAuthors "Ellinger B, Bojkova D, Zaliani A, Cinatl J, Claussen C, Westhaus S, Keminer O, Reinshagen J, Kuzikov M, Wolf M, Geisslinger G, Gribbon P, Ciesek S" ;
+    ns1:PublicationDOI "10.1038/s41597-021-00848-4 https://doi.org/10.1038/s41597-021-00848-4" ;
+    ns1:PublicationTitle "A SARS-CoV-2 cytopathicity dataset generated by high-content screening of a large drug repurposing collection" ;
+    ns1:ReleaseDate "2020-10-06"^^xsd:date ;
+    ns1:StudyTitle "SARS-COV-2 drug repurposing - Caco2 cell line" .
 
 <https://idr.openmicroscopy.org/study/idr0095> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     rdfs:label "Inherent regulatory asymmetry emanating from network architecture in a prevalent autoregulatory motif" ;
@@ -450,6 +956,8 @@
     ns1:PublicationTitle "Distinct Roles of Tumor Associated Mutations in Collective Cell Migration" ;
     ns1:ReleaseDate "2021-06-30"^^xsd:date .
 
+<https://idr.openmicroscopy.org/study/idr0112> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
 <https://idr.openmicroscopy.org/study/idr0113> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Mus musculus" .
 
@@ -486,6 +994,21 @@
 <https://idr.openmicroscopy.org/study/idr0118> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Drosophila melanogaster" .
 
+<https://idr.openmicroscopy.org/study/idr0119> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
+<https://idr.openmicroscopy.org/study/idr0120> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Morphological profiling of human T and NK lymphocytes by high-content cell imaging" ;
+    ns1:Copyright "German et al" ;
+    ns1:DataDOI "10.17867/10000182 https://doi.org/10.17867/10000182" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:ExternalURL "https://github.com/menchelab/hci-immune-synapse" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:PubMedID "34233185" ;
+    ns1:PublicationAuthors "German Y, Vulliard L, Kamnev A, Pfajfer L, Huemer J, Mautner AK, Rubio A, Kalinichenko A, Boztug K, Ferrand A, Menche J, Dupré L" ;
+    ns1:PublicationDOI "10.1016/j.celrep.2021.109318 https://doi.org/10.1016/j.celrep.2021.109318" ;
+    ns1:PublicationTitle "Morphological profiling of human T and NK lymphocytes by high-content cell imaging" ;
+    ns1:ReleaseDate "2022-07-25"^^xsd:date .
+
 <https://idr.openmicroscopy.org/study/idr0123> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Homo sapiens" .
 
@@ -515,6 +1038,38 @@
     ns1:PublicationDOI "10.1016/j.cmi.2022.01.021 https://doi.org/10.1016/j.cmi.2022.01.021" ;
     ns1:PublicationTitle "Quantification of within patient Staphylococcus aureus phenotypic heterogeneity as a proxy for presence of persisters across clinical presentations" ;
     ns1:ReleaseDate "2022-02-28"^^xsd:date .
+
+<https://idr.openmicroscopy.org/study/idr0128> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Parallel compound screen for infection modulators identifies re-purposing candidates against common viral infections" ;
+    ns1:Copyright "Olszewski et al" ;
+    ns1:DataDOI "10.17867/10000179 https://doi.org/10.17867/10000179" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:PublicationAuthors "Olszewski D, Georgi F, Murer L, Andriasyan V, Kuttler F, Witte R, Yakimovich A, Rozanova A, Yamauchi Y, Turcatti G, Greber UF" ;
+    ns1:PublicationTitle "Parallel compound screen for infection modulators identifies re-purposing candidates against common viral infections" ;
+    ns1:ReleaseDate "2022-05-05"^^xsd:date .
+
+<https://idr.openmicroscopy.org/study/idr0129> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Parallel compound screen for infection modulators identifies re-purposing candidates against common viral infections" ;
+    ns1:Copyright "Olszewski et al" ;
+    ns1:DataDOI "10.17867/10000180 https://doi.org/10.17867/10000180" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:PublicationAuthors "Olszewski D, Georgi F, Murer L, Andriasyan V, Kuttler F, Witte R, Yakimovich A, Rozanova A, Yamauchi Y, Turcatti G, Greber UF" ;
+    ns1:PublicationTitle "Parallel compound screen for infection modulators identifies re-purposing candidates against common viral infections" ;
+    ns1:ReleaseDate "2022-05-05"^^xsd:date .
+
+<https://idr.openmicroscopy.org/study/idr0130> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Parallel compound screen for infection modulators identifies re-purposing candidates against common viral infections" ;
+    ns1:Copyright "Olszewski et al" ;
+    ns1:DataDOI "10.17867/10000181 https://doi.org/10.17867/10000181" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:PublicationAuthors "Olszewski D, Georgi F, Murer L, Andriasyan V, Kuttler F, Witte R, Yakimovich A, Rozanova A, Yamauchi Y, Turcatti G, Greber UF" ;
+    ns1:PublicationTitle "Parallel compound screen for infection modulators identifies re-purposing candidates against common viral infections" ;
+    ns1:ReleaseDate "2022-05-05"^^xsd:date .
+
+<https://idr.openmicroscopy.org/study/idr0133> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
 
 <https://idr.openmicroscopy.org/study/idr0134> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     rdfs:label "Reference bioimaging to assess the phenotypic trait diversity of bryophytes within the family Scapaniaceae" ;
@@ -614,11 +1169,48 @@
 <https://idr.openmicroscopy.org/study/idr0138> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Mus musculus" .
 
+<https://idr.openmicroscopy.org/study/idr0139> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Nuclear fascin regulates cancer cell survival" ;
+    ns1:Copyright "Lawson et al" ;
+    ns1:DataDOI "10.17867/10000190 https://doi.org/10.17867/10000190" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:PMCID "PMC9427113" ;
+    ns1:PubMedID "36039640" ;
+    ns1:PublicationAuthors "Lawson CD, Peel S, Jayo A, Corrigan A, Iyer P, Baxter Dalrymple M, Marsh RJ, Cox S, Van Audenhove I, Gettemans J, Parsons M" ;
+    ns1:PublicationDOI "10.7554/eLife.79283 https://doi.org/10.7554/eLife.79283" ;
+    ns1:PublicationTitle "Nuclear fascin regulates cancer cell survival" ;
+    ns1:ReleaseDate "2023-08-17"^^xsd:date .
+
+<https://idr.openmicroscopy.org/study/idr0140> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Phenotypic Heterogeneity in the DNA Replication Stress Response Revealed by Quantitative Protein Dynamics Measurements" ;
+    ns1:Copyright "Ho et al" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:PublicationAuthors "Ho B, Loll-Krippleber R, Torres NP, Cuny A, Rudolf F, Brown GW" ;
+    ns1:PublicationTitle "Phenotypic Heterogeneity in the DNA Replication Stress Response Revealed by Quantitative Protein Dynamics Measurements" ;
+    ns1:ReleaseDate "2022-10-31"^^xsd:date .
+
 <https://idr.openmicroscopy.org/study/idr0141> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Homo sapiens" .
 
+<https://idr.openmicroscopy.org/study/idr0143> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
+
 <https://idr.openmicroscopy.org/study/idr0144> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Homo sapiens" .
+
+<https://idr.openmicroscopy.org/study/idr0145> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
+    rdfs:label "Mec1-Independent Activation of the Rad53 Checkpoint Kinase Revealed by Quantitative Analysis of Protein Localization Dynamics" ;
+    ns1:Copyright "Ho et al" ;
+    ns1:DataDOI "10.17867/10000186 https://doi.org/10.17867/10000186" ;
+    ns1:DataPublisher "University of Dundee" ;
+    ns1:License "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ;
+    ns1:PMCID "PMC10259420" ;
+    ns1:PubMedID "37278514" ;
+    ns1:PublicationAuthors "Ho B, Sanford EJ, Loll-Krippleber R, Torres NP, Smolka MB, Brown GW" ;
+    ns1:PublicationDOI "10.7554/eLife.82483 https://doi.org/10.7554/eLife.82483" ;
+    ns1:PublicationTitle "Mec1-Independent Activation of the Rad53 Checkpoint Kinase Revealed by Quantitative Analysis of Protein Localization Dynamics" ;
+    ns1:ReleaseDate "2023-01-17"^^xsd:date .
 
 <https://idr.openmicroscopy.org/study/idr0146> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Mus musculus" .
@@ -725,6 +1317,8 @@
 
 <https://idr.openmicroscopy.org/study/idr0159> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Tribolium castaneum" .
+
+<https://idr.openmicroscopy.org/study/idr0160> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> .
 
 <https://idr.openmicroscopy.org/study/idr0161> a <http://www.openmicroscopy.org/Schemas/OME/2016-06#Study> ;
     ns1:Organism "Homo sapiens" .

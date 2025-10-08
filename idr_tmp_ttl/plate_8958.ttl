@@ -1,0 +1,24 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/28358065> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/8958> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/35151485> .
+
+<https://idr.openmicroscopy.org/Well/1957339> a :Well ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/8958> ;
+    :Column 15 ;
+    :Row 8 .
+
+<https://idr.openmicroscopy.org/Plate/8958> a :Plate ;
+    rdfs:label "1013608204" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/28358065>,
+        <https://idr.openmicroscopy.org/Well/1957339> ;
+    :Columns 24 ;
+    :ExternalIdentifier "1038402001" ;
+    :Rows 16 .
+
+

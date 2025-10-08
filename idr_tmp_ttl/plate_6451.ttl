@@ -1,0 +1,37 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/Image/6001302> a :Image ;
+    rdfs:label "BSF012983 [Well E-11, Field #1]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Well/1351551> ;
+    :AcquisitionDate 1415889227000 ;
+    omero:series 116 .
+
+<https://idr.openmicroscopy.org/Plate/6451> a :Plate ;
+    rdfs:label "BSF012983" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Well/1351551> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 12 ;
+    :RowNamingConvention "letter" ;
+    :Rows 8 ;
+    :WellOriginX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 5e-01 ] ;
+    :WellOriginY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 5e-01 ] .
+
+<https://idr.openmicroscopy.org/Well/1351551> a :Well ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/6001302> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/6451> ;
+    :Column 10 ;
+    :Row 4 ;
+    :WellSamples <https://idr.openmicroscopy.org/WellSample/3259601>,
+        <https://idr.openmicroscopy.org/WellSample/3259602> .
+
+

@@ -1,0 +1,29 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/25648869> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2451> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/31174229> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/7501> a :Plate ;
+    rdfs:label "Plate1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2451> ;
+    :Columns 6 ;
+    :Rows 4 .
+
+<https://idr.openmicroscopy.org/Screen/2451> a :Screen ;
+    rdfs:label "idr0092-ostrop-organoid/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/25648869>,
+        <https://idr.openmicroscopy.org/Plate/7501> ;
+    schema:description """Publication Title
+A semi-automated organoid screening method demonstrates epigenetic control of intestinal epithelial differentiation
+
+Screen Description
+To study the role of epigenetic regulatory enzymes in the intestinal epithelium, small intestinal organoids were treated with a library of highly specific inhibitors of epigenetic modifiers provided by the Structural Genomics Consortium (SGC). Small intestinal organoids derived from four individual C57BL/6J mice were passaged by rigourous pipetting to nearly single cells at 1:4 ratio and seeded in 40µl Matrigel droplets/well in pre-warmed 24-well plates. 250µl/well basal organoid culture medium containing EGF, Noggin, and R-Spondin-1 ("ENR") was added immediately after Matrigel solidification. 250µl/well ENR + probes from the SGC Epigenetics Probes library at 2x working concentration were added within 30min. For each biological replicate DMSO vehicle controls were carried out in quadruplicates and valproic acid (VPA) was included as positive control. Media was replaced after 48h. Organoid bright-field image stacks were acquired 0h, 24h, 48h, 72h, 96h after seeding on an EVOS2 microscope (Thermo Fisher Scientific).""" .
+
+

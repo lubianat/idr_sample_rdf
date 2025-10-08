@@ -1,0 +1,32 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/8368946> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1203> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/15026340> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/4349> a :Plate ;
+    rdfs:label "22_lines_HC_EGF_200145913" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1203> ;
+    :Columns 24 ;
+    :Rows 16 .
+
+<https://idr.openmicroscopy.org/Screen/1203> a :Screen ;
+    rdfs:label "idr0019-sero-nfkappab/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/8368946>,
+        <https://idr.openmicroscopy.org/Plate/4349> ;
+    schema:description """Publication Title
+Cell shape and the microenvironment regulate   nuclear translocation of NF-κB in breast epithelial   and tumor cells.
+
+Screen Description
+High Content Analysis was used to quantitatively profile the morphology and NF-kappaB nuclear localization (which serves as a proxy for its activation), in 17 breast cancer and two non_tumor cell lines. Cells were treated with or without TNFa for 1 h or 5 h to capture the first peak and later steady state of NF-kappaB activation.
+
+Version History
+July 2017: screenA - updated some cell line names to be inline with the names used in EFO. MCF7 -> MCF-7, MCF10A ->  MCF 10A, JIMT1 -> JIMT-1, MDA-MB-157 -> MDAMB157, MDA-MB-231 -> MDAMB231, MDA-MB-453 -> MDAMB453, SUM149 -> SUM149PT, SUM159 -> SUM159PT, ZR75.1 -> ZR751.""" .
+
+

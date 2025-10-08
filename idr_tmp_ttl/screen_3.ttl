@@ -1,0 +1,31 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/880061> a :FileAnnotation ;
+    rdfs:label "/test/features/annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/5223331> .
+
+<https://idr.openmicroscopy.org/Plate/2551> a :Plate ;
+    rdfs:label "JL_120731_S6A" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 12 ;
+    :ExternalIdentifier "JL_120622_S6A" ;
+    :RowNamingConvention "letter" ;
+    :Rows 8 .
+
+<https://idr.openmicroscopy.org/Screen/3> a :Screen ;
+    rdfs:label "idr0001-graml-sysgro/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/880061>,
+        <https://idr.openmicroscopy.org/Plate/2551> ;
+    schema:description """Publication Title
+A genomic Multiprocess survey of machineries that control and link cell shape, microtubule organization, and cell-cycle progression.
+
+Screen Description
+Primary screen of fission yeast knock out mutants looking for genes controlling cell shape, microtubules, and cell-cycle progression. 262 genes controlling specific aspects of those processes are identifed, validated, and functionally annotated.""" .
+
+

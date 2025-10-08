@@ -1,0 +1,34 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/8703832> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1751> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/15389934> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/5958> a :Plate ;
+    rdfs:label "41744" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1751> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 24 ;
+    :RowNamingConvention "letter" ;
+    :Rows 16 .
+
+<https://idr.openmicroscopy.org/Screen/1751> a :Screen ;
+    rdfs:label "idr0033-rohban-pathways/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/8703832>,
+        <https://idr.openmicroscopy.org/Plate/5958> ;
+    schema:description """Publication Title
+Systematic morphological profiling of human gene and allele function via Cell Painting.
+
+Screen Description
+Morphological profiling of overexpression constructs related to the signaling pathways
+
+Version History
+August 2017 - CMPO ontology mappings added""" .
+
+

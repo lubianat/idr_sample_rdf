@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/35666731> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3201> ;
+    :Map [ :Key "Release Date" ;
+            :Value "2022-07-25" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000182 https://doi.org/10.17867/10000182" ],
+        [ :Key "Publication Title" ;
+            :Value "Morphological profiling of human T and NK lymphocytes by high-content cell imaging" ],
+        [ :Key "External URL" ;
+            :Value "https://github.com/menchelab/hci-immune-synapse" ],
+        [ :Key "Publication Authors" ;
+            :Value "German Y, Vulliard L, Kamnev A, Pfajfer L, Huemer J, Mautner AK, Rubio A, Kalinichenko A, Boztug K, Ferrand A, Menche J, Dupré L" ],
+        [ :Key "Copyright" ;
+            :Value "German et al" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1016/j.celrep.2021.109318 https://doi.org/10.1016/j.celrep.2021.109318" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "PubMed ID" ;
+            :Value "34233185 https://www.ncbi.nlm.nih.gov/pubmed/34233185" ] .
+
+<https://idr.openmicroscopy.org/Screen/3201> a :Screen ;
+    rdfs:label "idr0120-german-immunologicalsynapse" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/35666731> ;
+    schema:description """Publication Title
+Morphological profiling of human T and NK lymphocytes by high-content cell imaging
+
+Study Description
+The immunological synapse is a complex structure that decodes stimulatory signals into adapted lymphocyte responses. As such, it represents a unique window to monitor lymphocyte activity, owing to the development of systematic quantitative approaches applicable to primary cells. Here we demonstrate the applicability of high-content imaging to human T and NK cells and develop a pipeline for unbiased analysis of high-definition morphological profiles. Our approach reveals how distinct facets of actin cytoskeleton remodeling shape immunological synapse architecture and impact lytic granule positioning. Morphological profiling of CD8+ T cells from immunodeficient patients allows discriminating the roles of the ARP2/3 subunit ARPC1B and the ARP2/3 activator WASP in immunological synapse assembly. Single cell analysis further identifies uncoupling of lytic granules and F-actin radial distribution in ARPC1B-deficient lymphocytes. Our study provides a foundation for the development of morphological profiling as a scalable approach to monitor primary lymphocyte responsiveness and to identify complex aspects of lymphocyte micro-architecture.""" .
+
+

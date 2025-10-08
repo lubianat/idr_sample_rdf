@@ -1,0 +1,69 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/20516153> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/202> ;
+    :Map [ :Key "Screen Type" ;
+            :Value "primary screen" ],
+        [ :Key "Release Date" ;
+            :Value "2016-04-27" ],
+        [ :Key "Copyright" ;
+            :Value "Thorpe et al" ],
+        [ :Key "Publication Title" ;
+            :Value "Genome-wide analysis of Rad52 foci reveals diverse mechanisms impacting recombination." ],
+        [ :Key "PubMed ID" ;
+            :Value "21893595 https://www.ncbi.nlm.nih.gov/pubmed/21893595" ],
+        [ :Key "Imaging Method" ;
+            :Value "fluorescence microscopy" ],
+        [ :Key "Publication Title" ;
+            :Value "Bringing Rad52 foci into focus." ],
+        [ :Key "Annotation File" ;
+            :Value "idr0004-screenA-annotation.csv https://github.com/IDR/idr-metadata/blob/HEAD/idr0004-thorpe-rad52/screenA/idr0004-screenA-annotation.csv" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1083/jcb.201108095 https://doi.org/10.1083/jcb.201108095" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC2134942 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2134942" ],
+        [ :Key "Sample Type" ;
+            :Value "cell" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC3171117 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3171117" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1371/journal.pgen.0030228 https://doi.org/10.1371/journal.pgen.0030228" ],
+        [ :Key "Screen Technology Type" ;
+            :Value "gene deletion screen" ],
+        [ :Key "Publication Authors" ;
+            :Value "Thorpe PH, Alvaro D, Lisby M, Rothstein R" ],
+        [ :Key "Study Type" ;
+            :Value "high content screen" ],
+        [ :Key "PubMed ID" ;
+            :Value "18085829 https://www.ncbi.nlm.nih.gov/pubmed/18085829" ],
+        [ :Key "License" ;
+            :Value "CC BY-NC-SA 3.0 https://creativecommons.org/licenses/by-nc-sa/3.0/" ],
+        [ :Key "Publication Authors" ;
+            :Value "Alvaro D, Lisby M, Rothstein R" ] .
+
+<https://idr.openmicroscopy.org/Plate/1751> a :Plate ;
+    rdfs:label "P101" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/202> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 12 ;
+    :RowNamingConvention "letter" ;
+    :Rows 8 .
+
+<https://idr.openmicroscopy.org/Screen/202> a :Screen ;
+    rdfs:label "idr0004-thorpe-rad52/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/20516153>,
+        <https://idr.openmicroscopy.org/Plate/1751> ;
+    ns1:Organism "Saccharomyces cerevisiae" ;
+    schema:description """Publication Title
+Bringing Rad52 foci into focus.
+
+Screen Description
+This screen assesses the proportion of cells containing spontaneous Rad52-YFP foci in 4,805 viable Saccharomyces cerevisiae deletion strains.""" .
+
+

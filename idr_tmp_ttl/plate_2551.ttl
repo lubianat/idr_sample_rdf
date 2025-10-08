@@ -1,0 +1,34 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/Image/1229803> a :Image ;
+    rdfs:label "JL_120731_S6A [Well B-9; Field #1]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Well/590651> ;
+    :AcquisitionDate 1343734361000 ;
+    omero:series 20 .
+
+<https://idr.openmicroscopy.org/Plate/2551> a :Plate ;
+    rdfs:label "JL_120731_S6A" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Well/590651> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 12 ;
+    :ExternalIdentifier "JL_120622_S6A" ;
+    :RowNamingConvention "letter" ;
+    :Rows 8 .
+
+<https://idr.openmicroscopy.org/Well/590651> a :Well ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/1229803> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/2551> ;
+    :Column 8 ;
+    :Row 1 ;
+    :WellSamples <https://idr.openmicroscopy.org/WellSample/1036601>,
+        <https://idr.openmicroscopy.org/WellSample/1037340>,
+        <https://idr.openmicroscopy.org/WellSample/1037535>,
+        <https://idr.openmicroscopy.org/WellSample/1037543>,
+        <https://idr.openmicroscopy.org/WellSample/1037549>,
+        <https://idr.openmicroscopy.org/WellSample/1037550> .
+
+

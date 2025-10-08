@@ -1,0 +1,43 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/25026684> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2304> ;
+    :Map [ :Key "Study Title" ;
+            :Value "Identification of long noncoding RNAs in regulation of cell division" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000133 https://doi.org/10.17867/10000133" ],
+        [ :Key "Copyright" ;
+            :Value "Stojic et al" ],
+        [ :Key "Release Date" ;
+            :Value "2020-03-03" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Publication Authors" ;
+            :Value "Stojic L, Lun ATL, Mascalchi P, Ernst C, Redmond AM, Mangei J, Cooper S, Barr AR, Taylor C, Franklin VNR, Bakal C, Marioni JC, Odom DT, Gergely F" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1038/s41467-020-14978-7 https://doi.org/10.1038/s41467-020-14978-7" ],
+        [ :Key "Publication Title" ;
+            :Value "A long noncoding RNA regulates microtubule behaviour during mitosis" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC7160116 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7160116" ],
+        [ :Key "PubMed ID" ;
+            :Value "32296040 https://www.ncbi.nlm.nih.gov/pubmed/32296040" ],
+        [ :Key "BioStudies Accession" ;
+            :Value "S-BIAD3 https://www.ebi.ac.uk/biostudies/studies/S-BIAD3" ] .
+
+<https://idr.openmicroscopy.org/Screen/2304> a :Screen ;
+    rdfs:label "idr0056-stojic-lncrnas" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/25026684> ;
+    schema:description """Publication Title
+A long noncoding RNA regulates microtubule behaviour during mitosis
+
+Study Description
+Long noncoding RNAs (lncRNAs) regulate many biological processes and have been implicated in development and disease pathogenesis. The exact function for the large majority of lncRNAs is still unknown. To address whether lncRNAs could play a role in cell division, we combined a microscopy-based high-content RNAi screen with dedicated image analysis workflows to identify lncRNAs that regulate mitotic progression, chromosome segregation and cytokinesis. By targeting over 2000 lncRNAs in HeLa cells, we discovered an assortment of new lncRNAs with unexplored functions in maintenance of genome stability.""" .
+
+

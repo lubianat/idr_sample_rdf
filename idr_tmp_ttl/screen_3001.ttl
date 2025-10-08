@@ -1,0 +1,29 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/33414791> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3001> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/41585097> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/9581> a :Plate ;
+    rdfs:label "P01" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3001> ;
+    :Columns 9 ;
+    :Rows 7 .
+
+<https://idr.openmicroscopy.org/Screen/3001> a :Screen ;
+    rdfs:label "idr0112-verzat-motorneurons/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/33414791>,
+        <https://idr.openmicroscopy.org/Plate/9581> ;
+    schema:description """Publication Title
+Image-based deep learning reveals the responses of human motor neurons to stress and VCP-related ALS
+
+Screen Description
+Motor neurons with different markers and different stress conditions.""" .
+
+

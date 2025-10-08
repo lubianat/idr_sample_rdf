@@ -1,0 +1,37 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/Image/11514302> a :Image ;
+    rdfs:label "SQ00014610 [Well 181, Field 1]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Well/2031101> ;
+    :AcquisitionDate 1466054744470 ;
+    omero:series 1620 .
+
+<https://idr.openmicroscopy.org/Plate/9151> a :Plate ;
+    rdfs:label "SQ00014610" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Well/2031101> ;
+    :Columns 24 ;
+    :ExternalIdentifier "SQ00014610" ;
+    :Rows 16 ;
+    schema:description "384 PerkinElmer CellCarrier Ultra" .
+
+<https://idr.openmicroscopy.org/Well/2031101> a :Well ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/11514302> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/9151> ;
+    :Column 12 ;
+    :Row 7 ;
+    :WellSamples <https://idr.openmicroscopy.org/WellSample/7144751>,
+        <https://idr.openmicroscopy.org/WellSample/7144752>,
+        <https://idr.openmicroscopy.org/WellSample/7144753>,
+        <https://idr.openmicroscopy.org/WellSample/7144754>,
+        <https://idr.openmicroscopy.org/WellSample/7144755>,
+        <https://idr.openmicroscopy.org/WellSample/7144756>,
+        <https://idr.openmicroscopy.org/WellSample/7144757>,
+        <https://idr.openmicroscopy.org/WellSample/7144758>,
+        <https://idr.openmicroscopy.org/WellSample/7144759> .
+
+

@@ -8,6 +8,36 @@ g = Graph()
 studies = Graph()
 g.parse(f"{PROJECT}_samples.ttl")
 
+knows_query = """
+PREFIX ome: <http://www.openmicroscopy.org/Schemas/OME/2016-06#>
+PREFIX annotation: <http://www.openmicroscopy.org/ns/default/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?studyURL ?studyID  WHERE {
+    
+    ?s rdfs:label ?label .
+    FILTER(CONTAINS(?label, "idr"))  
+    # Extract only the study part (idrXXXX)
+    BIND(STRAFTER(?label, "idr") AS ?after)
+    BIND(CONCAT("idr", SUBSTR(?after, 1, 4)) AS ?studyID)
+    
+    # Construct the full study URL
+    BIND(URI(CONCAT("https://idr.openmicroscopy.org/study/", ?studyID, "")) AS ?studyURL)
+}
+"""
+
+qres = g.query(knows_query)
+for row in qres:
+    studies.add(
+        (
+            row.studyURL,
+            RDF.type,
+            URIRef("http://www.openmicroscopy.org/Schemas/OME/2016-06#Study"),
+        )
+    )
+
 
 knows_query = """
 PREFIX ome: <http://www.openmicroscopy.org/Schemas/OME/2016-06#>

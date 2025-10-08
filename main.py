@@ -19,20 +19,22 @@ PASSWORD = "public"
 login_cmd = f"omero login -s {SERVER_WITH_PORT} -u {USERNAME} -w {PASSWORD}"
 os.system(login_cmd)
 
-url = f"{SERVER_URL}/api/v0/m/projects/?limit=500&offset=0"
-r = requests.get(url)
+url_projects = f"{SERVER_URL}/api/v0/m/projects/?limit=500&offset=0"
+r = requests.get(url_projects)
 r.raise_for_status()
 project_list = r.json()
 
-
-def sample_project(project_entry):
-    return project_entry["@id"]
+url_screens = f"{SERVER_URL}/api/v0/m/screens/?limit=500&offset=0"
+r = requests.get(url_screens)
+r.raise_for_status()
+screen_list = r.json()
 
 
 print(len(project_list["data"]))
 
 idr_numbers = []
-samples_per_study = []
+project_based_samples = []
+screen_based_samples = []
 
 
 @lru_cache(maxsize=None)
@@ -46,7 +48,7 @@ def process_project(entry):
     idr_number = entry["Name"].split("-")[0]
     if idr_number in idr_numbers:
         return None
-    project_id = sample_project(entry)
+    project_id = entry["@id"]
     idr_numbers.append(idr_number)
 
     datasets_url = entry["url:datasets"]
@@ -67,14 +69,39 @@ def process_project(entry):
         return (project_id, None, None)
 
 
+def process_screen(entry):
+    idr_number = entry["Name"].split("-")[0]
+    if idr_number in idr_numbers:
+        return None
+    screen_id = entry["@id"]
+    idr_numbers.append(idr_number)
+
+    plates_url = entry["url:plates"]
+    local_plates = fetch_json(plates_url)  # cached GET
+
+    if len(local_plates["data"]) >= 1:
+        sample_plate = local_plates["data"][0]
+        plate_id = sample_plate["@id"]
+
+        return (screen_id, plate_id)
+    else:
+        return (screen_id, None)
+
+
 with ThreadPoolExecutor(max_workers=10) as executor:
+    futures = [executor.submit(process_screen, entry) for entry in screen_list["data"]]
+    for f in tqdm(as_completed(futures), total=len(futures)):
+        result = f.result()
+        if result:
+            screen_based_samples.append(result)
+
     futures = [
         executor.submit(process_project, entry) for entry in project_list["data"]
     ]
     for f in tqdm(as_completed(futures), total=len(futures)):
         result = f.result()
         if result:
-            samples_per_study.append(result)
+            project_based_samples.append(result)
 
 
 tmp_dir = Path(f"{PROJECT}_tmp_ttl")
@@ -93,7 +120,7 @@ def export_rdf_task(object_class, oid, out_file):
 
 tasks = []
 
-for id_set in samples_per_study:
+for id_set in project_based_samples:
     object_classes = ["Project", "Dataset", "Image"]
     for i, o in enumerate(object_classes):
         oid = id_set[i]
@@ -111,6 +138,27 @@ with ProcessPoolExecutor(max_workers=5) as executor:  # 5 workers = gentle paral
         result = f.result()
         if result and "Warning" in result:
             print(result)
+
+screen_tasks = []
+for id_set in screen_based_samples:
+    object_classes = ["Screen", "Plate"]
+    for i, o in enumerate(object_classes):
+        oid = id_set[i]
+        if not oid:
+            continue
+        out_file = tmp_dir / f"{o.lower()}_{oid}.ttl"
+        screen_tasks.append((o, oid, out_file))  # collect work units
+
+# NEW: parallel export
+with ProcessPoolExecutor(max_workers=5) as executor:  # 5 workers = gentle parallelism
+    futures = [executor.submit(export_rdf_task, *t) for t in screen_tasks]
+    for f in tqdm(
+        as_completed(futures), total=len(futures), desc="Exporting RDF (parallel)"
+    ):
+        result = f.result()
+        if result and "Warning" in result:
+            print(result)
+
 
 # Step 4: Concatenate all TTLs
 with open(f"{PROJECT}_samples.ttl", "w") as outfile:

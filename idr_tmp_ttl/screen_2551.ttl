@@ -1,0 +1,41 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/27257167> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2551> ;
+    :Map [ :Key "Publication Authors" ;
+            :Value "Mattiazzi Usaj M, Sahin N, Friesen H, Pons C, Usaj M, Paz Masinas M, Shuteriqi E, Shkurin A, Aloy P, Morris Q, Boone C, Andrews BJ" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.15252/msb.20199243 https://doi.org/10.15252/msb.20199243" ],
+        [ :Key "PubMed ID" ;
+            :Value "32064787 https://www.ncbi.nlm.nih.gov/pubmed/32064787" ],
+        [ :Key "Publication Title" ;
+            :Value "Systematic genetics and single-cell imaging reveal widespread morphological pleiotropy and cell-to-cell variability" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000147 https://doi.org/10.17867/10000147" ],
+        [ :Key "Release Date" ;
+            :Value "2020-09-29" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC7025093 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7025093" ],
+        [ :Key "Copyright" ;
+            :Value "Mattiazzi Usaj et al" ],
+        [ :Key "External URL" ;
+            :Value "https://thecellvision.org/endocytosis/" ] .
+
+<https://idr.openmicroscopy.org/Screen/2551> a :Screen ;
+    rdfs:label "idr0078-mattiazziusaj-endocyticcomp" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/27257167> ;
+    schema:description """Publication Title
+Systematic genetics and single-cell imaging reveal widespread morphological pleiotropy and cell-to-cell variability
+
+Study Description
+Our ability to understand the genotype-to-phenotype relationship is hindered by the lack of detailed understanding of phenotypes at a single-cell level. To systematically assess cell-to-cell phenotypic variability, we combined automated yeast genetics, high-content screening and neural network-based image analysis of single cells, focussing on genes that influence the architecture of four subcellular compartments of the endocytic pathway as a model system. Our unbiased assessment of the morphology of these compartments — endocytic patch, actin patch, late endosome and vacuole — identified 17 distinct mutant phenotypes associated with ~1,600 genes (~30% of all yeast genes). Approximately half of these mutants exhibited multiple phenotypes, highlighting the extent of morphological pleiotropy. Quantitative analysis also revealed that incomplete penetrance was prevalent, with the majority of mutants exhibiting substantial variability in phenotype at the single-cell level. Our single-cell analysis enabled exploration of factors that contribute to incomplete penetrance and cellular heterogeneity, including replicative age, organelle inheritance and response to stress.""" .
+
+

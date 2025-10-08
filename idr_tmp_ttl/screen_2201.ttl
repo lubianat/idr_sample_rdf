@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/20616904> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2201> ;
+    :Map [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Copyright" ;
+            :Value "Koedoot et al." ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1038/s41467-019-11020-3 https://doi.org/10.1038/s41467-019-11020-3" ],
+        [ :Key "Publication Authors" ;
+            :Value "Koedoot E, Fokkelman M, Rogkoti VM, Smid M, van de Sandt I, de Bont H, Pont C, Klip JE, Wink S, Timmermans MA, Wiemer EAC, Stoilov P, Foekens JA, Le Dévédec SE, Martens JWM, van de Water B" ],
+        [ :Key "Release Date" ;
+            :Value "2019-09-17" ],
+        [ :Key "Publication Title" ;
+            :Value "Uncovering the signaling landscape controlling breast cancer cell migration identifies novel metastasis driver genes." ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000128 https://doi.org/10.17867/10000128" ],
+        [ :Key "PubMed ID" ;
+            :Value "31278301 https://www.ncbi.nlm.nih.gov/pubmed/31278301" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC6611796 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6611796" ] .
+
+<https://idr.openmicroscopy.org/Screen/2201> a :Screen ;
+    rdfs:label "idr0022-koedoot-cellmigration" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/20616904> ;
+    schema:description """Publication Title
+Uncovering the signaling landscape controlling breast cancer cell migration identifies novel metastasis driver genes.
+
+Study Description
+Triple-negative breast cancer (TNBC) is an aggressive and highly metastatic breast cancer subtype. Enhanced TNBC cell motility is a prerequisite of TNBC cell dissemination. Here, we apply an imaging-based RNAi phenotypic cell migration screen using two highly motile TNBC cell lines (Hs578T and MDA-MB-231) to provide a repository of signaling determinants that functionally drive TNBC cell motility.""" .
+
+

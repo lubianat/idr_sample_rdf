@@ -1,0 +1,37 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix omero: <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/Image/4995802> a :Image ;
+    rdfs:label "experiment_01 [Well 14, Field 1]" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Well/1348201> ;
+    :AcquisitionDate 1398355564820 ;
+    omero:series 117 .
+
+<https://idr.openmicroscopy.org/Plate/6351> a :Plate ;
+    rdfs:label "experiment_01" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Well/1348201> ;
+    :Columns 12 ;
+    :ExternalIdentifier "20140424_HipSci + BJ 3000c/well_OC" ;
+    :Rows 8 ;
+    schema:description "96 Greiner uClear" .
+
+<https://idr.openmicroscopy.org/Well/1348201> a :Well ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/Image/4995802> ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Plate/6351> ;
+    :Column 1 ;
+    :Row 1 ;
+    :WellSamples <https://idr.openmicroscopy.org/WellSample/3229851>,
+        <https://idr.openmicroscopy.org/WellSample/3229852>,
+        <https://idr.openmicroscopy.org/WellSample/3229853>,
+        <https://idr.openmicroscopy.org/WellSample/3229854>,
+        <https://idr.openmicroscopy.org/WellSample/3229855>,
+        <https://idr.openmicroscopy.org/WellSample/3229856>,
+        <https://idr.openmicroscopy.org/WellSample/3229857>,
+        <https://idr.openmicroscopy.org/WellSample/3229858>,
+        <https://idr.openmicroscopy.org/WellSample/3229859> .
+
+

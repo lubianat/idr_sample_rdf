@@ -1,0 +1,39 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/20516392> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2101> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/24534849> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/6451> a :Plate ;
+    rdfs:label "BSF012983" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2101> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 12 ;
+    :RowNamingConvention "letter" ;
+    :Rows 8 ;
+    :WellOriginX [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 5e-01 ] ;
+    :WellOriginY [ a <http://www.openmicroscopy.org/Schemas/OMERO/2016-06#omero:LengthI> ;
+            :Symbol "µm" ;
+            :Unit "MICROMETER" ;
+            :Value 5e-01 ] .
+
+<https://idr.openmicroscopy.org/Screen/2101> a :Screen ;
+    rdfs:label "idr0061-wolf-spindlepositioning/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/20516392>,
+        <https://idr.openmicroscopy.org/Plate/6451> ;
+    schema:description """Publication Title
+Live imaging screen reveals that TYRO3 and GAK ensure accurate spindle positioning in human cells.
+
+Screen Description
+Live imaging screen for regulators of mitotic spindle positioning, screening a library of 1200 kinases, phosphatases and associated proteins (4 siRNAs per gene), in a 96 well format. Cells were incubated 48 hours in the presence of siRNA and than transferred to micropatterned 96 well plates containing L-shaped, fibronectin coated, micropatterns, helping to stereotype cell organelle positioning. On L-shapes, mitotic DNA (metaphase plates) are positioned in a 45° angle with respect to the arms of the Ls, thereby creating a ""reference"" phenotype. We screened for candidates whose depletion led to a significant offset from this ""reference"" or normal position during metaphase. We used HeLa cells carrying the mCherry::H2B transgene, visualizing DNA. The L-micropatterns were coated with fibronectin containing Alexa 555, thereby Ls were visible in the same fluorescent channel. After transfer of cells to micropatterned plates, cells attached within 6 hours to the micropattern. We imaged each plate for 24 hours (framerate 8min), imaging 2 visual fields per well. Each plate contained negative and positive control wells (8 scrambles siRNA wells, 8 LGN siRNA wells). Movies were analyzed using the ImageJ based algorithm TRACMIT.""" .
+
+

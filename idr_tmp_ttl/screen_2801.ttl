@@ -1,0 +1,31 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/31138030> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2801> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/38555775> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/9284> a :Plate ;
+    rdfs:label "Plate 1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2801> ;
+    :Columns 12 ;
+    :ExternalIdentifier "20190806_SCC_Andi_Plate1" ;
+    :Rows 8 ;
+    schema:description "96 PerkinElmer CellCarrier Ultra" .
+
+<https://idr.openmicroscopy.org/Screen/2801> a :Screen ;
+    rdfs:label "idr0097-reicher-proteintag/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/31138030>,
+        <https://idr.openmicroscopy.org/Plate/9284> ;
+    schema:description """Publication Title
+Pooled protein tagging, cellular imaging, and in situ sequencing for monitoring drug action in real time
+
+Screen Description
+We use CRISPR-Cas9 based intron tagging to generate cell pools expressing more than 900 GFP-fusion proteins (one GFP-tagged protein per cell). From that pool we isolated and imaged 720 clonal cell lines (one clonal cell line per well, 5 fields of view per well). Additionally, we sequenced the expressed intron-targeting sgRNA in each clone to identify the tagged protein in each clone. For 335 clonal cell lines our sgRNA amplicon sequencing strategy unambiguously identified the integrated sgRNAs indicating a single tagged protein, while in the remaining wells we could not unambiguisly identify the taged protein ('0' values in the respective columns in the library file). We then manually annotated the subcellular the subcellular protein localization of GFP-tagged protein to later compare them to antibody-based annotations available on The Human Protein Atlas.""" .
+
+

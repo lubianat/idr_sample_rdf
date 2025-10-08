@@ -1,0 +1,31 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/38093959> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3452> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/52011311> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/10263> a :Plate ;
+    rdfs:label "180213_Plate1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3452> ;
+    :Columns 24 ;
+    :ExternalIdentifier "Screen_180213_Plate1_Day3" ;
+    :Rows 16 ;
+    schema:description "384 PerkinElmer CellCarrier Ultra" .
+
+<https://idr.openmicroscopy.org/Screen/3452> a :Screen ;
+    rdfs:label "idr0143-herbst-coculture/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/38093959>,
+        <https://idr.openmicroscopy.org/Plate/10263> ;
+    schema:description """Publication Title
+Comparing the value of mono- versus coculture for high-throughput compound screening in hematological malignancies
+
+Screen Description
+To systematically assess whether coculture studies provide superior biological insights for drug screening, we performed a large-scale study comparing compound efficacy in leukemia monoculture and leukemia-stroma coculture. We used the well-established bone-marrow derived stroma cell line HS-5 and an imaging-based platform to investigate not only drug effects in mono- and leukemia-stroma coculture but also to capture cellular changes due to the stromal environment and drug treatments.""" .
+
+

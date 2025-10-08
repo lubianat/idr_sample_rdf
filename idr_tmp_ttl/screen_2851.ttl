@@ -1,0 +1,63 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/31154834> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2851> ;
+    :Map [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0090-screenA-annotation.csv https://github.com/IDR/idr0090-ashdown-malaria/blob/HEAD/screenA/idr0090-screenA-annotation.csv" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1126/sciadv.aba9338 https://doi.org/10.1126/sciadv.aba9338" ],
+        [ :Key "Copyright" ;
+            :Value "Imperial College London" ],
+        [ :Key "Study Type" ;
+            :Value "high content screen" ],
+        [ :Key "Screen Technology Type" ;
+            :Value "compound screen" ],
+        [ :Key "Imaging Method" ;
+            :Value "fluorescence microscopy" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000156 https://doi.org/10.17867/10000156" ],
+        [ :Key "PubMed ID" ;
+            :Value "32978158 https://www.ncbi.nlm.nih.gov/pubmed/32978158" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Release Date" ;
+            :Value "2021-03-02" ],
+        [ :Key "Screen Type" ;
+            :Value "primary screen" ],
+        [ :Key "Publication Authors" ;
+            :Value "Ashdown GW, Dimon M, Fan M, Terán FS, Witmer K, Gaboriau DCA, Armstrong Z, Ando DM, Baum J" ],
+        [ :Key "Publication Title" ;
+            :Value "A machine learning approach to define antimalarial drug action from heterogeneous cell-based screens" ],
+        [ :Key "Sample Type" ;
+            :Value "cell" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC7518791 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7518791" ] .
+
+<https://idr.openmicroscopy.org/Plate/9301> a :Plate ;
+    rdfs:label "190129" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2851> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 11 ;
+    :RowNamingConvention "letter" ;
+    :Rows 6 .
+
+<https://idr.openmicroscopy.org/Screen/2851> a :Screen ;
+    rdfs:label "idr0090-ashdown-malaria/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/31154834>,
+        <https://idr.openmicroscopy.org/Plate/9301> ;
+    ns1:Organism "Plasmodium falciparum 3D7" ;
+    schema:description """Publication Title
+A machine learning approach to define antimalarial drug action from heterogeneous cell-based screens
+
+Screen Description
+High-content imaging of P. falciparum in red blood cells over multiple weeks under both control and drug-treatment conditions.""" .
+
+

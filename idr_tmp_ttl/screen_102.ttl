@@ -1,0 +1,29 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/2891866> a :FileAnnotation ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/102> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/14208518> .
+
+<https://idr.openmicroscopy.org/Plate/422> a :Plate ;
+    rdfs:label "plate1_1_013" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/102> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 12 ;
+    :RowNamingConvention "letter" ;
+    :Rows 8 .
+
+<https://idr.openmicroscopy.org/Screen/102> a :Screen ;
+    rdfs:label "idr0002-heriche-condensation/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/2891866>,
+        <https://idr.openmicroscopy.org/Plate/422> ;
+    schema:description """Publication Title
+Integration of biological data by kernels on graph nodes allows prediction of new genes involved in mitotic chromosome condensation.
+
+Screen Description
+Screen of 100 candidate genes predicted to be involved in mitotic chromosome condensation. Knock down of 22 genes resulted in signficantly shorter prophases and knock down of 18 genes caused signficant delays in prophase.""" .
+
+

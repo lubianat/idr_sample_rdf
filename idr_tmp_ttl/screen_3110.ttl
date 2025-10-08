@@ -1,0 +1,33 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/35617866> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3110> ;
+    :Map [ :Key "Copyright" ;
+            :Value "Olszewski et al" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Release Date" ;
+            :Value "2022-05-05" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000181 https://doi.org/10.17867/10000181" ],
+        [ :Key "License" ;
+            :Value "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/" ],
+        [ :Key "Publication Title" ;
+            :Value "Parallel compound screen for infection modulators identifies re-purposing candidates against common viral infections" ],
+        [ :Key "Publication Authors" ;
+            :Value "Olszewski D, Georgi F, Murer L, Andriasyan V, Kuttler F, Witte R, Yakimovich A, Rozanova A, Yamauchi Y, Turcatti G, Greber UF" ] .
+
+<https://idr.openmicroscopy.org/Screen/3110> a :Screen ;
+    rdfs:label "idr0130-olszewski-herpes" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/35617866> ;
+    schema:description """Publication Title
+Parallel compound screen for infection modulators identifies re-purposing candidates against common viral infections
+
+Study Description
+Viral infectious diseases span a myriad of maladies, including immunosuppression, cancer, organ failure and, if lacking effective treatment, even death. While numerous targeted antiviral therapies have been developed over the past century, many viral diseases still lack effective antivirals to date. Revisiting compounds approved for other applications offers accelerated development, and automated screening and data processing boost the feasibility of the re-purposing approach. Here, we extended our high-content image-based platform  on three human viruses differing in genome composition, envelope state, and tropism, namely human rhinovirus (RV), Human rhinovirus (IAV) and herpes simplex virus (HSV). Among the 1,280 mainly FDA-approved compounds, we identified potent inhibitors and even enhancers of multi-round infection propagation in vitro. The most potent inhibitors were 5-azacytidin against RV-A16, clotrimazole against IAV-WSN, and raltitrexed against HSV-1. Clobetasol was found to significantly enhance HSV-1 infection. Remarkably, Aminacrine, a topical antiseptic, inhibited all three viruses tested. Follow-up experiments of the highest-scoring modulators confirmed their performance.""" .
+
+

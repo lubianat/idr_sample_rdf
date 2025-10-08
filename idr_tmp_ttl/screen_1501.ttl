@@ -1,0 +1,31 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/7091762> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1501> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/14209183> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/5395> a :Plate ;
+    rdfs:label "Plate10-Blue-A" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1501> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 8 ;
+    :RowNamingConvention "letter" ;
+    :Rows 6 .
+
+<https://idr.openmicroscopy.org/Screen/1501> a :Screen ;
+    rdfs:label "idr0011-ledesmafernandez-dad4/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/7091762>,
+        <https://idr.openmicroscopy.org/Plate/5395> ;
+    schema:description """Publication Title
+Protein Kinase C and the stress response pathways are required for kinetochore homeostasis.
+
+Screen Description
+In this screen, Synthetic Genetic Array (SGA) methodology (Tong et al, 2001) was used to combine the DAD4-YFP and SPC42-RFP alleles with the non-essential deletion collection (Winzeler et al, 1999), which includes 4746 separate viable deletion strains, to systematically assess the effect of specific mutations on the kinetochore.""" .
+
+

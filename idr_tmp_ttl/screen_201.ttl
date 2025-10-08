@@ -1,0 +1,32 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/6774684> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/201> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/14209178> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/313> a :Plate ;
+    rdfs:label "pro-smt3allR_plate1" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/201> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 23 ;
+    :ExternalIdentifier "10_11_17_C31t1" ;
+    :RowNamingConvention "letter" ;
+    :Rows 15 .
+
+<https://idr.openmicroscopy.org/Screen/201> a :Screen ;
+    rdfs:label "idr0007-srikumar-sumo/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/6774684>,
+        <https://idr.openmicroscopy.org/Plate/313> ;
+    schema:description """Publication Title
+Global analysis of SUMO chain function reveals multiple roles in chromatin regulation.
+
+Screen Description
+In this screen two mutant yeast strains unable to synthesize SUMO chains (pro-smt3allR and smt3allR), were crossed with 384 yeast strains expressing GFP-tagged proteins (Huh et al., 2003) previously linked to the DNA damage response (Tkach et al., 2012).  144 GFP-tagged proteins displayed a change in localization and/or intensity when expressed in the smt3allR mutant grown in rich medium.""" .
+
+

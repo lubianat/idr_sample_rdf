@@ -1,0 +1,29 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/FileAnnotation/35619076> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/omero/bulk_annotations" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3151> ;
+    :File <https://idr.openmicroscopy.org/omero:OriginalFile/44523679> ;
+    schema:description "bulk_annotations" .
+
+<https://idr.openmicroscopy.org/Plate/9851> a :Plate ;
+    rdfs:label "BR00109990" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/3151> ;
+    :Columns 23 ;
+    :Rows 15 .
+
+<https://idr.openmicroscopy.org/Screen/3151> a :Screen ;
+    rdfs:label "idr0133-dahlin-cellpainting/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/FileAnnotation/35619076>,
+        <https://idr.openmicroscopy.org/Plate/9851> ;
+    schema:description """Publication Title
+Reference compounds for characterizing cellular injury in high-content cellular morphology assays
+
+Screen Description
+We screened 218 prototypical cytotoxic and nuisance compounds in U-2 OS cells in concentration-response format using the Cell Painting assay. From a previous Cell Painting experiment, an additional 283 compounds with either high or no correlation to a gross cell injury morphology were re-tested in single-concentration format.""" .
+
+

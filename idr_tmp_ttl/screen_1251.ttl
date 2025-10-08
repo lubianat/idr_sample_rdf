@@ -1,0 +1,82 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/MapAnnotation/20516185> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1251> ;
+    :Map [ :Key "External URL" ;
+            :Value "http://gigadb.org/dataset/100200" ],
+        [ :Key "License" ;
+            :Value "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/" ],
+        [ :Key "Screen Technology Type" ;
+            :Value "compound screen" ],
+        [ :Key "Screen Type" ;
+            :Value "primary screen" ],
+        [ :Key "Release Date" ;
+            :Value "2016-12-16" ],
+        [ :Key "Publication Title" ;
+            :Value "Toward performance-diverse small-molecule libraries for cell-based phenotypic screening using multiplexed high-dimensional profiling." ],
+        [ :Key "Sample Type" ;
+            :Value "cell" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC5721342 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5721342" ],
+        [ :Key "External URL" ;
+            :Value "https://bbbc.broadinstitute.org/BBBC047/" ],
+        [ :Key "Publication Title" ;
+            :Value "A dataset of images and morphological profiles of 30 000 small-molecule treatments using the Cell Painting assay." ],
+        [ :Key "Imaging Method" ;
+            :Value "fluorescence microscopy" ],
+        [ :Key "Copyright" ;
+            :Value "Wawer et al" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0016-screenA-annotation.csv https://github.com/IDR/idr0016-wawer-bioactivecompoundprofiling/blob/HEAD/screenA/idr0016-screenA-annotation.csv" ],
+        [ :Key "Publication Authors" ;
+            :Value "Wawer MJ, Li K, Gustafsdottir SM, Ljosa V, Bodycombe NE, Marton MA, Sokolnicki KL, Bray MA, Kemp MM, Winchester E, Taylor B, Grant GB, Hon CS, Duvall JR, Wilson JA, Bittker JA, Dančík V, Narayan R, Subramanian A, Winckler W, Golub TR, Carpenter AE, Shamji AF, Schreiber SL, Clemons PA" ],
+        [ :Key "PubMed ID" ;
+            :Value "25024206 https://www.ncbi.nlm.nih.gov/pubmed/25024206" ],
+        [ :Key "Publication Authors" ;
+            :Value "Bray MA, Gustafsdottir SM, Rohban MH, Singh S, Ljosa V, Sokolnicki KL, Bittker JA, Bodycombe NE, Dancík V, Hasaka TP, Hon CS, Kemp MM, Li K, Walpita D, Wawer MJ, Golub TR, Schreiber SL, Clemons PA, Shamji AF, Carpenter AE" ],
+        [ :Key "External URL" ;
+            :Value "http://www.cellimagelibrary.org/pages/project_20269" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC4121832 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4121832" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1093/gigascience/giw014 https://doi.org/10.1093/gigascience/giw014" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1073/pnas.1410933111 https://doi.org/10.1073/pnas.1410933111" ],
+        [ :Key "Study Type" ;
+            :Value "high content screen" ],
+        [ :Key "Study Title" ;
+            :Value "Human U2OS cells - compound cell-painting experiment" ],
+        [ :Key "PubMed ID" ;
+            :Value "28327978 https://www.ncbi.nlm.nih.gov/pubmed/28327978" ],
+        [ :Key "External URL" ;
+            :Value "https://bbbc.broadinstitute.org/BBBC036/" ] .
+
+<https://idr.openmicroscopy.org/Plate/6208> a :Plate ;
+    rdfs:label "24277" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/1251> ;
+    :ColumnNamingConvention "number" ;
+    :Columns 24 ;
+    :RowNamingConvention "letter" ;
+    :Rows 16 .
+
+<https://idr.openmicroscopy.org/Screen/1251> a :Screen ;
+    rdfs:label "idr0016-wawer-bioactivecompoundprofiling/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/20516185>,
+        <https://idr.openmicroscopy.org/Plate/6208> ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description """Publication Title
+Toward performance-diverse small-molecule libraries for cell-based phenotypic screening using multiplexed high-dimensional profiling.
+
+Screen Description
+Using the cell-painting assay developed by Gustafsdottir et al, 2013, the Broad Institute has assembled a reference dataset of profiles for U2OS osteosarcoma cells treated with ~30,000 compounds. The experiment consisted of 413 microtiter plates. Each plate has 384 wells. Each well has 6 fields of view; a very small fraction of the wells (0.002%) have a few sites missing. Each field was imaged in five channels (detection wavelengths), and each channel is stored as a separate, grayscale 16-bit TIFF image file.
+
+Version History
+In August 2017 the 20 plates from the Broad Bioimaging Benchmark Collection dataset BBBC022 were moved to a separate screen, idr0036/screenA. At the same time 58 new plates, which had become available from the Cell Image Library (http://www.cellimagelibrary.org/pages/project_20269) after the original import to idr0016, were added to idr0016 and annotation was added to plate 25723 (https://idr.openmicroscopy.org/webclient/?show=plate-5104) which was previously unannotated. Protocols have been updated to reflect the materials and methods information in Wawer et al 2014.""" .
+
+

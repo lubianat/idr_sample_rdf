@@ -1,0 +1,66 @@
+@prefix : <http://www.openmicroscopy.org/Schemas/OME/2016-06#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <http://www.openmicroscopy.org/ns/default/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://idr.openmicroscopy.org/AnnotationTBD/28358065> a :FileAnnotation ;
+    rdfs:label "openmicroscopy.org/idr/analysis/original" .
+
+<https://idr.openmicroscopy.org/MapAnnotation/28268857> a :MapAnnotation ;
+    rdfs:label "idr.openmicroscopy.org/study/info" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2651> ;
+    :Map [ :Key "Screen Type" ;
+            :Value "primary screen" ],
+        [ :Key "Annotation File" ;
+            :Value "idr0088-screenA-annotation.csv.gz https://github.com/IDR/idr0088-cox-phenomicprofiling/blob/HEAD/screenA/idr0088-screenA-annotation.csv.gz" ],
+        [ :Key "Release Date" ;
+            :Value "2020-11-19" ],
+        [ :Key "License" ;
+            :Value "CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/" ],
+        [ :Key "Data DOI" ;
+            :Value "10.17867/10000150 https://doi.org/10.17867/10000150" ],
+        [ :Key "PMC ID" ;
+            :Value "PMC7411054 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7411054" ],
+        [ :Key "Publication Title" ;
+            :Value "Tales of 1,008 Small Molecules: Phenomic Profiling through Live-cell Imaging in a Panel of Reporter Cell Lines" ],
+        [ :Key "Copyright" ;
+            :Value "Cox et al" ],
+        [ :Key "Screen Technology Type" ;
+            :Value "compound screen" ],
+        [ :Key "Sample Type" ;
+            :Value "cell" ],
+        [ :Key "Publication Authors" ;
+            :Value "Cox MJ, Jaensch S, Van de Waeter J, Cougnaud L, Seynaeve D, Benalla S, Koo SJ, Van Den Wyngaert I, Neefs JM, Malkov D, Bittremieux M, Steemans M, Peeters PJ, Wegner JK, Ceulemans H, Gustin E, Chong YT, Ghlmann HWH" ],
+        [ :Key "Study Type" ;
+            :Value "high content screen" ],
+        [ :Key "Data Publisher" ;
+            :Value "University of Dundee" ],
+        [ :Key "Publication DOI" ;
+            :Value "10.1038/s41598-020-69354-8 https://doi.org/10.1038/s41598-020-69354-8" ],
+        [ :Key "Imaging Method" ;
+            :Value "spinning disk confocal microscopy" ],
+        [ :Key "PubMed ID" ;
+            :Value "32764586 https://www.ncbi.nlm.nih.gov/pubmed/32764586" ] .
+
+<https://idr.openmicroscopy.org/Plate/8958> a :Plate ;
+    rdfs:label "1013608204" ;
+    dcterms:isPartOf <https://idr.openmicroscopy.org/Screen/2651> ;
+    :Columns 24 ;
+    :ExternalIdentifier "1038402001" ;
+    :Rows 16 ;
+    :annotation <https://idr.openmicroscopy.org/AnnotationTBD/28358065> .
+
+<https://idr.openmicroscopy.org/Screen/2651> a :Screen ;
+    rdfs:label "idr0088-cox-phenomicprofiling/screenA" ;
+    dcterms:hasPart <https://idr.openmicroscopy.org/MapAnnotation/28268857>,
+        <https://idr.openmicroscopy.org/Plate/8958> ;
+    ns1:Organism "Homo sapiens" ;
+    schema:description """Publication Title
+Tales of 1,008 Small Molecules: Phenomic Profiling through Live-cell Imaging in a Panel of Reporter Cell Lines
+
+Screen Description
+We screened a library of 1,008 approved drugs and well-characterized tool compounds manually annotated to 218 unique mechanisms-of-action (MoA) and 169 natural products at four concentrations with four replicates each in live-cell, high-content imaging screens against a panel of 15 reporter cell lines, which expressed a diverse set of fluorescent organelle and pathway markers in three distinct cell lineages. Each reporter cell line carried a BFP segmentation cassette that enabled detection of the nuclear and cell boundaries. In addition, each reporter cell line expressed a GFP- and a RFP/FusionRed-tagged organelle or pathway marker from its endogenous chromosomal locus. These markers were selected to cover a broad array of organelles, cellular structures and regulatory pathways for the generation of information-rich image-based compound descriptors.""" .
+
+
