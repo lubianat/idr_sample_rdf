@@ -14,7 +14,7 @@ PROJECT = "idr"
 SERVER_WITH_PORT = f"{OMERO_SERVER}:{PORT}"
 SERVER_URL = f"https://{OMERO_SERVER}"
 USERNAME = "public"
-PASSWORD = "public"
+PASSWORD = ""
 
 login_cmd = f"omero login -s {SERVER_WITH_PORT} -u {USERNAME} -w {PASSWORD}"
 os.system(login_cmd)
